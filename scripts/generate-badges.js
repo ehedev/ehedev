@@ -6,7 +6,7 @@ const USERNAME = 'ehedev';
 function fetchGitHub(path) {
   return new Promise((resolve, reject) => {
     const options = {
-      hostname: 'https://github.com',
+      hostname: 'github.com',
       path,
       headers: {
         'User-Agent': 'GitHub-Badge-Generator',
