@@ -55,10 +55,10 @@ function makeBadgeSVG(label, value) {
       <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#02ffff" flood-opacity="0.65"/>
     </filter>
   </defs>
-  <rect x="2" y="2" width="${totalWidth - 4}" height="28" rx="4" fill="#0e0f12" stroke="#02ffff" stroke-width="0.75" filter="url(#glow)"/>
-  <text x="${labelWidth / 2}" y="20" fill="#ffffff" stroke="none" font-family="Verdana, sans-serif" font-size="11" font-weight="400" letter-spacing="1" text-anchor="middle">${label}</text>
+  <rect x="2" y="2" width="${totalWidth - 4}" height="28" rx="4" fill="#0e0f12" stroke="#02ffff" stroke-width="0.3" filter="url(#glow)"/>
+  <text x="${labelWidth / 2}" y="20" fill="#dedfe0" stroke="none" font-family="Verdana, sans-serif" font-size="11" font-weight="400" letter-spacing="1" text-anchor="middle">${label}</text>
   <line x1="${labelWidth}" y1="6" x2="${labelWidth}" y2="26" stroke="none"/>
-  <text x="${labelWidth + valueWidth / 2}" y="20" fill="#02ffff" stroke="none" font-family="Verdana, sans-serif" font-size="11" font-weight="500" letter-spacing="1" text-anchor="middle">${value}</text>
+  <text x="${labelWidth + valueWidth / 2}" y="20" fill="#dedfe0" stroke="none" font-family="Verdana, sans-serif" font-size="11" font-weight="500" letter-spacing="1" text-anchor="middle">${value}</text>
 </svg>`;
 }
 
