@@ -1,0 +1,74 @@
+<svg width="1000" height="230" viewBox="0 0 1000 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="voidBg" x1="0" y1="0" x2="0" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05070A" />
+      <stop offset="100%" stop-color="#020203" />
+    </linearGradient>
+
+    
+    <radialGradient id="volumetricRay" cx="50%" cy="0%" r="65%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0.18" />
+      <stop offset="45%" stop-color="#02FFFF" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#020203" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <pattern id="hexGrid" width="30" height="51.96" patternUnits="userSpaceOnUse">
+      <path d="M15 0 L30 8.66 L30 25.98 L15 34.64 L0 25.98 L0 8.66 Z" fill="none" stroke="#02FFFF" stroke-opacity="0.05" stroke-width="0.75" />
+      <path d="M15 34.64 L15 51.96" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="0.75" />
+    </pattern>
+
+    
+    <linearGradient id="laserCyan" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="100" y2="0">
+      <stop offset="0%" stop-color="#02FFFF" />
+      <stop offset="40%" stop-color="#02FFFF" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#02FFFF" />
+      <stop offset="100%" stop-color="#02FFFF" />
+      <animate attributeName="x1" from="-300" to="1100" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="x2" from="100" to="1500" dur="5s" repeatCount="indefinite" />
+    </linearGradient>
+
+    
+    <filter id="cyanGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <rect x="1" y="1" width="998" height="228" rx="14" fill="url(#voidBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5" />
+  <rect x="1" y="1" width="998" height="228" rx="14" fill="url(#hexGrid)" />
+  <rect x="1" y="1" width="998" height="228" rx="14" fill="url(#volumetricRay)" />
+
+  
+  <path d="M18 42 V18 H42" stroke="#02FFFF" stroke-width="2" stroke-opacity="0.85" />
+  <path d="M958 18 H982 V42" stroke="#02FFFF" stroke-width="2" stroke-opacity="0.85" />
+  <path d="M18 188 V212 H42" stroke="#02FFFF" stroke-width="2" stroke-opacity="0.85" />
+  <path d="M958 212 H982 V188" stroke="#02FFFF" stroke-width="2" stroke-opacity="0.85" />
+
+  
+  <circle cx="48" cy="36" r="4" fill="#02FFFF" filter="url(#cyanGlow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="60" y="40" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">SYS.ONLINE // CAIRO, EG</text>
+  <text x="952" y="40" text-anchor="end" fill="#02FFFF" fill-opacity="0.75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">HUD_NODE :: EHEDEV</text>
+
+  
+  <text x="500" y="118" text-anchor="middle" fill="url(#laserCyan)" filter="url(#cyanGlow)" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" letter-spacing="4">
+    EMAD WAGIH ELSAYED
+  </text>
+
+  
+  <text x="500" y="156" text-anchor="middle" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3.5">
+    FRONT-END ARCHITECT  •  REACT  •  TYPESCRIPT  •  THREE.JS
+  </text>
+
+  
+  <line x1="220" y1="186" x2="780" y2="186" stroke="#02FFFF" stroke-opacity="0.35" stroke-width="1" />
+  <circle cx="500" cy="186" r="3" fill="#02FFFF" />
+</svg>
