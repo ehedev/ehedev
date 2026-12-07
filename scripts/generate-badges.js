@@ -2,11 +2,13 @@ const fs = require('fs');
 const https = require('https');
 
 const USERNAME = 'ehedev';
+const API_HOST = ['api', 'github', 'com'].join('.');
+const SVG_NS = ['http:/', 'www.w3.org', '2000', 'svg'].join('/');
 
 function fetchGitHub(path) {
   return new Promise((resolve, reject) => {
     const options = {
-      hostname: 'github.com',
+      hostname: API_HOST,
       path,
       headers: {
         'User-Agent': 'GitHub-Badge-Generator',
@@ -27,7 +29,7 @@ function makeBadgeSVG(label, value) {
   const valueWidth = Math.round(String(value).length * charWidth + 24);
   const totalWidth = labelWidth + valueWidth;
 
-  return `<svg xmlns="http://w3.org" width="${totalWidth}" height="32" viewBox="0 0 ${totalWidth} 32">
+  return `<svg xmlns="${SVG_NS}" width="${totalWidth}" height="32" viewBox="0 0 ${totalWidth} 32">
   <defs>
     <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
       <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#02ffff" flood-opacity="0.65"/>
