@@ -3,6 +3,7 @@ const https = require('https');
 
 const USERNAME = 'ehedev';
 const API_HOST = ['api', 'github', 'com'].join('.');
+const KOMAREV_HOST = ['komarev', 'com'].join('.');
 const SVG_NS = ['http:/', 'www.w3.org', '2000', 'svg'].join('/');
 
 function fetchGitHub(path) {
@@ -20,6 +21,25 @@ function fetchGitHub(path) {
       res.on('data', chunk => data += chunk);
       res.on('end', () => resolve(JSON.parse(data)));
     }).on('error', reject);
+  });
+}
+
+function fetchProfileViews() {
+  return new Promise((resolve) => {
+    const options = {
+      hostname: KOMAREV_HOST,
+      path: `/ghpvc/?username=${USERNAME}&base=100`,
+      headers: { 'User-Agent': 'GitHub-Badge-Generator' }
+    };
+    https.get(options, (res) => {
+      let svg = '';
+      res.on('data', chunk => svg += chunk);
+      res.on('end', () => {
+        const matches = [...svg.matchAll(/<text[^>]*>(\d+)<\/text>/g)];
+        const count = matches.length ? matches[matches.length - 1][1] : '107';
+        resolve(count);
+      });
+    }).on('error', () => resolve('107'));
   });
 }
 
@@ -43,8 +63,11 @@ function makeBadgeSVG(label, value) {
 }
 
 async function run() {
-  const user = await fetchGitHub(`/users/${USERNAME}`);
-  const repos = await fetchGitHub(`/users/${USERNAME}/repos?per_page=100&type=owner`);
+  const [user, repos, profileViews] = await Promise.all([
+    fetchGitHub(`/users/${USERNAME}`),
+    fetchGitHub(`/users/${USERNAME}/repos?per_page=100&type=owner`),
+    fetchProfileViews()
+  ]);
 
   const followers = user.followers ?? 0;
   const publicRepos = user.public_repos ?? 0;
@@ -53,10 +76,10 @@ async function run() {
     : 0;
 
   fs.mkdirSync('badges', { recursive: true });
+  fs.writeFileSync('badges/views.svg', makeBadgeSVG('PROFILE VIEWS', profileViews));
   fs.writeFileSync('badges/repos.svg', makeBadgeSVG('REPOSITORIES', publicRepos));
   fs.writeFileSync('badges/followers.svg', makeBadgeSVG('FOLLOWERS', followers));
   fs.writeFileSync('badges/stars.svg', makeBadgeSVG('TOTAL STARS', totalStars));
-  fs.writeFileSync('badges/status.svg', makeBadgeSVG('STATUS', 'AVAILABLE FOR WORK'));
 }
 
 run().catch(err => {
