@@ -19,14 +19,13 @@
 
 <!-- LIVE TELEMETRY COUNTERS -->
 <div align="center">
+  <img src="./badges/views.svg" alt="Profile Views" />
+  &nbsp;
   <img src="./badges/repos.svg" alt="Repositories" />
   &nbsp;
   <img src="./badges/followers.svg" alt="GitHub Followers" />
   &nbsp;
   <img src="./badges/stars.svg" alt="Total Stars" />
-  &nbsp;
-  <a href="https://cal.com">
-    <img src="./badges/status.svg" alt="Status" />
-  </a>
 </div>
+
 
