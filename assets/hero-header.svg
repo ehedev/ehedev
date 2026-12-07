@@ -55,8 +55,9 @@
   <circle cx="48" cy="36" r="4" fill="#02FFFF" filter="url(#cyanGlow)">
     <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
   </circle>
-  <text x="60" y="40" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">SYS.ONLINE // CAIRO, EG</text>
-  <text x="952" y="40" text-anchor="end" fill="#02FFFF" fill-opacity="0.75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">HUD_NODE :: EHEDEV</text>
+  <text x="60" y="40" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">STATUS: </text>
+  <text x="125" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">ONLINE | SYNCED</text>
+  <text x="952" y="40" text-anchor="end" fill="#02FFFF" fill-opacity="0.75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">NODE • EHEDEV</text>
 
   
   <text x="500" y="118" text-anchor="middle" fill="url(#laserCyan)" filter="url(#cyanGlow)" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" letter-spacing="4">
@@ -65,7 +66,7 @@
 
   
   <text x="500" y="156" text-anchor="middle" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3.5">
-    FRONT-END ARCHITECT  •  REACT  •  TYPESCRIPT  •  THREE.JS
+    FRONT-END DEVELOPER  •  REACT  •  CREATIVITY  •  PERFORMANCE
   </text>
 
   
