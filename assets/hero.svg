@@ -1,0 +1,43 @@
+<svg width="900" height="210" viewBox="0 0 900 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="1" y="1" width="898" height="208" rx="16" fill="url(#bg)" stroke="#30363D" stroke-width="1.5" />
+
+  
+  <circle cx="105" cy="105" r="64" fill="#161B22" stroke="url(#accent)" stroke-width="3" />
+  <text x="105" y="118" text-anchor="middle" fill="#00F5D4" font-family="ui-monospace, SFMono-Regular, monospace" font-size="36" font-weight="700">&lt;EW/&gt;</text>
+
+  
+  <text x="200" y="72" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="34" font-weight="800">
+    Hi, I'm <tspan fill="#00F5D4">Emad</tspan> 👋
+  </text>
+  <text x="200" y="106" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600">
+    Front-End Web Developer | React &amp; TypeScript
+  </text>
+  <text x="200" y="138" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">
+    I build interactive web applications, explore modern UI/UX,
+  </text>
+  <text x="200" y="158" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">
+    and love turning ideas into reality.
+  </text>
+
+  
+  <rect x="690" y="34" width="175" height="142" rx="12" fill="#0B0F14" stroke="#1F2937" stroke-width="1.5" />
+  <circle cx="710" cy="52" r="4" fill="#EF4444" />
+  <circle cx="724" cy="52" r="4" fill="#F59E0B" />
+  <circle cx="738" cy="52" r="4" fill="#00F5D4" />
+  <text x="710" y="84" fill="#00F5D4" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="600">&gt; Build</text>
+  <text x="726" y="108" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15">Learn</text>
+  <text x="726" y="132" fill="#8B5CF6" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15">Share</text>
+  <text x="710" y="156" fill="#00F5D4" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" font-weight="600">&gt; Repeat_</text>
+</svg>
