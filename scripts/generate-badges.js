@@ -1,0 +1,63 @@
+const fs = require('fs');
+const https = require('https');
+
+const USERNAME = 'ehedev';
+
+function fetchGitHub(path) {
+  return new Promise((resolve, reject) => {
+    const options = {
+      hostname: 'https://github.com',
+      path,
+      headers: {
+        'User-Agent': 'GitHub-Badge-Generator',
+        'Authorization': `Bearer ${process.env.GITHUB_TOKEN}`
+      }
+    };
+    https.get(options, (res) => {
+      let data = '';
+      res.on('data', chunk => data += chunk);
+      res.on('end', () => resolve(JSON.parse(data)));
+    }).on('error', reject);
+  });
+}
+
+function makeBadgeSVG(label, value) {
+  const charWidth = 8.2;
+  const labelWidth = Math.round(label.length * charWidth + 24);
+  const valueWidth = Math.round(String(value).length * charWidth + 24);
+  const totalWidth = labelWidth + valueWidth;
+
+  return `<svg xmlns="http://w3.org" width="${totalWidth}" height="32" viewBox="0 0 ${totalWidth} 32">
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#02ffff" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="${totalWidth - 4}" height="28" rx="4" fill="#0e0f12" stroke="#02ffff" stroke-width="1.5" filter="url(#glow)"/>
+  <text x="${labelWidth / 2}" y="20" fill="#ffffff" font-family="Verdana, sans-serif" font-size="11" font-weight="600" letter-spacing="1" text-anchor="middle">${label}</text>
+  <line x1="${labelWidth}" y1="6" x2="${labelWidth}" y2="26" stroke="#02ffff" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="${labelWidth + valueWidth / 2}" y="20" fill="#02ffff" font-family="Verdana, sans-serif" font-size="11" font-weight="700" letter-spacing="1" text-anchor="middle">${value}</text>
+</svg>`;
+}
+
+async function run() {
+  const user = await fetchGitHub(`/users/${USERNAME}`);
+  const repos = await fetchGitHub(`/users/${USERNAME}/repos?per_page=100&type=owner`);
+
+  const followers = user.followers ?? 0;
+  const publicRepos = user.public_repos ?? 0;
+  const totalStars = Array.isArray(repos)
+    ? repos.reduce((sum, repo) => sum + (repo.stargazers_count || 0), 0)
+    : 0;
+
+  fs.mkdirSync('badges', { recursive: true });
+  fs.writeFileSync('badges/repos.svg', makeBadgeSVG('REPOSITORIES', publicRepos));
+  fs.writeFileSync('badges/followers.svg', makeBadgeSVG('FOLLOWERS', followers));
+  fs.writeFileSync('badges/stars.svg', makeBadgeSVG('TOTAL STARS', totalStars));
+  fs.writeFileSync('badges/status.svg', makeBadgeSVG('STATUS', 'AVAILABLE FOR WORK'));
+}
+
+run().catch(err => {
+  console.error(err);
+  process.exit(1);
+});
