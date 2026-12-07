@@ -19,13 +19,13 @@
 
 <!-- LIVE TELEMETRY COUNTERS -->
 <div align="center">
-  <img src="https://komarev.com" alt="Profile Views" />
-  &nbsp;
-  <img src="https://shields.io" alt="GitHub Followers" />
-  &nbsp;
-  <img src="https://shields.io" alt="Total Stars" />
-  &nbsp;
-  <a href="https://cal.com/emadwelsayed">
-    <img src="https://shields.io" alt="Status" />
-  </a>
+ <img src="https://komarev.com/ghpvc/?username=ehedev&label=PROFILE+VIEWS&color=02ffff&labelColor=0e0f12&style=for-the-badge&base=100" alt="Profile Views" />
+   &nbsp;
+ <img src="https://img.shields.io/github/followers/ehedev?label=FOLLOWERS&style=for-the-badge&color=02ffff&labelColor=0e0f12" alt="GitHub Followers" />
+   &nbsp;
+ <img src="https://img.shields.io/github/stars/ehedev?affiliations=OWNER&label=TOTAL+STARS&style=for-the-badge&color=02ffff&labelColor=0e0f12" alt="Total Stars" />
+   &nbsp;
+ <a href="https://cal.com/emadwelsayed">
+   <img src="https://img.shields.io/badge/STATUS-AVAILABLE_FOR_WORK-02ffff?style=for-the-badge&labelColor=0e0f12" alt="Status" />
+ </a>
 </div>
