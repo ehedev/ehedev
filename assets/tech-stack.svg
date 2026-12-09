@@ -51,7 +51,7 @@
   </defs>
 
   
-  
+  <rect x="1" y="1" width="998" height="718" rx="14" fill="url(#panelBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5" />
   <rect x="1" y="1" width="998" height="718" rx="14" fill="url(#hexGrid)" />
 
   
