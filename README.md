@@ -1,7 +1,7 @@
 <!-- ==================== 00. HUD HERO HEADER ==================== -->
 <div align="center">
   <a href="https://emadwelsayed.vercel.app">
-    <img src="./assets/hero-header.svg" width="100%" alt="Emad Wagih Elsayed Header" />
+    <img src="./assets/hero-header.svg?v=2" width="100%" alt="Emad Wagih Elsayed Header" />
   </a>
 </div>
 
@@ -19,18 +19,18 @@
 
 <!-- LIVE TELEMETRY COUNTERS -->
 <div align="center">
-  <img src="./badges/views.svg" alt="Profile Views" />
+  <img src="./badges/views.svg?v=2" alt="Profile Views" />
   &nbsp;
-  <img src="./badges/repos.svg" alt="Repositories" />
+  <img src="./badges/repos.svg?v=2" alt="Repositories" />
   &nbsp;
-  <img src="./badges/followers.svg" alt="GitHub Followers" />
+  <img src="./badges/followers.svg?v=2" alt="GitHub Followers" />
   &nbsp;
-  <img src="./badges/stars.svg" alt="Total Stars" />
+  <img src="./badges/stars.svg?v=2" alt="Total Stars" />
 </div>
 
 <br/>
 
 <!-- ==================== 01. CORE TECH STACK ==================== -->
 <div align="center">
-  <img src="./assets/tech-stack.svg" width="100%" alt="Core Tech Stack Section" />
+  <img src="./assets/tech-stack.svg?v=2" width="100%" alt="Core Tech Stack Section" />
 </div>
