@@ -28,4 +28,9 @@
   <img src="./badges/stars.svg" alt="Total Stars" />
 </div>
 
+<br/>
 
+<!-- ==================== 01. CORE TECH STACK ==================== -->
+<div align="center">
+  <img src="./assets/tech-stack.svg" width="100%" alt="Core Tech Stack Section" />
+</div>
