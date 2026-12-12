@@ -93,35 +93,29 @@
     </filter>
   </defs>
 
-  <!-- Main HUD Container -->
   <rect x="1" y="1" width="998" height="498" rx="14" fill="url(#panelBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5"/>
   <rect x="1" y="1" width="998" height="498" rx="14" fill="url(#hexGrid)"/>
   <rect x="1" y="56" width="998" height="400" fill="url(#cityGlow)"/>
 
-  <!-- Animated Laser Sweep Across Header -->
   <g clip-path="url(#headerClip)">
     <polygon class="sweep" points="0,0 220,0 180,56 -40,56" fill="url(#laserBeam)"/>
   </g>
 
-  <!-- HUD Corner Brackets -->
   <path d="M18 38 V18 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
   <path d="M962 18 H982 V38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
   <path d="M18 462 V482 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
   <path d="M962 482 H982 V462" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
 
-  <!-- Section Header -->
   <circle class="breath" cx="42" cy="35" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
   <text x="54" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">3D GITHUB CITY</text>
   <text x="966" y="40" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">SKYLINE   365_DAYS</text>
   <text x="887" y="40" fill="#02FFFF" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700"> &#8226; </text>
 
-  <!-- Animated Cyan Energy Rail -->
   <line x1="34" y1="52" x2="966" y2="52" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
   <g clip-path="url(#railClip)">
     <rect class="rail" x="0" y="51" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
   </g>
 
-  <!-- 3D Isometric Skyline -->
   <g clip-path="url(#cityClip)">
     <g><polygon points="154.6,145.5 166.5,149.8 166.5,152.3 154.6,148.0" fill="#090D13"/><polygon points="166.5,149.8 178.4,145.5 178.4,148.0 166.5,152.3" fill="#06080C"/><polygon points="166.5,141.2 178.4,145.5 166.5,149.8 154.6,145.5" fill="#10161F" stroke="#02FFFF" stroke-opacity="0.1" stroke-width="0.6"/></g>
     <g><polygon points="140.1,150.7 152.0,155.0 152.0,157.5 140.1,153.2" fill="#090D13"/><polygon points="152.0,155.0 163.9,150.7 163.9,153.2 152.0,157.5" fill="#06080C"/><polygon points="152.0,146.4 163.9,150.7 152.0,155.0 140.1,150.7" fill="#10161F" stroke="#02FFFF" stroke-opacity="0.1" stroke-width="0.6"/></g>
@@ -493,21 +487,18 @@
     <g><polygon points="865.1,398.0 877.0,402.3 877.0,438.3 865.1,434.0" fill="#027482"/><polygon points="877.0,402.3 888.9,398.0 888.9,434.0 877.0,438.3" fill="#014D57"/><polygon points="877.0,393.7 888.9,398.0 877.0,402.3 865.1,398.0" fill="#03A9B8" stroke="#02FFFF" stroke-opacity="0.45" stroke-width="0.6"/></g>
     <g><polygon points="850.6,436.7 862.5,441.0 862.5,443.5 850.6,439.2" fill="#090D13"/><polygon points="862.5,441.0 874.4,436.7 874.4,439.2 862.5,443.5" fill="#06080C"/><polygon points="862.5,432.4 874.4,436.7 862.5,441.0 850.6,436.7" fill="#10161F" stroke="#02FFFF" stroke-opacity="0.1" stroke-width="0.6"/></g>
     <g><polygon points="836.1,434.4 848.0,438.7 848.0,448.7 836.1,444.4" fill="#064752"/><polygon points="848.0,438.7 859.9,434.4 859.9,444.4 848.0,448.7" fill="#042E36"/><polygon points="848.0,430.1 859.9,434.4 848.0,438.7 836.1,434.4" fill="#0B6E7D" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="0.6"/></g>
-    <g><polygon points="821.6,433.6 833.5,437.9 833.5,453.9 821.6,449.6" fill="#064752"/><polygon points="833.5,437.9 845.4,433.6 845.4,449.6 833.5,453.9" fill="#042E36"/><polygon points="833.5,429.3 845.4,433.6 833.5,437.9 821.6,433.6" fill="#0B6E7D" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="0.6"/></g>
+    <g><polygon points="821.6,425.6 833.5,429.9 833.5,453.9 821.6,449.6" fill="#064752"/><polygon points="833.5,429.9 845.4,425.6 845.4,449.6 833.5,453.9" fill="#042E36"/><polygon points="833.5,421.3 845.4,425.6 833.5,429.9 821.6,425.6" fill="#0B6E7D" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="0.6"/></g>
     <g class="beacon d1"><line x1="906.0" y1="349.6" x2="906.0" y2="331.6" stroke="#02FFFF" stroke-width="1" stroke-opacity="0.75"/><circle cx="906.0" cy="331.6" r="2" fill="#FFFFFF" filter="url(#neon)"/></g>
-    <!-- Subtle Radar Sweep Over City -->
     <rect class="cityScan" x="0" y="56" width="120" height="398" fill="url(#radarGrad)"/>
   </g>
 
-  <!-- Bottom Telemetry Legend Bar -->
   <line x1="34" y1="454" x2="966" y2="454" stroke="#02FFFF" stroke-opacity="0.16" stroke-width="1"/>
   <text x="34" y="476" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">
-    TOTAL: <tspan fill="#02FFFF" font-weight="700">106</tspan>
+    TOTAL: <tspan fill="#02FFFF" font-weight="700">109</tspan>
     &#160;&#160;|&#160;&#160;PEAK DAY: <tspan fill="#02FFFF" font-weight="700">33</tspan>
     &#160;&#160;|&#160;&#160;ACTIVE DAYS: <tspan fill="#02FFFF" font-weight="700">8</tspan>
   </text>
 
-  <!-- Intensity Scale -->
   <g transform="translate(796, 466)">
     <text x="0" y="10" fill="#C7C6C6" fill-opacity="0.65" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">LESS</text>
     <rect x="34" y="1" width="11" height="11" rx="2.5" fill="#10161F" stroke="#02FFFF" stroke-opacity="0.25" stroke-width="0.8"/>
