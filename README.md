@@ -90,3 +90,11 @@
 <div align="center">
   <img src="./assets/space-shooter.svg?v=2" width="100%" alt="Contribution Space Shooter" />
 </div>
+
+<br/>
+
+<br/>
+
+<!-- ==================== 06. CONNECT & FOOTER HUD ==================== -->
+<!-- CONNECT_HUD:START -->
+<!-- CONNECT_HUD:END -->
