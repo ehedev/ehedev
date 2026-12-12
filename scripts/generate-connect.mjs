@@ -233,9 +233,9 @@ function buildButtonSVG(item, idx) {
     </g>
   </g>
 
-  <text x="70" y="33" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.5">${escapeXml(item.name)}</text>
-  <text x="70" y="51" fill="${color}" fill-opacity="0.94" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2">${escapeXml(item.handle)}</text>
-  <text x="222" y="24" text-anchor="end" fill="${color}" fill-opacity="0.78" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">&#8599;</text>
+  <text x="70" y="33" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.5">${escapeXml(item.name)}</text>
+  <text x="70" y="51" fill="${color}" fill-opacity="0.94" font-family="Inter, system-ui, sans-serif" font-size="10.2">${escapeXml(item.handle)}</text>
+  <text x="222" y="24" text-anchor="end" fill="${color}" fill-opacity="0.78" font-family="Inter, system-ui, sans-serif" font-size="11">&#8599;</text>
 </svg>
 `;
 }
