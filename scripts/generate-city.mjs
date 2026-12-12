@@ -68,7 +68,6 @@ function buildCitySVG(calendar) {
   const maxCount = Math.max(...allDays.map((d) => d.contributionCount), 1);
   const activeDays = allDays.filter((d) => d.contributionCount > 0).length;
 
-  // Isometric grid constants centered inside 1000x500 canvas
   const tw = 14.5;
   const th = 5.2;
   const dx = tw * 0.82;
@@ -79,7 +78,6 @@ function buildCitySVG(calendar) {
   const towers = [];
   const beacons = [];
 
-  // Painter's algorithm: back-to-front (w ascending, d ascending)
   for (let w = 0; w < weeks.length; w++) {
     const days = weeks[w].contributionDays;
     for (let d = 0; d < days.length; d++) {
@@ -87,7 +85,6 @@ function buildCitySVG(calendar) {
       const cx = originX + (w - d) * tw;
       const cy = originY + (w + d) * th;
 
-      // Height curve: gentle sqrt boost so small & medium towers still pop
       const h =
         count === 0
           ? 2.5
@@ -109,7 +106,6 @@ function buildCitySVG(calendar) {
           `</g>`
       );
 
-      // Add animated neon sky-beacon on top-tier peaks
       if (count >= Math.max(3, Math.ceil(maxCount * 0.7))) {
         const delay = `d${(w % 4) + 1}`;
         beacons.push(
@@ -217,43 +213,35 @@ function buildCitySVG(calendar) {
     </filter>
   </defs>
 
-  <!-- Main HUD Container -->
   <rect x="1" y="1" width="998" height="498" rx="14" fill="url(#panelBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5"/>
   <rect x="1" y="1" width="998" height="498" rx="14" fill="url(#hexGrid)"/>
   <rect x="1" y="56" width="998" height="400" fill="url(#cityGlow)"/>
 
-  <!-- Animated Laser Sweep Across Header -->
   <g clip-path="url(#headerClip)">
     <polygon class="sweep" points="0,0 220,0 180,56 -40,56" fill="url(#laserBeam)"/>
   </g>
 
-  <!-- HUD Corner Brackets -->
   <path d="M18 38 V18 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
   <path d="M962 18 H982 V38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
   <path d="M18 462 V482 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
   <path d="M962 482 H982 V462" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
 
-  <!-- Section Header -->
   <circle class="breath" cx="42" cy="35" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
   <text x="54" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">3D GITHUB CITY</text>
   <text x="966" y="40" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">SKYLINE   365_DAYS</text>
   <text x="887" y="40" fill="#02FFFF" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700"> &#8226; </text>
 
-  <!-- Animated Cyan Energy Rail -->
   <line x1="34" y1="52" x2="966" y2="52" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
   <g clip-path="url(#railClip)">
     <rect class="rail" x="0" y="51" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
   </g>
 
-  <!-- 3D Isometric Skyline -->
   <g clip-path="url(#cityClip)">
     ${towers.join("\n    ")}
     ${beacons.join("\n    ")}
-    <!-- Subtle Radar Sweep Over City -->
     <rect class="cityScan" x="0" y="56" width="120" height="398" fill="url(#radarGrad)"/>
   </g>
 
-  <!-- Bottom Telemetry Legend Bar -->
   <line x1="34" y1="454" x2="966" y2="454" stroke="#02FFFF" stroke-opacity="0.16" stroke-width="1"/>
   <text x="34" y="476" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">
     TOTAL: <tspan fill="#02FFFF" font-weight="700">${calendar.totalContributions}</tspan>
@@ -261,7 +249,6 @@ function buildCitySVG(calendar) {
     &#160;&#160;|&#160;&#160;ACTIVE DAYS: <tspan fill="#02FFFF" font-weight="700">${activeDays}</tspan>
   </text>
 
-  <!-- Intensity Scale -->
   <g transform="translate(796, 466)">
     <text x="0" y="10" fill="#C7C6C6" fill-opacity="0.65" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">LESS</text>
     <rect x="34" y="1" width="11" height="11" rx="2.5" fill="#10161F" stroke="#02FFFF" stroke-opacity="0.25" stroke-width="0.8"/>
@@ -275,9 +262,128 @@ function buildCitySVG(calendar) {
 `;
 }
 
+function buildInspectorMarkdown(calendar) {
+  const allDays = (calendar.weeks || []).flatMap((w) => w.contributionDays);
+  const activeDays = allDays.filter((d) => d.contributionCount > 0);
+  const maxCount = Math.max(...allDays.map((d) => d.contributionCount), 1);
+  const avgActive = activeDays.length
+    ? (calendar.totalContributions / activeDays.length).toFixed(1)
+    : "0.0";
+
+  const formatDate = (iso) =>
+    new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", {
+      month: "short",
+      day: "numeric",
+      year: "numeric",
+      timeZone: "UTC",
+    });
+
+  const formatMonth = (ym) => {
+    const [y, m] = ym.split("-");
+    return new Date(Date.UTC(Number(y), Number(m) - 1, 1)).toLocaleDateString("en-US", {
+      month: "short",
+      year: "numeric",
+      timeZone: "UTC",
+    });
+  };
+
+  // Top 5 tallest towers
+  const topDays = [...activeDays]
+    .sort((a, b) => b.contributionCount - a.contributionCount)
+    .slice(0, 5);
+
+  const towerRows = topDays.length
+    ? topDays
+        .map((d, i) => {
+          const ratio = d.contributionCount / maxCount;
+          const tier =
+            ratio >= 0.85
+              ? "`NEON SPIRE`"
+              : ratio >= 0.55
+              ? "`HIGH-RISE`"
+              : "`MID-RISE`";
+          return `| **#0${i + 1}** | \`${formatDate(d.date)}\` | **${d.contributionCount}** commits | ${tier} |`;
+        })
+        .join("\n")
+    : `| **#01** | — | 0 commits | \`STANDBY\` |`;
+
+  // Monthly districts (last 6 months)
+  const monthMap = new Map();
+  for (const d of allDays) {
+    const ym = d.date.slice(0, 7);
+    const entry = monthMap.get(ym) || { commits: 0, active: 0 };
+    entry.commits += d.contributionCount;
+    if (d.contributionCount > 0) entry.active += 1;
+    monthMap.set(ym, entry);
+  }
+
+  const recentMonths = [...monthMap.entries()].slice(-6).reverse();
+  const maxMonthCommits = Math.max(...recentMonths.map(([, v]) => v.commits), 1);
+
+  const districtRows = recentMonths
+    .map(([ym, v]) => {
+      const filled = Math.round((v.commits / maxMonthCommits) * 10);
+      const bar = "█".repeat(filled) + "░".repeat(10 - filled);
+      return `| **${formatMonth(ym)}** | **${v.commits}** | ${v.active} days | \`${bar}\` |`;
+    })
+    .join("\n");
+
+  const updatedUTC = new Date().toISOString().slice(0, 10);
+
+  return `<details>
+<summary><b>⚡ INSPECT CITY SECTORS &amp; PEAK TOWERS (CLICK TO EXPAND)</b></summary>
+<br/>
+
+**TELEMETRY SNAPSHOT:** \`${calendar.totalContributions} TOTAL\` · \`${activeDays.length} ACTIVE DAYS\` · \`${avgActive} AVG / ACTIVE DAY\` · \`SYNCED ${updatedUTC}\`
+
+#### 🏙️ Tallest Towers (Peak Contribution Days)
+
+| Rank | Date | Output | Structure Tier |
+| :---: | :---: | :---: | :---: |
+${towerRows}
+
+#### 📡 District Activity (Last 6 Months)
+
+| District | Contributions | Active Days | Power Grid |
+| :---: | :---: | :---: | :---: |
+${districtRows}
+
+</details>`;
+}
+
+function updateReadme(inspectorMd) {
+  const readmePath = path.resolve("README.md");
+  if (!fs.existsSync(readmePath)) return;
+
+  const startTag = "<!-- CITY_INSPECTOR:START -->";
+  const endTag = "<!-- CITY_INSPECTOR:END -->";
+  const content = fs.readFileSync(readmePath, "utf8");
+
+  const startIdx = content.indexOf(startTag);
+  const endIdx = content.indexOf(endTag);
+
+  if (startIdx === -1 || endIdx === -1 || endIdx < startIdx) {
+    console.warn("CITY_INSPECTOR markers not found in README.md — skipping README update.");
+    return;
+  }
+
+  const updated =
+    content.slice(0, startIdx + startTag.length) +
+    "\n" +
+    inspectorMd +
+    "\n" +
+    content.slice(endIdx);
+
+  fs.writeFileSync(readmePath, updated, "utf8");
+  console.log("Updated README.md city inspector drawer.");
+}
+
 const calendar = await fetchCalendar();
 const svg = buildCitySVG(calendar);
 const outPath = path.resolve("assets/github-city.svg");
 fs.mkdirSync(path.dirname(outPath), { recursive: true });
 fs.writeFileSync(outPath, svg, "utf8");
 console.log("Updated assets/github-city.svg — total:", calendar.totalContributions);
+
+const inspectorMd = buildInspectorMarkdown(calendar);
+updateReadme(inspectorMd);
