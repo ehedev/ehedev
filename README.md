@@ -83,3 +83,10 @@
 </div>
 </details>
 <!-- CITY_INSPECTOR:END -->
+
+<br/>
+
+<!-- ==================== 05. CONTRIBUTION SPACE SHOOTER ==================== -->
+<div align="center">
+  <img src="./assets/space-shooter.svg?v=2" width="100%" alt="Contribution Space Shooter" />
+</div>
