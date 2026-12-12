@@ -262,13 +262,14 @@ function buildCitySVG(calendar) {
 `;
 }
 
-function buildInspectorMarkdown(calendar) {
+function buildInspectorSVG(calendar) {
   const allDays = (calendar.weeks || []).flatMap((w) => w.contributionDays);
   const activeDays = allDays.filter((d) => d.contributionCount > 0);
   const maxCount = Math.max(...allDays.map((d) => d.contributionCount), 1);
   const avgActive = activeDays.length
     ? (calendar.totalContributions / activeDays.length).toFixed(1)
     : "0.0";
+  const updatedUTC = new Date().toISOString().slice(0, 10);
 
   const formatDate = (iso) =>
     new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", {
@@ -287,27 +288,40 @@ function buildInspectorMarkdown(calendar) {
     });
   };
 
-  // Top 5 tallest towers
+  // Left Column: Top 5 Tallest Towers
   const topDays = [...activeDays]
     .sort((a, b) => b.contributionCount - a.contributionCount)
     .slice(0, 5);
 
-  const towerRows = topDays.length
-    ? topDays
-        .map((d, i) => {
-          const ratio = d.contributionCount / maxCount;
-          const tier =
-            ratio >= 0.85
-              ? "`NEON SPIRE`"
-              : ratio >= 0.55
-              ? "`HIGH-RISE`"
-              : "`MID-RISE`";
-          return `| **#0${i + 1}** | \`${formatDate(d.date)}\` | **${d.contributionCount}** commits | ${tier} |`;
-        })
-        .join("\n")
-    : `| **#01** | — | 0 commits | \`STANDBY\` |`;
+  const towerRows = topDays
+    .map((d, i) => {
+      const y = 64 + i * 44;
+      const ratio = d.contributionCount / maxCount;
+      const tier =
+        ratio >= 0.85
+          ? { label: "NEON SPIRE", color: "#02FFFF" }
+          : ratio >= 0.55
+          ? { label: "HIGH-RISE", color: "#61DAFB" }
+          : { label: "MID-RISE", color: "#A259FF" };
 
-  // Monthly districts (last 6 months)
+      const commitWord = d.contributionCount === 1 ? "commit" : "commits";
+
+      return `
+      <g transform="translate(16, ${y})">
+        <rect width="428" height="38" rx="8" fill="#080B10" stroke="${tier.color}" stroke-opacity="${i === 0 ? 0.48 : 0.22}" stroke-width="1"/>
+        <rect x="0" y="8" width="3" height="22" rx="1.5" fill="${tier.color}" ${i === 0 ? 'filter="url(#neon)"' : ""}/>
+        <text x="16" y="23" fill="${i === 0 ? "#02FFFF" : "#C7C6C6"}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">#0${i + 1}</text>
+        <text x="64" y="23" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">${formatDate(d.date)}</text>
+        <text x="196" y="23" fill="#C7C6C6" font-family="Inter, system-ui, sans-serif" font-size="12">
+          <tspan fill="${tier.color}" font-weight="700">${d.contributionCount}</tspan> ${commitWord}
+        </text>
+        <rect x="322" y="9" width="94" height="20" rx="10" fill="${tier.color}" fill-opacity="0.14" stroke="${tier.color}" stroke-opacity="0.48" stroke-width="1"/>
+        <text x="369" y="22.5" text-anchor="middle" fill="${tier.color}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">${tier.label}</text>
+      </g>`;
+    })
+    .join("");
+
+  // Right Column: District Activity (Last 6 Months)
   const monthMap = new Map();
   for (const d of allDays) {
     const ym = d.date.slice(0, 7);
@@ -321,37 +335,142 @@ function buildInspectorMarkdown(calendar) {
   const maxMonthCommits = Math.max(...recentMonths.map(([, v]) => v.commits), 1);
 
   const districtRows = recentMonths
-    .map(([ym, v]) => {
-      const filled = Math.round((v.commits / maxMonthCommits) * 10);
-      const bar = "█".repeat(filled) + "░".repeat(10 - filled);
-      return `| **${formatMonth(ym)}** | **${v.commits}** | ${v.active} days | \`${bar}\` |`;
+    .map(([ym, v], i) => {
+      const y = 64 + i * 37;
+      const filled = v.commits > 0 ? Math.max(1, Math.round((v.commits / maxMonthCommits) * 10)) : 0;
+      const dayWord = v.active === 1 ? "day" : "days";
+
+      const cells = Array.from({ length: 10 }, (_, idx) => {
+        const cx = 278 + idx * 14;
+        const isLit = idx < filled;
+        return isLit
+          ? `<rect x="${cx}" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/>`
+          : `<rect x="${cx}" y="11" width="11" height="9" rx="2" fill="#131922" stroke="#02FFFF" stroke-opacity="0.14" stroke-width="0.6"/>`;
+      }).join("");
+
+      return `
+      <g transform="translate(16, ${y})">
+        <rect width="428" height="31" rx="7" fill="#080B10" stroke="#02FFFF" stroke-opacity="${v.commits > 0 ? 0.28 : 0.1}" stroke-width="1"/>
+        <text x="14" y="19.5" fill="${v.commits > 0 ? "#FFFFFF" : "#7D8590"}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">${formatMonth(ym)}</text>
+        <text x="122" y="19.5" fill="${v.commits > 0 ? "#02FFFF" : "#6E7681"}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">${v.commits}</text>
+        <text x="184" y="19.5" fill="${v.commits > 0 ? "#C7C6C6" : "#6E7681"}" font-family="Inter, system-ui, sans-serif" font-size="11.5">${v.active} ${dayWord}</text>
+        ${cells}
+      </g>`;
     })
-    .join("\n");
+    .join("");
 
-  const updatedUTC = new Date().toISOString().slice(0, 10);
+  return `<svg width="1000" height="390" viewBox="0 0 1000 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes railPulse {
+      0% { transform: translateX(-160px); }
+      100% { transform: translateX(1040px); }
+    }
+    @keyframes softBreath {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    .rail { animation: railPulse 4.2s linear infinite; }
+    .breath { animation: softBreath 3s ease-in-out infinite; }
+  </style>
 
-  return `<details>
-<summary><b>⚡ INSPECT CITY SECTORS &amp; PEAK TOWERS (CLICK TO EXPAND)</b></summary>
-<br/>
+  <defs>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05070A"/>
+      <stop offset="100%" stop-color="#020203"/>
+    </linearGradient>
 
-**TELEMETRY SNAPSHOT:** \`${calendar.totalContributions} TOTAL\` · \`${activeDays.length} ACTIVE DAYS\` · \`${avgActive} AVG / ACTIVE DAY\` · \`SYNCED ${updatedUTC}\`
+    <pattern id="hexGrid" width="30" height="51.96" patternUnits="userSpaceOnUse">
+      <path d="M15 0 L30 8.66 L30 25.98 L15 34.64 L0 25.98 L0 8.66 Z" fill="none" stroke="#02FFFF" stroke-opacity="0.035" stroke-width="0.75"/>
+    </pattern>
 
-#### 🏙️ Tallest Towers (Peak Contribution Days)
+    <linearGradient id="tileBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E0F12" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#05070A" stop-opacity="0.9"/>
+    </linearGradient>
 
-| Rank | Date | Output | Structure Tier |
-| :---: | :---: | :---: | :---: |
-${towerRows}
+    <linearGradient id="pulseGrad" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#02FFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
+    </linearGradient>
 
-#### 📡 District Activity (Last 6 Months)
+    <clipPath id="railClip">
+      <rect x="34" y="50" width="932" height="4"/>
+    </clipPath>
 
-| District | Contributions | Active Days | Power Grid |
-| :---: | :---: | :---: | :---: |
-${districtRows}
+    <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
 
-</details>`;
+  <!-- Main HUD Container -->
+  <rect x="1" y="1" width="998" height="388" rx="14" fill="url(#panelBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="1" y="1" width="998" height="388" rx="14" fill="url(#hexGrid)"/>
+
+  <!-- HUD Corner Brackets -->
+  <path d="M18 38 V18 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <path d="M962 18 H982 V38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <path d="M18 352 V372 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <path d="M962 372 H982 V352" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+
+  <!-- Top Telemetry Header -->
+  <circle class="breath" cx="42" cy="35" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
+  <text x="54" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">CITY SECTOR TELEMETRY</text>
+  <text x="966" y="40" text-anchor="end" fill="#C7C6C6" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">
+    <tspan fill="#02FFFF" font-weight="700">${calendar.totalContributions}</tspan> TOTAL &#160;&#8226;&#160;
+    <tspan fill="#02FFFF" font-weight="700">${activeDays.length}</tspan> ACTIVE &#160;&#8226;&#160;
+    <tspan fill="#02FFFF" font-weight="700">${avgActive}</tspan> AVG/DAY &#160;&#8226;&#160;
+    SYNCED ${updatedUTC}
+  </text>
+
+  <!-- Animated Cyan Energy Rail -->
+  <line x1="34" y1="52" x2="966" y2="52" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
+  <g clip-path="url(#railClip)">
+    <rect class="rail" x="0" y="51" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
+  </g>
+
+  <!-- ==================== COLUMN 1: TALLEST TOWERS ==================== -->
+  <g transform="translate(30, 72)">
+    <rect width="460" height="296" rx="12" fill="url(#tileBg)" stroke="#02FFFF" stroke-opacity="0.24" stroke-width="1.1"/>
+    <rect x="20" y="0" width="90" height="2.5" rx="1.25" fill="#02FFFF" filter="url(#neon)"/>
+
+    <text x="20" y="27" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">&#8226;</text>
+    <text x="32" y="27" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8">TALLEST TOWERS</text>
+    <text x="440" y="27" text-anchor="end" fill="#C7C6C6" fill-opacity="0.6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.4">PEAK DAYS</text>
+    <line x1="18" y1="38" x2="442" y2="38" stroke="#02FFFF" stroke-opacity="0.14" stroke-width="1"/>
+
+    <text x="32" y="54" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">RANK</text>
+    <text x="80" y="54" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">DATE</text>
+    <text x="212" y="54" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">OUTPUT</text>
+    <text x="432" y="54" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">TIER</text>
+    ${towerRows}
+  </g>
+
+  <!-- ==================== COLUMN 2: DISTRICT ACTIVITY ==================== -->
+  <g transform="translate(510, 72)">
+    <rect width="460" height="296" rx="12" fill="url(#tileBg)" stroke="#02FFFF" stroke-opacity="0.24" stroke-width="1.1"/>
+    <rect x="20" y="0" width="90" height="2.5" rx="1.25" fill="#02FFFF" filter="url(#neon)"/>
+
+    <text x="20" y="27" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">&#8226;</text>
+    <text x="32" y="27" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8">DISTRICT ACTIVITY</text>
+    <text x="440" y="27" text-anchor="end" fill="#C7C6C6" fill-opacity="0.6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.4">LAST 6 MONTHS</text>
+    <line x1="18" y1="38" x2="442" y2="38" stroke="#02FFFF" stroke-opacity="0.14" stroke-width="1"/>
+
+    <text x="30" y="54" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">DISTRICT</text>
+    <text x="138" y="54" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">COMMITS</text>
+    <text x="200" y="54" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">ACTIVE</text>
+    <text x="432" y="54" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">POWER GRID</text>
+    ${districtRows}
+  </g>
+</svg>
+`;
 }
 
-function updateReadme(inspectorMd) {
+function updateReadme() {
   const readmePath = path.resolve("README.md");
   if (!fs.existsSync(readmePath)) return;
 
@@ -367,6 +486,14 @@ function updateReadme(inspectorMd) {
     return;
   }
 
+  const inspectorMd = `<details>
+<summary><code>⚡ INSPECT CITY SECTORS &amp; PEAK TOWERS (CLICK TO EXPAND)</code></summary>
+<br/>
+<div align="center">
+  <img src="./assets/city-inspector.svg" width="100%" alt="City Sector Telemetry Inspector" />
+</div>
+</details>`;
+
   const updated =
     content.slice(0, startIdx + startTag.length) +
     "\n" +
@@ -379,11 +506,13 @@ function updateReadme(inspectorMd) {
 }
 
 const calendar = await fetchCalendar();
-const svg = buildCitySVG(calendar);
-const outPath = path.resolve("assets/github-city.svg");
-fs.mkdirSync(path.dirname(outPath), { recursive: true });
-fs.writeFileSync(outPath, svg, "utf8");
-console.log("Updated assets/github-city.svg — total:", calendar.totalContributions);
 
-const inspectorMd = buildInspectorMarkdown(calendar);
-updateReadme(inspectorMd);
+const cityPath = path.resolve("assets/github-city.svg");
+fs.mkdirSync(path.dirname(cityPath), { recursive: true });
+fs.writeFileSync(cityPath, buildCitySVG(calendar), "utf8");
+
+const inspectorPath = path.resolve("assets/city-inspector.svg");
+fs.writeFileSync(inspectorPath, buildInspectorSVG(calendar), "utf8");
+
+updateReadme();
+console.log("Updated github-city.svg & city-inspector.svg — total:", calendar.totalContributions);
