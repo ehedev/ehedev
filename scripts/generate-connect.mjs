@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 // =========================================================================
-// EDIT THIS LIST: Add or remove as many socials as you want (4 per row).
+// EDIT ONLY THIS LIST: Add as many socials as you want (auto 4 per row).
 // Supported icons: linkedin, portfolio, instagram, facebook, github, x,
 // email, youtube, discord, whatsapp, telegram, huggingface, link
 // =========================================================================
@@ -10,40 +10,42 @@ const SOCIALS = [
   {
     name: "LINKEDIN",
     handle: "/in/emadwelsayed",
+    url: "https://www.linkedin.com/in/emadwelsayed",
     icon: "linkedin",
     color: "#0A66C2",
   },
   {
     name: "PORTFOLIO",
     handle: "ehedev.vercel.app",
+    url: "https://YOUR-PORTFOLIO-URL",
     icon: "portfolio",
     color: "#02FFFF",
   },
   {
     name: "INSTAGRAM",
     handle: "@eheprog",
+    url: "https://www.instagram.com/eheprog",
     icon: "instagram",
     color: "#E4405F",
   },
   {
     name: "FACEBOOK",
     handle: "/eheprog",
+    url: "https://www.facebook.com/eheprog",
     icon: "facebook",
     color: "#1877F2",
   },
-  // Add more anytime — a second row of 4 will auto-generate:
-  // { name: "EMAIL", handle: "contact@ehedev.com", icon: "email", color: "#EA4335" },
-  // { name: "HUGGING FACE", handle: "@eheprog", icon: "huggingface", color: "#FFD21E" },
-  // { name: "DISCORD", handle: "@ehedev", icon: "discord", color: "#5865F2" },
-  // { name: "X / TWITTER", handle: "@ehedev", icon: "x", color: "#E7E9EA" },
-  // { name: "WHATSAPP", handle: "Direct Uplink", icon: "whatsapp", color: "#25D366" },
-  // { name: "TELEGRAM", handle: "@ehedev", icon: "telegram", color: "#26A5E4" },
-  // { name: "YOUTUBE", handle: "@ehedev", icon: "youtube", color: "#FF0000" },
+  // Add more anytime — every 4 items automatically starts a new row:
+  // { name: "EMAIL", handle: "contact@ehedev.com", url: "mailto:contact@ehedev.com", icon: "email", color: "#EA4335" },
+  // { name: "HUGGING FACE", handle: "@eheprog", url: "https://huggingface.co/eheprog", icon: "huggingface", color: "#FFD21E" },
+  // { name: "DISCORD", handle: "@ehedev", url: "https://discord.com", icon: "discord", color: "#5865F2" },
+  // { name: "WHATSAPP", handle: "Direct Uplink", url: "https://wa.me/YOURNUMBER", icon: "whatsapp", color: "#25D366" },
 ];
 
 const FOOTER_NODE = "EHEDEV";
 const FOOTER_NAME = "EMAD WAGIH ELSAYED";
 const FOOTER_STATUS = "SIGNAL LOCKED";
+const OUT_DIR = path.resolve("assets/connect");
 
 function escapeXml(str) {
   return String(str)
@@ -53,7 +55,6 @@ function escapeXml(str) {
     .replace(/"/g, "&quot;");
 }
 
-// Vector icons centered around (0, 0)
 function getIconMarkup(type, color) {
   switch (type) {
     case "linkedin":
@@ -116,61 +117,9 @@ function getIconMarkup(type, color) {
   }
 }
 
-function buildConnectSVG(items) {
-  const COLS = 4;
-  const CARD_W = 223;
-  const CARD_H = 74;
-  const GAP_X = 16;
-  const GAP_Y = 16;
-  const GRID_START_Y = 74;
-
-  const totalRows = Math.max(1, Math.ceil(items.length / COLS));
-  const gridHeight = totalRows * CARD_H + (totalRows - 1) * GAP_Y;
-  const footerRailY = GRID_START_Y + gridHeight + 24;
-  const totalHeight = footerRailY + 50;
-
-  const cardsMarkup = items
-    .map((item, idx) => {
-      const row = Math.floor(idx / COLS);
-      const col = idx % COLS;
-      const itemsInRow = Math.min(COLS, items.length - row * COLS);
-      const rowWidth = itemsInRow * CARD_W + (itemsInRow - 1) * GAP_X;
-      const rowStartX = (1000 - rowWidth) / 2;
-
-      const x = rowStartX + col * (CARD_W + GAP_X);
-      const y = GRID_START_Y + row * (CARD_H + GAP_Y);
-      const delay = -(idx * 0.45).toFixed(2);
-      const color = item.color || "#02FFFF";
-
-      return `
-  <g transform="translate(${x}, ${y})">
-    <rect width="${CARD_W}" height="${CARD_H}" rx="12" fill="url(#tileBg)" stroke="${color}" stroke-opacity="0.42" stroke-width="1.2"/>
-    <rect x="0" y="16" width="3.5" height="42" rx="1.75" fill="${color}" filter="url(#neon)"/>
-
-    <!-- Animated Brand Icon Badge -->
-    <circle class="breath" style="animation-delay: ${delay}s;" cx="38" cy="37" r="21" fill="${color}" fill-opacity="0.1" stroke="${color}" stroke-opacity="0.42" stroke-width="1" stroke-dasharray="3.5 2.5"/>
-    <g transform="translate(38, 37)">
-      <g class="float" style="animation-delay: ${delay}s;" filter="url(#iconGlow)">
-        ${getIconMarkup(item.icon, color)}
-      </g>
-    </g>
-
-    <!-- Label & Handle -->
-    <text x="70" y="33" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.5">${escapeXml(item.name)}</text>
-    <text x="70" y="51" fill="${color}" fill-opacity="0.92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2">${escapeXml(item.handle)}</text>
-
-    <!-- Corner Uplink Arrow -->
-    <text x="${CARD_W - 14}" y="24" text-anchor="end" fill="${color}" fill-opacity="0.75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">&#8599;</text>
-  </g>`;
-    })
-    .join("\n");
-
-  return `<svg width="1000" height="${totalHeight}" viewBox="0 0 1000 ${totalHeight}" fill="none" xmlns="http://www.w3.org/2000/svg">
+function buildHeaderSVG(count) {
+  return `<svg width="1000" height="58" viewBox="0 0 1000 58" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
-    @keyframes microFloat {
-      0%, 100% { transform: translateY(2.2px); }
-      50% { transform: translateY(-2.2px); }
-    }
     @keyframes scanSweep {
       0% { transform: translateX(-260px); }
       100% { transform: translateX(1060px); }
@@ -180,112 +129,155 @@ function buildConnectSVG(items) {
       100% { transform: translateX(1040px); }
     }
     @keyframes softBreath {
-      0%, 100% { opacity: 0.38; }
+      0%, 100% { opacity: 0.35; }
       50% { opacity: 1; }
     }
-
-    .float { animation: microFloat 3.2s ease-in-out infinite; }
     .sweep { animation: scanSweep 5.2s ease-in-out infinite; }
     .rail { animation: railPulse 4.2s linear infinite; }
-    .railReverse { animation: railPulse 4.8s linear infinite reverse; }
-    .breath { animation: softBreath 3s ease-in-out infinite; }
+    .breath { animation: softBreath 2.8s ease-in-out infinite; }
   </style>
 
   <defs>
-    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="${totalHeight}" gradientUnits="userSpaceOnUse">
+    <linearGradient id="barBg" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#05070A"/>
-      <stop offset="100%" stop-color="#020203"/>
+      <stop offset="50%" stop-color="#0E0F12"/>
+      <stop offset="100%" stop-color="#05070A"/>
     </linearGradient>
-
-    <pattern id="hexGrid" width="30" height="51.96" patternUnits="userSpaceOnUse">
-      <path d="M15 0 L30 8.66 L30 25.98 L15 34.64 L0 25.98 L0 8.66 Z" fill="none" stroke="#02FFFF" stroke-opacity="0.035" stroke-width="0.75"/>
-    </pattern>
-
-    <linearGradient id="tileBg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0E0F12" stop-opacity="0.96"/>
-      <stop offset="100%" stop-color="#05070A" stop-opacity="0.92"/>
-    </linearGradient>
-
     <linearGradient id="laserBeam" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#02FFFF" stop-opacity="0"/>
       <stop offset="50%" stop-color="#02FFFF" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
     </linearGradient>
-
     <linearGradient id="pulseGrad" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#02FFFF" stop-opacity="0"/>
       <stop offset="50%" stop-color="#02FFFF" stop-opacity="1"/>
       <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
     </linearGradient>
-
-    <clipPath id="headerClip">
-      <rect x="2" y="2" width="996" height="52" rx="12"/>
-    </clipPath>
-
-    <clipPath id="topRailClip">
-      <rect x="34" y="50" width="932" height="4"/>
-    </clipPath>
-
-    <clipPath id="botRailClip">
-      <rect x="34" y="${footerRailY - 2}" width="932" height="4"/>
-    </clipPath>
-
+    <clipPath id="frameClip"><rect x="1" y="1" width="998" height="56" rx="12"/></clipPath>
+    <clipPath id="railClip"><rect x="20" y="51" width="960" height="4"/></clipPath>
     <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="2.2" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <filter id="iconGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="1.4" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
 
-  <!-- Main Unified HUD Container -->
-  <rect x="1" y="1" width="998" height="${totalHeight - 2}" rx="14" fill="url(#panelBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5"/>
-  <rect x="1" y="1" width="998" height="${totalHeight - 2}" rx="14" fill="url(#hexGrid)"/>
-
-  <!-- Animated Glass Laser Sweep Across Header -->
-  <g clip-path="url(#headerClip)">
-    <polygon class="sweep" points="0,0 220,0 180,56 -40,56" fill="url(#laserBeam)"/>
+  <rect x="1" y="1" width="998" height="56" rx="12" fill="url(#barBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5"/>
+  <g clip-path="url(#frameClip)">
+    <polygon class="sweep" points="0,0 220,0 180,58 -40,58" fill="url(#laserBeam)"/>
   </g>
 
-  <!-- HUD Corner Brackets -->
-  <path d="M18 38 V18 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M962 18 H982 V38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M18 ${totalHeight - 38} V${totalHeight - 18} H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M962 ${totalHeight - 18} H982 V${totalHeight - 38}" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <path d="M16 32 V14 H34" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <path d="M966 14 H984 V32" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
 
-  <!-- Section Header -->
-  <circle class="breath" cx="42" cy="35" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
-  <text x="54" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">ESTABLISH UPLINK</text>
-  <text x="966" y="40" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
-    COMMS <tspan fill="#02FFFF">&#8226;</tspan> ${items.length} CHANNELS
+  <circle class="breath" cx="38" cy="29" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
+  <text x="52" y="34" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">ESTABLISH UPLINK</text>
+  <text x="966" y="34" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
+    COMMS <tspan fill="#02FFFF">&#8226;</tspan> ${count} CHANNELS
   </text>
 
-  <!-- Top Cyan Energy Rail -->
-  <line x1="34" y1="52" x2="966" y2="52" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
-  <g clip-path="url(#topRailClip)">
-    <rect class="rail" x="0" y="51" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
+  <line x1="20" y1="53" x2="980" y2="53" stroke="#02FFFF" stroke-opacity="0.18" stroke-width="1"/>
+  <g clip-path="url(#railClip)">
+    <rect class="rail" x="0" y="52" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
+  </g>
+</svg>
+`;
+}
+
+function buildButtonSVG(item, idx) {
+  const color = item.color || "#02FFFF";
+  const delay = -(idx * 0.45).toFixed(2);
+
+  return `<svg width="236" height="74" viewBox="0 0 236 74" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes microFloat {
+      0%, 100% { transform: translateY(2.2px); }
+      50% { transform: translateY(-2.2px); }
+    }
+    @keyframes softBreath {
+      0%, 100% { opacity: 0.38; }
+      50% { opacity: 1; }
+    }
+    .float { animation: microFloat 3.2s ease-in-out infinite; animation-delay: ${delay}s; }
+    .breath { animation: softBreath 3s ease-in-out infinite; animation-delay: ${delay}s; }
+  </style>
+
+  <defs>
+    <linearGradient id="tileBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E0F12" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#05070A" stop-opacity="0.94"/>
+    </linearGradient>
+    <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="iconGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="234" height="72" rx="12" fill="url(#tileBg)" stroke="${color}" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="1" y="16" width="3.5" height="42" rx="1.75" fill="${color}" filter="url(#neon)"/>
+
+  <circle class="breath" cx="38" cy="37" r="21" fill="${color}" fill-opacity="0.1" stroke="${color}" stroke-opacity="0.42" stroke-width="1" stroke-dasharray="3.5 2.5"/>
+  <g transform="translate(38, 37)">
+    <g class="float" filter="url(#iconGlow)">
+      ${getIconMarkup(item.icon, color)}
+    </g>
   </g>
 
-  <!-- ==================== SOCIAL CHANNELS GRID (4 PER ROW) ==================== -->
-${cardsMarkup}
+  <text x="70" y="33" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.5">${escapeXml(item.name)}</text>
+  <text x="70" y="51" fill="${color}" fill-opacity="0.94" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2">${escapeXml(item.handle)}</text>
+  <text x="222" y="24" text-anchor="end" fill="${color}" fill-opacity="0.78" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">&#8599;</text>
+</svg>
+`;
+}
 
-  <!-- ==================== CLOSING TELEMETRY FOOTER ==================== -->
-  <line x1="34" y1="${footerRailY}" x2="966" y2="${footerRailY}" stroke="#02FFFF" stroke-opacity="0.18" stroke-width="1"/>
+function buildFooterSVG() {
+  return `<svg width="1000" height="58" viewBox="0 0 1000 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes railPulse {
+      0% { transform: translateX(-160px); }
+      100% { transform: translateX(1040px); }
+    }
+    @keyframes softBreath {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    .railReverse { animation: railPulse 4.8s linear infinite reverse; }
+    .breath { animation: softBreath 2.8s ease-in-out infinite; }
+  </style>
+
+  <defs>
+    <linearGradient id="footBg" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05070A"/>
+      <stop offset="50%" stop-color="#0A0D12"/>
+      <stop offset="100%" stop-color="#05070A"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#02FFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="botRailClip"><rect x="20" y="8" width="960" height="4"/></clipPath>
+    <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="56" rx="12" fill="url(#footBg)" stroke="#02FFFF" stroke-opacity="0.24" stroke-width="1.2"/>
+
+  <line x1="20" y1="10" x2="980" y2="10" stroke="#02FFFF" stroke-opacity="0.18" stroke-width="1"/>
   <g clip-path="url(#botRailClip)">
-    <rect class="railReverse" x="0" y="${footerRailY - 1}" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
+    <rect class="railReverse" x="0" y="9" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
   </g>
 
-  <circle class="breath" cx="246" cy="${footerRailY + 26}" r="3" fill="#02FFFF" filter="url(#neon)"/>
-  <text x="508" y="${footerRailY + 30}" text-anchor="middle" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
+  <path d="M16 28 V44 H32" stroke="#02FFFF" stroke-width="1.6" stroke-opacity="0.8"/>
+  <path d="M968 44 H984 V28" stroke="#02FFFF" stroke-width="1.6" stroke-opacity="0.8"/>
+
+  <circle class="breath" cx="246" cy="34" r="3" fill="#02FFFF" filter="url(#neon)"/>
+  <text x="508" y="38" text-anchor="middle" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
     NODE: <tspan fill="#02FFFF" font-weight="700">${escapeXml(FOOTER_NODE)}</tspan>
     &#160;&#160;&#8226;&#160;&#160;${escapeXml(FOOTER_NAME)}
     &#160;&#160;&#8226;&#160;&#160;<tspan fill="#02FFFF" font-weight="700">${escapeXml(FOOTER_STATUS)}</tspan>
@@ -294,8 +286,65 @@ ${cardsMarkup}
 `;
 }
 
-const svg = buildConnectSVG(SOCIALS);
-const outPath = path.resolve("assets/connect-hud.svg");
-fs.mkdirSync(path.dirname(outPath), { recursive: true });
-fs.writeFileSync(outPath, svg, "utf8");
-console.log(`Generated assets/connect-hud.svg (${SOCIALS.length} channels)`);
+function updateReadme(items) {
+  const readmePath = path.resolve("README.md");
+  if (!fs.existsSync(readmePath)) return;
+
+  const startTag = "<!-- CONNECT_HUD:START -->";
+  const endTag = "<!-- CONNECT_HUD:END -->";
+  const content = fs.readFileSync(readmePath, "utf8");
+
+  const startIdx = content.indexOf(startTag);
+  const endIdx = content.indexOf(endTag);
+
+  if (startIdx === -1 || endIdx === -1 || endIdx < startIdx) {
+    console.warn("CONNECT_HUD markers not found in README.md — skipping README update.");
+    return;
+  }
+
+  // Group into rows of 4 clickable SVG buttons
+  const rows = [];
+  for (let i = 0; i < items.length; i += 4) {
+    const chunk = items.slice(i, i + 4);
+    const links = chunk
+      .map((item, offset) => {
+        const idx = i + offset;
+        return `  <a href="${escapeXml(item.url)}"><img src="./assets/connect/social-${idx}.svg" width="23.8%" alt="${escapeXml(item.name)}" /></a>`;
+      })
+      .join("\n  &nbsp;\n");
+    rows.push(`<p align="center">\n${links}\n</p>`);
+  }
+
+  const block = `<div align="center">
+  <img src="./assets/connect/header.svg" width="100%" alt="Establish Uplink Header" />
+</div>
+
+${rows.join("\n\n")}
+
+<div align="center">
+  <img src="./assets/connect/footer.svg" width="100%" alt="Closing Telemetry Bar" />
+</div>`;
+
+  const updated =
+    content.slice(0, startIdx + startTag.length) +
+    "\n" +
+    block +
+    "\n" +
+    content.slice(endIdx);
+
+  fs.writeFileSync(readmePath, updated, "utf8");
+  console.log("Updated README.md with clickable Connect HUD.");
+}
+
+// Clean & regenerate assets/connect/
+fs.rmSync(OUT_DIR, { recursive: true, force: true });
+fs.mkdirSync(OUT_DIR, { recursive: true });
+
+fs.writeFileSync(path.join(OUT_DIR, "header.svg"), buildHeaderSVG(SOCIALS.length), "utf8");
+SOCIALS.forEach((item, idx) => {
+  fs.writeFileSync(path.join(OUT_DIR, `social-${idx}.svg`), buildButtonSVG(item, idx), "utf8");
+});
+fs.writeFileSync(path.join(OUT_DIR, "footer.svg"), buildFooterSVG(), "utf8");
+
+updateReadme(SOCIALS);
+console.log(`Generated clickable Connect HUD (${SOCIALS.length} channels) in assets/connect/`);
