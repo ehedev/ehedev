@@ -1,4 +1,4 @@
-name: Update 3D GitHub City SVG
+name: Update 3D GitHub City & Inspector
 
 on:
   schedule:
@@ -20,15 +20,15 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Generate live github-city.svg
+      - name: Generate live github-city.svg & inspector drawer
         env:
           GITHUB_USERNAME: ehedev
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/generate-city.mjs
 
-      - name: Commit updated SVG if changed
+      - name: Commit updated SVG and README if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-city.svg
-          git diff --staged --quiet || (git commit -m "chore: update 3D GitHub city skyline SVG" && git push)
+          git add assets/github-city.svg README.md
+          git diff --staged --quiet || (git commit -m "chore: update 3D GitHub city skyline and inspector" && git push)
