@@ -1,0 +1,62 @@
+<svg width="1000" height="58" viewBox="0 0 1000 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes scanSweep {
+      0% { transform: translateX(-260px); }
+      100% { transform: translateX(1060px); }
+    }
+    @keyframes railPulse {
+      0% { transform: translateX(-160px); }
+      100% { transform: translateX(1040px); }
+    }
+    @keyframes softBreath {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    .sweep { animation: scanSweep 5.2s ease-in-out infinite; }
+    .rail { animation: railPulse 4.2s linear infinite; }
+    .breath { animation: softBreath 2.8s ease-in-out infinite; }
+  </style>
+
+  <defs>
+    <linearGradient id="barBg" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05070A"/>
+      <stop offset="50%" stop-color="#0E0F12"/>
+      <stop offset="100%" stop-color="#05070A"/>
+    </linearGradient>
+    <linearGradient id="laserBeam" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#02FFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#02FFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frameClip"><rect x="1" y="1" width="998" height="56" rx="12"/></clipPath>
+    <clipPath id="railClip"><rect x="20" y="51" width="960" height="4"/></clipPath>
+    <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="56" rx="12" fill="url(#barBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5"/>
+  <g clip-path="url(#frameClip)">
+    <polygon class="sweep" points="0,0 220,0 180,58 -40,58" fill="url(#laserBeam)"/>
+  </g>
+
+  <path d="M16 32 V14 H34" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <path d="M966 14 H984 V32" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+
+  <circle class="breath" cx="38" cy="29" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
+  <text x="52" y="34" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">ESTABLISH UPLINK</text>
+  <text x="966" y="34" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
+    COMMS <tspan fill="#02FFFF">&#8226;</tspan> 4 CHANNELS
+  </text>
+
+  <line x1="20" y1="53" x2="980" y2="53" stroke="#02FFFF" stroke-opacity="0.18" stroke-width="1"/>
+  <g clip-path="url(#railClip)">
+    <rect class="rail" x="0" y="52" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
+  </g>
+</svg>

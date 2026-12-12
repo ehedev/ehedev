@@ -97,4 +97,21 @@
 
 <!-- ==================== 06. CONNECT & FOOTER HUD ==================== -->
 <!-- CONNECT_HUD:START -->
+<div align="center">
+  <img src="./assets/connect/header.svg" width="100%" alt="Establish Uplink Header" />
+</div>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/emadwelsayed"><img src="./assets/connect/social-0.svg" width="23.8%" alt="LINKEDIN" /></a>
+  &nbsp;
+  <a href="https://YOUR-PORTFOLIO-URL"><img src="./assets/connect/social-1.svg" width="23.8%" alt="PORTFOLIO" /></a>
+  &nbsp;
+  <a href="https://www.instagram.com/eheprog"><img src="./assets/connect/social-2.svg" width="23.8%" alt="INSTAGRAM" /></a>
+  &nbsp;
+  <a href="https://www.facebook.com/eheprog"><img src="./assets/connect/social-3.svg" width="23.8%" alt="FACEBOOK" /></a>
+</p>
+
+<div align="center">
+  <img src="./assets/connect/footer.svg" width="100%" alt="Closing Telemetry Bar" />
+</div>
 <!-- CONNECT_HUD:END -->
