@@ -76,31 +76,10 @@
 
 <!-- CITY_INSPECTOR:START -->
 <details>
-<summary><b>⚡ INSPECT CITY SECTORS &amp; PEAK TOWERS (CLICK TO EXPAND)</b></summary>
+<summary><code>⚡ INSPECT CITY SECTORS &amp; PEAK TOWERS (CLICK TO EXPAND)</code></summary>
 <br/>
-
-**TELEMETRY SNAPSHOT:** `113 TOTAL` · `8 ACTIVE DAYS` · `14.1 AVG / ACTIVE DAY` · `SYNCED 2026-12-12`
-
-#### 🏙️ Tallest Towers (Peak Contribution Days)
-
-| Rank | Date | Output | Structure Tier |
-| :---: | :---: | :---: | :---: |
-| **#01** | `Dec 7, 2026` | **33** commits | `NEON SPIRE` |
-| **#02** | `Sep 9, 2026` | **16** commits | `MID-RISE` |
-| **#03** | `Sep 11, 2026` | **14** commits | `MID-RISE` |
-| **#04** | `Sep 10, 2026` | **13** commits | `MID-RISE` |
-| **#05** | `Nov 15, 2026` | **12** commits | `MID-RISE` |
-
-#### 📡 District Activity (Last 6 Months)
-
-| District | Contributions | Active Days | Power Grid |
-| :---: | :---: | :---: | :---: |
-| **Dec 2026** | **58** | 4 days | `██████████` |
-| **Nov 2026** | **12** | 1 days | `██░░░░░░░░` |
-| **Oct 2026** | **0** | 0 days | `░░░░░░░░░░` |
-| **Sep 2026** | **43** | 3 days | `███████░░░` |
-| **Aug 2026** | **0** | 0 days | `░░░░░░░░░░` |
-| **Jul 2026** | **0** | 0 days | `░░░░░░░░░░` |
-
+<div align="center">
+  <img src="./assets/city-inspector.svg" width="100%" alt="City Sector Telemetry Inspector" />
+</div>
 </details>
 <!-- CITY_INSPECTOR:END -->
