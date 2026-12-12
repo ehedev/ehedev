@@ -43,7 +43,7 @@ const SOCIALS = [
     color: "#1877F2",
   },
   // Add more anytime — every 4 items automatically starts a new row:
-  // { name: "EMAIL", handle: "contact@ehedev.com", url: "mailto:contact@ehedev.com", icon: "email", color: "#EA4335" },
+  // { : "EMAIL", handle: "contact@ehedev.com", url: "mailto:contact@ehedev.com", icon: "email", color: "#EA4335" },
   // { name: "HUGGING FACE", handle: "@eheprog", url: "https://huggingface.co/eheprog", icon: "huggingface", color: "#FFD21E" },
   // { name: "DISCORD", handle: "@ehedev", url: "https://discord.com", icon: "discord", color: "#5865F2" },
   // { name: "WHATSAPP", handle: "Direct Uplink", url: "https://wa.me/YOURNUMBER", icon: "whatsapp", color: "#25D366" },
@@ -233,9 +233,9 @@ function buildButtonSVG(item, idx) {
     </g>
   </g>
 
-  <text x="70" y="33" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.5">${escapeXml(item.name)}</text>
-  <text x="70" y="51" fill="${color}" fill-opacity="0.94" font-family="Inter, system-ui, sans-serif" font-size="10.2">${escapeXml(item.handle)}</text>
-  <text x="222" y="24" text-anchor="end" fill="${color}" fill-opacity="0.78" font-family="Inter, system-ui, sans-serif" font-size="11">&#8599;</text>
+  <text x="70" y="33" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.5">${escapeXml(item.name)}</text>
+  <text x="70" y="51" fill="${color}" fill-opacity="0.94" font-family="Inter, system-ui, sans-serif" font-size="12.2">${escapeXml(item.handle)}</text>
+  <text x="222" y="24" text-anchor="end" fill="${color}" fill-opacity="0.78" font-family="Inter, system-ui, sans-serif" font-size="13">&#8599;</text>
 </svg>
 `;
 }
