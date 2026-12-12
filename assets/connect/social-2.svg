@@ -27,20 +27,18 @@
     </filter>
   </defs>
 
-  <rect x="1" y="1" width="234" height="72" rx="12" fill="url(#tileBg)" stroke="#E4405F" stroke-opacity="0.45" stroke-width="1.2"/>
-  <rect x="1" y="16" width="3.5" height="42" rx="1.75" fill="#E4405F" filter="url(#neon)"/>
+  <rect x="1" y="1" width="234" height="72" rx="12" fill="url(#tileBg)" stroke="#1769FF" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="1" y="16" width="3.5" height="42" rx="1.75" fill="#1769FF" filter="url(#neon)"/>
 
-  <circle class="breath" cx="38" cy="37" r="21" fill="#E4405F" fill-opacity="0.1" stroke="#E4405F" stroke-opacity="0.42" stroke-width="1" stroke-dasharray="3.5 2.5"/>
+  <circle class="breath" cx="38" cy="37" r="21" fill="#1769FF" fill-opacity="0.1" stroke="#1769FF" stroke-opacity="0.42" stroke-width="1" stroke-dasharray="3.5 2.5"/>
   <g transform="translate(38, 37)">
     <g class="float" filter="url(#iconGlow)">
       
-        <rect x="-9.5" y="-9.5" width="19" height="19" rx="5.2" fill="none" stroke="#E4405F" stroke-width="1.6"/>
-        <circle cx="0" cy="0" r="4.3" fill="none" stroke="#E4405F" stroke-width="1.6"/>
-        <circle cx="5.2" cy="-5.2" r="1.2" fill="#E4405F"/>
+        <path d="M-2.5 2.5 L2.5 -2.5 M-1 -6 L3 -6 A4 4 0 0 1 3 2 L1 2 M1 6 L-3 6 A4 4 0 0 1 -3 -2 L-1 -2" fill="none" stroke="#1769FF" stroke-width="1.6" stroke-linecap="round"/>
     </g>
   </g>
 
-  <text x="70" y="33" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.5">INSTAGRAM</text>
-  <text x="70" y="51" fill="#E4405F" fill-opacity="0.94" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2">@eheprog</text>
-  <text x="222" y="24" text-anchor="end" fill="#E4405F" fill-opacity="0.78" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">&#8599;</text>
+  <text x="70" y="33" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.5">Behance</text>
+  <text x="70" y="51" fill="#1769FF" fill-opacity="0.94" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2">/ehecreator</text>
+  <text x="222" y="24" text-anchor="end" fill="#1769FF" fill-opacity="0.78" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">&#8599;</text>
 </svg>

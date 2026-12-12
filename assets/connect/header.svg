@@ -52,7 +52,7 @@
   <circle class="breath" cx="38" cy="29" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
   <text x="52" y="34" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">ESTABLISH UPLINK</text>
   <text x="966" y="34" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
-    COMMS <tspan fill="#02FFFF">&#8226;</tspan> 4 CHANNELS
+    COMMS <tspan fill="#02FFFF">&#8226;</tspan> 5 CHANNELS
   </text>
 
   <line x1="20" y1="53" x2="980" y2="53" stroke="#02FFFF" stroke-opacity="0.18" stroke-width="1"/>

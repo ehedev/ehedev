@@ -102,13 +102,17 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/emadwelsayed"><img src="./assets/connect/social-0.svg" width="23.8%" alt="LINKEDIN" /></a>
+  <a href="https:/emadwelsayed.vercel.app"><img src="./assets/connect/social-0.svg" width="23.8%" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://YOUR-PORTFOLIO-URL"><img src="./assets/connect/social-1.svg" width="23.8%" alt="PORTFOLIO" /></a>
+  <a href="https://www.linkedin.com/in/emadwelsayed"><img src="./assets/connect/social-1.svg" width="23.8%" alt="Linkedin" /></a>
   &nbsp;
-  <a href="https://www.instagram.com/eheprog"><img src="./assets/connect/social-2.svg" width="23.8%" alt="INSTAGRAM" /></a>
+  <a href="https://www.behance.net/ehecreator"><img src="./assets/connect/social-2.svg" width="23.8%" alt="Behance" /></a>
   &nbsp;
-  <a href="https://www.facebook.com/eheprog"><img src="./assets/connect/social-3.svg" width="23.8%" alt="FACEBOOK" /></a>
+  <a href="https://www.instagram.com/eheprog"><img src="./assets/connect/social-3.svg" width="23.8%" alt="Instagram" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.facebook.com/eheprog"><img src="./assets/connect/social-4.svg" width="23.8%" alt="Facebook" /></a>
 </p>
 
 <div align="center">
