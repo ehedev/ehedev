@@ -8,28 +8,35 @@ import path from "node:path";
 // =========================================================================
 const SOCIALS = [
   {
-    name: "LINKEDIN",
+    name: "Portfolio",
+    handle: "emadwelsayed.vercel.app",
+    url: "https:/emadwelsayed.vercel.app",
+    icon: "portfolio",
+    color: "#02FFFF",
+  },
+  {
+    name: "Linkedin",
     handle: "/in/emadwelsayed",
     url: "https://www.linkedin.com/in/emadwelsayed",
     icon: "linkedin",
     color: "#0A66C2",
   },
   {
-    name: "PORTFOLIO",
-    handle: "ehedev.vercel.app",
-    url: "https://YOUR-PORTFOLIO-URL",
-    icon: "portfolio",
-    color: "#02FFFF",
+    name: "Behance",
+    handle: "/ehecreator",
+    url: "https://www.behance.net/ehecreator",
+    icon: "behance",
+    color: "#1769FF",
   },
   {
-    name: "INSTAGRAM",
+    name: "Instagram",
     handle: "@eheprog",
     url: "https://www.instagram.com/eheprog",
     icon: "instagram",
     color: "#E4405F",
   },
   {
-    name: "FACEBOOK",
+    name: "Facebook",
     handle: "/eheprog",
     url: "https://www.facebook.com/eheprog",
     icon: "facebook",
