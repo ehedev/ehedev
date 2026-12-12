@@ -53,14 +53,14 @@
 
 <br/>
 
-<!-- ==================== 03. PROFILE TROPHIES ==================== -->
+<!-- GITHUB STREAK STATS -->
 <div align="center">
-  <img src="./assets/profile-trophies.svg?v=2" width="100%" alt="Profile Trophies HUD" />
+  <img src="https://github-readme-activity-graph-pink.vercel.app/graph?username=ehedev&bg_color=05070a&color=c7c6c6&line=02ffff&point=ffffff&area=true&area_color=02ffff&border_color=0a3d40&title_color=02ffff&radius=12&custom_title=CONTRIBUTION+PULSE+%2F%2F+30D+WAVEFORM" width="68%" alt="GitHub Streak Stats" />
 </div>
 
 <br/>
 
-<!-- GITHUB STREAK STATS -->
+<!-- ==================== 03. PROFILE TROPHIES ==================== -->
 <div align="center">
-  <img src="https://github-readme-activity-graph-pink.vercel.app/graph?username=ehedev&bg_color=05070a&color=c7c6c6&line=02ffff&point=ffffff&area=true&area_color=02ffff&border_color=0a3d40&title_color=02ffff&radius=12&custom_title=CONTRIBUTION+PULSE+%2F%2F+30D+WAVEFORM" width="68%" alt="GitHub Streak Stats" />
+  <img src="./assets/profile-trophies.svg?v=2" width="100%" alt="Profile Trophies HUD" />
 </div>
