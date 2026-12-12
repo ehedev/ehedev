@@ -114,9 +114,9 @@
     <rect x="37" y="132" width="72" height="19" rx="9.5" fill="#02FFFF" fill-opacity="0.15" stroke="#02FFFF" stroke-opacity="0.52" stroke-width="1"/>
     <text x="73" y="145" text-anchor="middle" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1">RANK B</text>
 
-    <text x="73" y="172" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">187 Commits</text>
+    <text x="73" y="172" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">203 Commits</text>
     <rect x="18" y="188" width="110" height="5" rx="2.5" fill="#181C24"/>
-    <rect x="18" y="188" width="82" height="5" rx="2.5" fill="#02FFFF" filter="url(#neon)"/>
+    <rect x="18" y="188" width="89" height="5" rx="2.5" fill="#02FFFF" filter="url(#neon)"/>
   </g>
 
   <g transform="translate(190, 72)">
