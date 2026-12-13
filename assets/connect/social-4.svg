@@ -41,6 +41,6 @@
   </g>
 
   <text x="70" y="33" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" letter-spacing="1.5">BetterStack</text>
-  <text x="70" y="51" fill="#5056ED" fill-opacity="0.94" font-family="Inter, system-ui, sans-serif" font-size="13.2">Monitoring Systems Status</text>
+  <text x="70" y="51" fill="#5056ED" fill-opacity="0.94" font-family="Inter, system-ui, sans-serif" font-size="13.2">Monitoring Systems</text>
   <text x="222" y="24" text-anchor="end" fill="#5056ED" fill-opacity="0.78" font-family="Inter, system-ui, sans-serif" font-size="15">&#8599;</text>
 </svg>
