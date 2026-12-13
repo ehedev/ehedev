@@ -372,7 +372,7 @@ function updateReadme(items) {
     const links = chunk
       .map((item, offset) => {
         const idx = i + offset;
-        return `  <a href="${escapeXml(item.url)}"><img src="./assets/connect/social-${idx}.svg" width="23.8%" alt="${escapeXml(item.name)}" /></a>`;
+        return `  <a href="${escapeXml(item.url)}" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-${idx}.svg" width="23.8%" alt="${escapeXml(item.name)}" /></a>`;
       })
       .join("\n  &nbsp;\n");
     rows.push(`<p align="center">\n${links}\n</p>`);
