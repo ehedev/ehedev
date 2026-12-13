@@ -9,44 +9,88 @@ import path from "node:path";
 const SOCIALS = [
   {
     name: "Portfolio",
-    handle: "emadwelsayed.vercel.app",
+    handle: "Discover Who am I",
     url: "https:/emadwelsayed.vercel.app",
     icon: "portfolio",
     color: "#02FFFF",
   },
   {
     name: "Linkedin",
-    handle: "/in/emadwelsayed",
+    handle: "Professional Network",
     url: "https://www.linkedin.com/in/emadwelsayed",
     icon: "linkedin",
     color: "#0A66C2",
   },
   {
     name: "Behance",
-    handle: "/ehecreator",
+    handle: "Projects Gallery",
     url: "https://www.behance.net/ehecreator",
     icon: "behance",
     color: "#1769FF",
   },
   {
-    name: "Instagram",
-    handle: "@eheprog",
-    url: "https://www.instagram.com/eheprog",
-    icon: "instagram",
-    color: "#E4405F",
+    name: "HuggingFace",
+    handle: "AI Models Profile",
+    url: "https://huggingface.co/eheprog",
+    icon: "huggingface",
+    color: "#FFD21E",
+  },
+  {
+    name: "BetterStack",
+    handle: "Monitoring Systems Status",
+    url: "https://emadwelsayed.betteruptime.com/",
+    icon: "betterstack",
+    color: "#5056ED",
+  },
+  {
+    name: "Cal.com",
+    handle: "Schedule a Meeting",
+    url: "https://cal.com/emadwelsayed/",
+    icon: "calcom",
+    color: "#E7E9EA",
+  },
+  {
+    name: "Email",
+    handle: "Get in Touch",
+    url: "mailto:emadprog@icloud.com",
+    icon: "email",
+    color: "#EA4335",
+  },
+  {
+    name: "Discord",
+    handle: "Community Hub",
+    url: "https://discord.com/users/697356180816920637",
+    icon: "discord",
+    color: "#5865F2",
+  },
+  {
+    name: "WhatsApp",
+    handle: "Have a Chat with me!",
+    url: "https://wa.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!",
+    icon: "whatsapp",
+    color: "#25D366",
+  },
+  {
+    name: "Telegram",
+    handle: "Reach Out Instantly",
+    url: "https://t.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!",
+    icon: "telegram",
+    color: "#26A5E4",
   },
   {
     name: "Facebook",
-    handle: "/eheprog",
+    handle: "Social Profile",
     url: "https://www.facebook.com/eheprog",
     icon: "facebook",
     color: "#1877F2",
   },
-  // Add more anytime — every 4 items automatically starts a new row:
-  // { : "EMAIL", handle: "contact@ehedev.com", url: "mailto:contact@ehedev.com", icon: "email", color: "#EA4335" },
-  // { name: "HUGGING FACE", handle: "@eheprog", url: "https://huggingface.co/eheprog", icon: "huggingface", color: "#FFD21E" },
-  // { name: "DISCORD", handle: "@ehedev", url: "https://discord.com", icon: "discord", color: "#5865F2" },
-  // { name: "WHATSAPP", handle: "Direct Uplink", url: "https://wa.me/YOURNUMBER", icon: "whatsapp", color: "#25D366" },
+  {
+    name: "Instagram",
+    handle: "Follow Along",
+    url: "https://www.instagram.com/eheprog",
+    icon: "instagram",
+    color: "#833AB4",
+  },
 ];
 
 const FOOTER_NODE = "EHEDEV";
@@ -64,42 +108,43 @@ function escapeXml(str) {
 
 function getIconMarkup(type, color) {
   switch (type) {
-    case "linkedin":
-      return `
-        <rect x="-10" y="-10" width="20" height="20" rx="4" fill="none" stroke="${color}" stroke-width="1.6"/>
-        <circle cx="-4.5" cy="-4.5" r="1.4" fill="${color}"/>
-        <path d="M-4.5 -1 V5.5 M0 5.5 V-1 M0 1.2 C0 -1.2 4.8 -1.4 4.8 1.4 V5.5" fill="none" stroke="${color}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>`;
     case "portfolio":
       return `
         <circle cx="0" cy="0" r="9.5" fill="none" stroke="${color}" stroke-width="1.6"/>
         <ellipse cx="0" cy="0" rx="4.5" ry="9.5" fill="none" stroke="${color}" stroke-width="1.3"/>
         <line x1="-9.5" y1="0" x2="9.5" y2="0" stroke="${color}" stroke-width="1.3"/>
         <path d="M-7.5 -4.8 H7.5 M-7.5 4.8 H7.5" stroke="${color}" stroke-opacity="0.7" stroke-width="1"/>`;
-    case "instagram":
+    case "linkedin":
       return `
-        <rect x="-9.5" y="-9.5" width="19" height="19" rx="5.2" fill="none" stroke="${color}" stroke-width="1.6"/>
-        <circle cx="0" cy="0" r="4.3" fill="none" stroke="${color}" stroke-width="1.6"/>
-        <circle cx="5.2" cy="-5.2" r="1.2" fill="${color}"/>`;
-    case "facebook":
-      return `
-        <circle cx="0" cy="0" r="9.5" fill="none" stroke="${color}" stroke-width="1.6"/>
-        <path d="M2.8 -4.5 H1.2 C-0.4 -4.5 -1 -3.6 -1 -2.1 V6.5 M-3.5 0 H2.6" fill="none" stroke="${color}" stroke-width="1.8" stroke-linecap="round"/>`;
+        <rect x="-10" y="-10" width="20" height="20" rx="4" fill="none" stroke="${color}" stroke-width="1.6"/>
+        <circle cx="-4.5" cy="-4.5" r="1.4" fill="${color}"/>
+        <path d="M-4.5 -1 V5.5 M0 5.5 V-1 M0 1.2 C0 -1.2 4.8 -1.4 4.8 1.4 V5.5" fill="none" stroke="${color}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>`;
     case "github":
       return `
         <circle cx="0" cy="0" r="9.5" fill="none" stroke="${color}" stroke-width="1.5"/>
         <path d="M-3 6.5 V4.2 C-5.8 4.8 -6.4 3 -6.4 3 C-6.9 1.8 -7.5 1.5 -7.5 1.5 C-8.4 0.9 -7.4 0.9 -7.4 0.9 C-6.4 1 -5.8 2 -5.8 2 C-4.9 3.5 -3.5 3.1 -2.9 2.8 C-2.8 2.1 -2.5 1.7 -2.2 1.4 C-4.4 1.1 -6.8 0.3 -6.8 -3.5 C-6.8 -4.6 -6.4 -5.5 -5.8 -6.2 C-5.9 -6.5 -6.2 -7.5 -5.7 -8.8 C-5.7 -8.8 -4.9 -9.1 -3 -7.8 C-2.2 -8 -1.1 -8.1 0 -8.1 C1.1 -8.1 2.2 -8 3 -7.8 C4.9 -9.1 5.7 -8.8 5.7 -8.8 C6.2 -7.5 5.9 -6.5 5.8 -6.2 C6.4 -5.5 6.8 -4.6 6.8 -3.5 C6.8 0.3 4.4 1.1 2.2 1.4 C2.6 1.7 3 2.4 3 3.5 V6.5" fill="none" stroke="${color}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>`;
-    case "x":
+    case "behance":
       return `
-        <path d="M-7.5 -7.5 L7.5 7.5 M7.5 -7.5 L-7.5 7.5" stroke="${color}" stroke-width="2.1" stroke-linecap="round"/>
-        <path d="M-8.5 -7.5 H-4.5 M4.5 7.5 H8.5" stroke="${color}" stroke-width="1.8" stroke-linecap="round"/>`;
+        <text x="-0.5" y="5" text-anchor="middle" fill="${color}" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="-0.4">Be</text>
+        <rect x="1.2" y="-5.2" width="6.8" height="1.7" rx="0.6" fill="${color}"/>`;
+    case "huggingface":
+      return `
+        <circle cx="0" cy="0" r="9.5" fill="none" stroke="${color}" stroke-width="1.6"/>
+        <circle cx="-3.3" cy="-2" r="1.3" fill="${color}"/>
+        <circle cx="3.3" cy="-2" r="1.3" fill="${color}"/>
+        <path d="M-4.2 2.2 C-2.5 5 2.5 5 4.2 2.2" fill="none" stroke="${color}" stroke-width="1.6" stroke-linecap="round"/>`;
+    case "betterstack":
+      return `
+        <rect x="-8.5" y="0.5" width="3.8" height="9" rx="1.9" transform="rotate(-14 -6.6 5)" fill="none" stroke="${color}" stroke-width="1.5"/>
+        <rect x="-2" y="-5" width="3.8" height="14.5" rx="1.9" transform="rotate(-14 -0.1 2.2)" fill="none" stroke="${color}" stroke-width="1.5"/>
+        <rect x="4.5" y="-9.5" width="3.8" height="19" rx="1.9" transform="rotate(-14 6.4 0)" fill="none" stroke="${color}" stroke-width="1.5"/>`;
+    case "calcom":
+      return `
+        <text x="0" y="3" text-anchor="middle" fill="${color}" font-family="Inter, -apple-system, BlinkMacSystemFont, system-ui, sans-serif" font-size="8.4" font-weight="800" letter-spacing="-0.25">Cal.com</text>`;
     case "email":
       return `
         <rect x="-10" y="-7" width="20" height="14" rx="2.5" fill="none" stroke="${color}" stroke-width="1.6"/>
         <path d="M-9 -5.5 L0 1.5 L9 -5.5" fill="none" stroke="${color}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>`;
-    case "youtube":
-      return `
-        <rect x="-10.5" y="-7.2" width="21" height="14.4" rx="4" fill="none" stroke="${color}" stroke-width="1.6"/>
-        <polygon points="-2.5,-3.6 4.5,0 -2.5,3.6" fill="${color}"/>`;
     case "discord":
       return `
         <path d="M-7.5 -5.5 C-5.5 -6.5 -3.5 -7 -3.5 -7 L-2.8 -5.5 C-1 -5.8 1 -5.8 2.8 -5.5 L3.5 -7 C3.5 -7 5.5 -6.5 7.5 -5.5 C9.5 -2 10 2.5 9.2 5.5 C7.2 7 4.8 7.5 4.8 7.5 L3.7 5.8 C1.3 6.5 -1.3 6.5 -3.7 5.8 L-4.8 7.5 C-4.8 7.5 -7.2 7 -9.2 5.5 C-10 2.5 -9.5 -2 -7.5 -5.5 Z" fill="none" stroke="${color}" stroke-width="1.4" stroke-linejoin="round"/>
@@ -112,12 +157,23 @@ function getIconMarkup(type, color) {
     case "telegram":
       return `
         <path d="M9 -7.5 L-9.5 -0.5 L-3.5 1.8 L5.5 -4.2 L-0.8 3.2 L-0.8 7.5 L2.6 4.4 L6.5 7.2 Z" fill="none" stroke="${color}" stroke-width="1.5" stroke-linejoin="round"/>`;
-    case "huggingface":
+    case "facebook":
       return `
         <circle cx="0" cy="0" r="9.5" fill="none" stroke="${color}" stroke-width="1.6"/>
-        <circle cx="-3.3" cy="-2" r="1.3" fill="${color}"/>
-        <circle cx="3.3" cy="-2" r="1.3" fill="${color}"/>
-        <path d="M-4.2 2.2 C-2.5 5 2.5 5 4.2 2.2" fill="none" stroke="${color}" stroke-width="1.6" stroke-linecap="round"/>`;
+        <path d="M2.8 -4.5 H1.2 C-0.4 -4.5 -1 -3.6 -1 -2.1 V6.5 M-3.5 0 H2.6" fill="none" stroke="${color}" stroke-width="1.8" stroke-linecap="round"/>`;
+    case "instagram":
+      return `
+        <rect x="-9.5" y="-9.5" width="19" height="19" rx="5.2" fill="none" stroke="${color}" stroke-width="1.6"/>
+        <circle cx="0" cy="0" r="4.3" fill="none" stroke="${color}" stroke-width="1.6"/>
+        <circle cx="5.2" cy="-5.2" r="1.2" fill="${color}"/>`;
+    case "x":
+      return `
+        <path d="M-7.5 -7.5 L7.5 7.5 M7.5 -7.5 L-7.5 7.5" stroke="${color}" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M-8.5 -7.5 H-4.5 M4.5 7.5 H8.5" stroke="${color}" stroke-width="1.8" stroke-linecap="round"/>`;
+    case "youtube":
+      return `
+        <rect x="-10.5" y="-7.2" width="21" height="14.4" rx="4" fill="none" stroke="${color}" stroke-width="1.6"/>
+        <polygon points="-2.5,-3.6 4.5,0 -2.5,3.6" fill="${color}"/>`;
     default:
       return `
         <path d="M-2.5 2.5 L2.5 -2.5 M-1 -6 L3 -6 A4 4 0 0 1 3 2 L1 2 M1 6 L-3 6 A4 4 0 0 1 -3 -2 L-1 -2" fill="none" stroke="${color}" stroke-width="1.6" stroke-linecap="round"/>`;
@@ -233,9 +289,9 @@ function buildButtonSVG(item, idx) {
     </g>
   </g>
 
-  <text x="70" y="33" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.5">${escapeXml(item.name)}</text>
-  <text x="70" y="51" fill="${color}" fill-opacity="0.94" font-family="Inter, system-ui, sans-serif" font-size="12.2">${escapeXml(item.handle)}</text>
-  <text x="222" y="24" text-anchor="end" fill="${color}" fill-opacity="0.78" font-family="Inter, system-ui, sans-serif" font-size="13">&#8599;</text>
+  <text x="70" y="33" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" letter-spacing="1.5">${escapeXml(item.name)}</text>
+  <text x="70" y="51" fill="${color}" fill-opacity="0.94" font-family="Inter, system-ui, sans-serif" font-size="13.2">${escapeXml(item.handle)}</text>
+  <text x="222" y="24" text-anchor="end" fill="${color}" fill-opacity="0.78" font-family="Inter, system-ui, sans-serif" font-size="15">&#8599;</text>
 </svg>
 `;
 }
