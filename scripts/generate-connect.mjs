@@ -37,7 +37,7 @@ const SOCIALS = [
   },
   {
     name: "BetterStack",
-    handle: "Monitoring Systems Status",
+    handle: "Monitoring Systems",
     url: "https://emadwelsayed.betteruptime.com/",
     icon: "betterstack",
     color: "#5056ED",
@@ -152,8 +152,8 @@ function getIconMarkup(type, color) {
         <circle cx="3.4" cy="0.5" r="1.4" fill="${color}"/>`;
     case "whatsapp":
       return `
-        <path d="M-7 7.5 L-5.8 3.6 A8.5 8.5 0 1 1 -2.5 6.8 Z" fill="none" stroke="${color}" stroke-width="1.5" stroke-linejoin="round"/>
-        <path d="M-3.2 -2.8 C-2.5 -3.4 -1.6 -2.2 -1.3 -1.4 C-1 -0.8 -1.6 -0.3 -1.2 0.3 C-0.6 1.2 0.4 1.9 1.3 2.3 C1.9 2.6 2.3 2 2.9 2.3 C3.7 2.7 4.6 3.5 4 4.2 C3.1 5.2 1 4.6 -1.1 2.8 C-3.2 1 -4.1 -1.8 -3.2 -2.8 Z" fill="${color}"/>`;
+        <path d="M-8.2 8.2 L-7.36 4.25 A8.5 8.5 0 1 1 -4.0 7.5 Z" fill="none" stroke="${color}" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M-3.1 -3.9 C-2.4 -4.5 -1.5 -3.3 -1.2 -2.5 C-0.9 -1.9 -1.5 -1.4 -1.1 -0.8 C-0.5 0.1 0.5 0.8 1.4 1.2 C2.0 1.5 2.4 0.9 3.0 1.2 C3.8 1.6 4.7 2.4 4.1 3.1 C3.2 4.1 1.1 3.5 -1.0 1.7 C-3.1 -0.1 -4.0 -2.9 -3.1 -3.9 Z" fill="${color}"/>`;
     case "telegram":
       return `
         <path d="M9 -7.5 L-9.5 -0.5 L-3.5 1.8 L5.5 -4.2 L-0.8 3.2 L-0.8 7.5 L2.6 4.4 L6.5 7.2 Z" fill="none" stroke="${color}" stroke-width="1.5" stroke-linejoin="round"/>`;
