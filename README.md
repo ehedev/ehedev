@@ -1,6 +1,6 @@
 <!-- ==================== 00. HUD HERO HEADER ==================== -->
 <div align="center">
-  <a href="https://emadwelsayed.vercel.app">
+  <a>
     <img src="./assets/hero-header.svg?v=2" width="100%" alt="Emad Wagih Elsayed Header" />
   </a>
 </div>
