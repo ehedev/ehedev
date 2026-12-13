@@ -95,7 +95,7 @@
 
 <br/>
 
-<!-- ==================== 06. CONNECT & FOOTER HUD ==================== -->
+<!-- =================== 06. CONNECT & FOOTER HUD =================== -->
 <!-- CONNECT_HUD:START -->
 <div align="center">
   <img src="./assets/connect/header.svg" width="100%" alt="Establish Uplink Header" />
