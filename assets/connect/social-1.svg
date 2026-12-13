@@ -40,7 +40,7 @@
     </g>
   </g>
 
-  <text x="70" y="33" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.5">Linkedin</text>
-  <text x="70" y="51" fill="#0A66C2" fill-opacity="0.94" font-family="Inter, system-ui, sans-serif" font-size="12.2">/in/emadwelsayed</text>
-  <text x="222" y="24" text-anchor="end" fill="#0A66C2" fill-opacity="0.78" font-family="Inter, system-ui, sans-serif" font-size="13">&#8599;</text>
+  <text x="70" y="33" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" letter-spacing="1.5">Linkedin</text>
+  <text x="70" y="51" fill="#0A66C2" fill-opacity="0.94" font-family="Inter, system-ui, sans-serif" font-size="13.2">Professional Network</text>
+  <text x="222" y="24" text-anchor="end" fill="#0A66C2" fill-opacity="0.78" font-family="Inter, system-ui, sans-serif" font-size="15">&#8599;</text>
 </svg>

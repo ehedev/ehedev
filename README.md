@@ -108,11 +108,27 @@
   &nbsp;
   <a href="https://www.behance.net/ehecreator"><img src="./assets/connect/social-2.svg" width="23.8%" alt="Behance" /></a>
   &nbsp;
-  <a href="https://www.instagram.com/eheprog"><img src="./assets/connect/social-3.svg" width="23.8%" alt="Instagram" /></a>
+  <a href="https://huggingface.co/eheprog"><img src="./assets/connect/social-3.svg" width="23.8%" alt="HuggingFace" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.facebook.com/eheprog"><img src="./assets/connect/social-4.svg" width="23.8%" alt="Facebook" /></a>
+  <a href="https://emadwelsayed.betteruptime.com/"><img src="./assets/connect/social-4.svg" width="23.8%" alt="BetterStack" /></a>
+  &nbsp;
+  <a href="https://cal.com/emadwelsayed/"><img src="./assets/connect/social-5.svg" width="23.8%" alt="Cal.com" /></a>
+  &nbsp;
+  <a href="mailto:emadprog@icloud.com"><img src="./assets/connect/social-6.svg" width="23.8%" alt="Email" /></a>
+  &nbsp;
+  <a href="https://discord.com/users/697356180816920637"><img src="./assets/connect/social-7.svg" width="23.8%" alt="Discord" /></a>
+</p>
+
+<p align="center">
+  <a href="https://wa.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!"><img src="./assets/connect/social-8.svg" width="23.8%" alt="WhatsApp" /></a>
+  &nbsp;
+  <a href="https://t.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!"><img src="./assets/connect/social-9.svg" width="23.8%" alt="Telegram" /></a>
+  &nbsp;
+  <a href="https://www.facebook.com/eheprog"><img src="./assets/connect/social-10.svg" width="23.8%" alt="Facebook" /></a>
+  &nbsp;
+  <a href="https://www.instagram.com/eheprog"><img src="./assets/connect/social-11.svg" width="23.8%" alt="Instagram" /></a>
 </p>
 
 <div align="center">
