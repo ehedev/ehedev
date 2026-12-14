@@ -462,6 +462,13 @@ function buildInspectorSVG(calendar) {
 `;
 }
 
+function buildInspectorLabelSVG() {
+  return `<svg width="450" height="20" viewBox="0 0 450 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text x="0" y="14.5" fill="#02FFFF" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="0.4">&#9889; INSPECT CITY SECTORS &amp; PEAK TOWERS (CLICK TO EXPAND)</text>
+</svg>
+`;
+}
+
 function updateReadme() {
   const readmePath = path.resolve("README.md");
   if (!fs.existsSync(readmePath)) return;
@@ -479,10 +486,9 @@ function updateReadme() {
   }
 
   const inspectorMd = `<details>
-<summary><code>⚡ INSPECT CITY SECTORS &amp; PEAK TOWERS (CLICK TO EXPAND)</code></summary>
-<br/>
+<summary><img src="./assets/city-inspector-label.svg" height="18" alt="⚡ Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]" /></summary>
 <div align="center">
-  <img src="./assets/city-inspector.svg" width="100%" alt="City Sector Telemetry Inspector" />
+  <a href="#-"><img src="./assets/city-inspector.svg" width="100%" alt="City Sector Telemetry Inspector" /></a>
 </div>
 </details>`;
 
@@ -506,5 +512,8 @@ fs.writeFileSync(cityPath, buildCitySVG(calendar), "utf8");
 const inspectorPath = path.resolve("assets/city-inspector.svg");
 fs.writeFileSync(inspectorPath, buildInspectorSVG(calendar), "utf8");
 
+const labelPath = path.resolve("assets/city-inspector-label.svg");
+fs.writeFileSync(labelPath, buildInspectorLabelSVG(), "utf8");
+
 updateReadme();
-console.log("Updated github-city.svg & city-inspector.svg — total:", calendar.totalContributions);
+console.log("Updated github-city.svg, city-inspector.svg & city-inspector-label.svg — total:", calendar.totalContributions);
