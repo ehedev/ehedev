@@ -3,9 +3,9 @@ import path from "node:path";
 
 const URLS = {
   stats:
-    "https://github-readme-stats-mauve-six-49.vercel.app/api?username=ehedev&show_icons=true&include_all_commits=true&count_private=true&bg_color=05070a&title_color=02ffff&icon_color=02ffff&text_color=c7c6c6&ring_color=02ffff&border_color=0a3d40&border_radius=12&custom_title=GITHUB+TELEMETRY",
+    "https://github-readme-stats-mauve-six-49.vercel.app/api?username=ehedev&show_icons=true&include_all_commits=true&count_private=true&disable_animations=true&bg_color=05070a&title_color=02ffff&icon_color=02ffff&text_color=c7c6c6&ring_color=02ffff&border_color=0a3d40&border_radius=12&custom_title=GITHUB+TELEMETRY",
   langs:
-    "https://github-readme-stats-mauve-six-49.vercel.app/api/top-langs/?username=ehedev&layout=compact&langs_count=8&bg_color=05070a&title_color=02ffff&text_color=c7c6c6&border_color=0a3d40&border_radius=12&custom_title=TOP+LANGUAGES",
+    "https://github-readme-stats-mauve-six-49.vercel.app/api/top-langs/?username=ehedev&layout=compact&langs_count=8&disable_animations=true&bg_color=05070a&title_color=02ffff&text_color=c7c6c6&border_color=0a3d40&border_radius=12&custom_title=TOP+LANGUAGES",
   graph:
     "https://github-readme-activity-graph-pink.vercel.app/graph?username=ehedev&bg_color=05070a&color=c7c6c6&line=02ffff&point=ffffff&area=true&area_color=02ffff&border_color=0a3d40&title_color=02ffff&radius=12&custom_title=CONTRIBUTION+PULSE+%2F%2F+30D+WAVEFORM",
 };
@@ -22,6 +22,18 @@ async function fetchSvg(name, url) {
     throw new Error(`Response for ${name} is not a valid SVG.`);
   }
   return text;
+}
+
+function makeStaticVisible(svg) {
+  const overrideStyle = `<style>
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .ct-line { stroke-dasharray: none !important; stroke-dashoffset: 0 !important; opacity: 1 !important; }
+    .ct-point, .stagger, .stat, .header, .lang-name { opacity: 1 !important; }
+  </style>`;
+
+  return svg
+    .replace(/<animate[\s\S]*?(?:\/>|<\/animate>)/gi, "")
+    .replace(/<\/svg>\s*$/i, `${overrideStyle}\n</svg>`);
 }
 
 function getSvgDimensions(svg, fallbackW, fallbackH) {
@@ -42,11 +54,15 @@ function toDataUri(svg) {
 }
 
 async function run() {
-  const [statsSvg, langsSvg, graphSvg] = await Promise.all([
+  const [rawStats, rawLangs, rawGraph] = await Promise.all([
     fetchSvg("stats", URLS.stats),
     fetchSvg("langs", URLS.langs),
     fetchSvg("graph", URLS.graph),
   ]);
+
+  const statsSvg = makeStaticVisible(rawStats);
+  const langsSvg = makeStaticVisible(rawLangs);
+  const graphSvg = makeStaticVisible(rawGraph);
 
   const PAD = 16;
   const GAP = 14;
@@ -88,8 +104,7 @@ async function run() {
   <rect x="1" y="1" width="998" height="${totalHeight - 2}" rx="14" fill="url(#hexGrid)" />
 
   <text x="16" y="26" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">LIVE TELEMETRY</text>
-  <text x="984" y="26" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">METRICS    ANALYTICS</text>
-  <text x="897" y="26" fill="#02FFFF" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700"> • </text>
+  <text x="984" y="26" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">METRICS <tspan fill="#02FFFF">&#8226;</tspan> ANALYTICS</text>
   <line x1="16" y1="38" x2="984" y2="38" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1" />
 
   <image x="${PAD}" y="${ROW1_Y}" width="${statsW}" height="${row1H}" preserveAspectRatio="xMidYMid meet" href="${toDataUri(statsSvg)}" />
