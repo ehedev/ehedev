@@ -60,18 +60,12 @@
 </details>
 <!-- CITY_INSPECTOR:END -->
 
-<br/>
-
-<!-- =================== 05. CONTRIBUTION SPACE SHOOTER =================== -->
+<!-- =================== 05. CONTRIBUTION SPACE GALAXY =================== -->
 <div align="center">
   <a href="#-">
-    <img src="./assets/space-shooter.svg?v=2" width="100%" alt="Contribution Space Shooter" />
+    <img src="./assets/space-shooter.svg?v=2" width="100%" alt="Contribution Space Galaxy" />
   </a>
 </div>
-
-<br/>
-
-<br/>
 
 <!-- =================== 06. CONNECT & FOOTER HUD =================== -->
 <!-- CONNECT_HUD:START -->
