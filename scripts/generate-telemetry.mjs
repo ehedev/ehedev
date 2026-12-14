@@ -127,8 +127,7 @@ async function run() {
       <path d="M15 34.64 L15 51.96" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="0.75" />
     </pattern>
   </defs>
-
-  <rect x="1" y="1" width="998" height="${totalHeight - 2}" rx="14" fill="url(#panelBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5" />
+  
   <rect x="1" y="1" width="998" height="${totalHeight - 2}" rx="14" fill="url(#hexGrid)" />
 
   <text x="16" y="26" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">LIVE TELEMETRY</text>
