@@ -57,7 +57,7 @@
   <text x="27" y="64" fill="#C7C6C6" font-family="&#39;Inter&#39;, system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="2"> Programming Languages</text>
 
   <g transform="translate(16, 76)">
-    <rect width="184" height="52" rx="10" fill="url(#tileBg)" stroke="#F7DF1E" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect width="184" height="52" rx="10" fill="transparent" stroke="#F7DF1E" stroke-opacity="0.45" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#F7DF1E" filter="url(#neon)" />
     <g transform="translate(26, 26)">
       <g class="float d5" filter="url(#neon)">
@@ -69,7 +69,7 @@
   </g>
 
   <g transform="translate(212, 76)">
-    <rect width="184" height="52" rx="10" fill="url(#tileBg)" stroke="#3178C6" stroke-opacity="0.5" stroke-width="1.2" />
+    <rect width="184" height="52" rx="10" fill="transparent" stroke="#3178C6" stroke-opacity="0.5" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#3178C6" filter="url(#neon)" />
     <g transform="translate(26, 26)">
       <g class="float d6" filter="url(#neon)">
@@ -81,7 +81,7 @@
   </g>
 
   <g transform="translate(408, 76)">
-    <rect width="184" height="52" rx="10" fill="url(#tileBg)" stroke="#00ADD8" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect width="184" height="52" rx="10" fill="transparent" stroke="#00ADD8" stroke-opacity="0.45" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#00ADD8" filter="url(#neon)" />
     <g transform="translate(26, 26)">
       <g class="float d1" filter="url(#neon)">
@@ -92,7 +92,7 @@
   </g>
 
   <g transform="translate(604, 76)">
-    <rect width="184" height="52" rx="10" fill="url(#tileBg)" stroke="#3776AB" stroke-opacity="0.55" stroke-width="1.2" />
+    <rect width="184" height="52" rx="10" fill="transparent" stroke="#3776AB" stroke-opacity="0.55" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#3776AB" filter="url(#neon)" />
     <g transform="translate(26, 26)">
       <g class="float d2" filter="url(#neon)">
@@ -106,7 +106,7 @@
   </g>
 
   <g transform="translate(800, 76)">
-    <rect width="184" height="52" rx="10" fill="url(#tileBg)" stroke="#9179E4" stroke-opacity="0.5" stroke-width="1.2" />
+    <rect width="184" height="52" rx="10" fill="transparent" stroke="#9179E4" stroke-opacity="0.5" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#9179E4" filter="url(#neon)" />
     <g transform="translate(26, 26)">
       <g class="float d3" filter="url(#neon)">
@@ -121,7 +121,7 @@
   <text x="27" y="160" fill="#C7C6C6" font-family="&#39;Inter&#39;, system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="2"> Frameworks &amp; Libraries</text>
 
   <g transform="translate(16, 172)">
-    <rect width="314" height="52" rx="10" fill="url(#tileBg)" stroke="#61DAFB" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect width="314" height="52" rx="10" fill="transparent" stroke="#61DAFB" stroke-opacity="0.45" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#61DAFB" filter="url(#neon)" />
     <g transform="translate(30, 26)">
       <g class="float d1" filter="url(#neon)">
@@ -135,7 +135,7 @@
   </g>
 
   <g transform="translate(343, 172)">
-    <rect width="314" height="52" rx="10" fill="url(#tileBg)" stroke="#764ABC" stroke-opacity="0.55" stroke-width="1.2" />
+    <rect width="314" height="52" rx="10" fill="transparent" stroke="#764ABC" stroke-opacity="0.55" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#764ABC" filter="url(#neon)" />
     <g transform="translate(30, 26)">
       <g class="float d2" filter="url(#neon)">
@@ -151,7 +151,7 @@
   </g>
 
   <g transform="translate(670, 172)">
-    <rect width="314" height="52" rx="10" fill="url(#tileBg)" stroke="#5A29E4" stroke-opacity="0.55" stroke-width="1.2" />
+    <rect width="314" height="52" rx="10" fill="transparent" stroke="#5A29E4" stroke-opacity="0.55" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#5A29E4" filter="url(#neon)" />
     <g transform="translate(30, 26)">
       <g class="float d3" filter="url(#neon)">
@@ -163,7 +163,7 @@
   </g>
 
   <g transform="translate(16, 236)">
-    <rect width="314" height="52" rx="10" fill="url(#tileBg)" stroke="#007FFF" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect width="314" height="52" rx="10" fill="transparent" stroke="#007FFF" stroke-opacity="0.45" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#007FFF" filter="url(#neon)" />
     <g transform="translate(30, 26)">
       <g class="float d4" filter="url(#neon)">
@@ -174,7 +174,7 @@
   </g>
 
   <g transform="translate(343, 236)">
-    <rect width="314" height="52" rx="10" fill="url(#tileBg)" stroke="#0170FE" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect width="314" height="52" rx="10" fill="transparent" stroke="#0170FE" stroke-opacity="0.45" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#0170FE" filter="url(#neon)" />
     <g transform="translate(30, 26)">
       <g class="float d5" filter="url(#neon)">
@@ -186,7 +186,7 @@
   </g>
 
   <g transform="translate(670, 236)">
-    <rect width="314" height="52" rx="10" fill="url(#tileBg)" stroke="#FFB1B1" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect width="314" height="52" rx="10" fill="transparent" stroke="#FFB1B1" stroke-opacity="0.45" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#FFB1B1" filter="url(#neon)" />
     <g transform="translate(30, 26)">
       <g class="float d6" filter="url(#neon)">
@@ -200,7 +200,7 @@
   </g>
 
   <g transform="translate(16, 300)">
-    <rect width="314" height="52" rx="10" fill="url(#tileBg)" stroke="#22B5BF" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect width="314" height="52" rx="10" fill="transparent" stroke="#22B5BF" stroke-opacity="0.45" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#22B5BF" filter="url(#neon)" />
     <g transform="translate(30, 26)">
       <g class="float d2" filter="url(#neon)">
@@ -215,7 +215,7 @@
   </g>
 
   <g transform="translate(343, 300)">
-    <rect width="314" height="52" rx="10" fill="url(#tileBg)" stroke="#7952B3" stroke-opacity="0.5" stroke-width="1.2" />
+    <rect width="314" height="52" rx="10" fill="transparent" stroke="#7952B3" stroke-opacity="0.5" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#7952B3" filter="url(#neon)" />
     <g transform="translate(30, 26)">
       <g class="float d3" filter="url(#neon)">
@@ -227,7 +227,7 @@
   </g>
 
   <g transform="translate(670, 300)">
-    <rect width="314" height="52" rx="10" fill="url(#tileBg)" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect width="314" height="52" rx="10" fill="transparent" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#06B6D4" filter="url(#neon)" />
     <g transform="translate(30, 26)">
       <g class="float d4" filter="url(#neon)">
@@ -242,7 +242,7 @@
   <text x="27" y="384" fill="#C7C6C6" font-family="&#39;Inter&#39;, system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="2"> Web Tech &amp; Tools</text>
 
   <g transform="translate(16, 396)">
-    <rect width="233" height="52" rx="10" fill="url(#tileBg)" stroke="#E34F26" stroke-opacity="0.48" stroke-width="1.2" />
+    <rect width="233" height="52" rx="10" fill="transparent" stroke="#E34F26" stroke-opacity="0.48" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#E34F26" filter="url(#neon)" />
     <g transform="translate(28, 26)">
       <g class="float d2" filter="url(#neon)">
@@ -254,7 +254,7 @@
   </g>
 
   <g transform="translate(261, 396)">
-    <rect width="233" height="52" rx="10" fill="url(#tileBg)" stroke="#1572B6" stroke-opacity="0.52" stroke-width="1.2" />
+    <rect width="233" height="52" rx="10" fill="transparent" stroke="#1572B6" stroke-opacity="0.52" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#1572B6" filter="url(#neon)" />
     <g transform="translate(28, 26)">
       <g class="float d3" filter="url(#neon)">
@@ -266,7 +266,7 @@
   </g>
 
   <g transform="translate(506, 396)">
-    <rect width="233" height="52" rx="10" fill="url(#tileBg)" stroke="#CC6699" stroke-opacity="0.48" stroke-width="1.2" />
+    <rect width="233" height="52" rx="10" fill="transparent" stroke="#CC6699" stroke-opacity="0.48" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#CC6699" filter="url(#neon)" />
     <g transform="translate(28, 26)">
       <g class="float d4" filter="url(#neon)">
@@ -277,7 +277,7 @@
   </g>
 
   <g transform="translate(751, 396)">
-    <rect width="233" height="52" rx="10" fill="url(#tileBg)" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.2" />
+    <rect width="233" height="52" rx="10" fill="transparent" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#FFFFFF" filter="url(#neon)" />
     <g transform="translate(28, 26)">
       <g class="float d5" filter="url(#neon)">
@@ -290,7 +290,7 @@
   </g>
 
   <g transform="translate(16, 460)">
-    <rect width="233" height="52" rx="10" fill="url(#tileBg)" stroke="#F05032" stroke-opacity="0.48" stroke-width="1.2" />
+    <rect width="233" height="52" rx="10" fill="transparent" stroke="#F05032" stroke-opacity="0.48" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#F05032" filter="url(#neon)" />
     <g transform="translate(28, 26)">
       <g class="float d6" filter="url(#neon)">
@@ -305,7 +305,7 @@
   </g>
 
   <g transform="translate(261, 460)">
-    <rect width="233" height="52" rx="10" fill="url(#tileBg)" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.2" />
+    <rect width="233" height="52" rx="10" fill="transparent" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#FFFFFF" filter="url(#neon)" />
     <g transform="translate(28, 26)">
       <g class="float d1" filter="url(#neon)">
@@ -316,7 +316,7 @@
   </g>
 
   <g transform="translate(506, 460)">
-    <rect width="233" height="52" rx="10" fill="url(#tileBg)" stroke="#E2432A" stroke-opacity="0.48" stroke-width="1.2" />
+    <rect width="233" height="52" rx="10" fill="transparent" stroke="#E2432A" stroke-opacity="0.48" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#E2432A" filter="url(#neon)" />
     <g transform="translate(28, 26)">
       <g class="float d2" filter="url(#neon)">
@@ -327,7 +327,7 @@
   </g>
 
   <g transform="translate(751, 460)">
-    <rect width="233" height="52" rx="10" fill="url(#tileBg)" stroke="#646CFF" stroke-opacity="0.5" stroke-width="1.2" />
+    <rect width="233" height="52" rx="10" fill="transparent" stroke="#646CFF" stroke-opacity="0.5" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#646CFF" filter="url(#neon)" />
     <g transform="translate(28, 26)">
       <g class="float d3" filter="url(#neon)">
@@ -339,7 +339,7 @@
   </g>
 
   <g transform="translate(16, 524)">
-    <rect width="184" height="52" rx="10" fill="url(#tileBg)" stroke="#CB3837" stroke-opacity="0.5" stroke-width="1.2" />
+    <rect width="184" height="52" rx="10" fill="transparent" stroke="#CB3837" stroke-opacity="0.5" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#CB3837" filter="url(#neon)" />
     <g transform="translate(26, 26)">
       <g class="float d4" filter="url(#neon)">
@@ -351,7 +351,7 @@
   </g>
 
   <g transform="translate(212, 524)">
-    <rect width="184" height="52" rx="10" fill="url(#tileBg)" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.2" />
+    <rect width="184" height="52" rx="10" fill="transparent" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#FFFFFF" filter="url(#neon)" />
     <g transform="translate(26, 26)">
       <g class="float d5" filter="url(#neon)">
@@ -362,7 +362,7 @@
   </g>
 
   <g transform="translate(408, 524)">
-    <rect width="184" height="52" rx="10" fill="url(#tileBg)" stroke="#20C6B7" stroke-opacity="0.48" stroke-width="1.2" />
+    <rect width="184" height="52" rx="10" fill="transparent" stroke="#20C6B7" stroke-opacity="0.48" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#20C6B7" filter="url(#neon)" />
     <g transform="translate(26, 26)">
       <g class="float d6" filter="url(#neon)">
@@ -375,7 +375,7 @@
   </g>
 
   <g transform="translate(604, 524)">
-    <rect width="184" height="52" rx="10" fill="url(#tileBg)" stroke="#F24E1E" stroke-opacity="0.48" stroke-width="1.2" />
+    <rect width="184" height="52" rx="10" fill="transparent" stroke="#F24E1E" stroke-opacity="0.48" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#F24E1E" filter="url(#neon)" />
     <g transform="translate(26, 26)">
       <g class="float d1" filter="url(#neon)">
@@ -390,7 +390,7 @@
   </g>
 
   <g transform="translate(800, 524)">
-    <rect width="184" height="52" rx="10" fill="url(#tileBg)" stroke="#673DE6" stroke-opacity="0.52" stroke-width="1.2" />
+    <rect width="184" height="52" rx="10" fill="transparent" stroke="#673DE6" stroke-opacity="0.52" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#673DE6" filter="url(#neon)" />
     <g transform="translate(26, 26)">
       <g class="float d2" filter="url(#neon)">
@@ -404,7 +404,7 @@
   <text x="27" y="608" fill="#C7C6C6" font-family="&#39;Inter&#39;, system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="2"> AI Integration</text>
 
   <g transform="translate(16, 620)">
-    <rect width="477" height="52" rx="10" fill="url(#tileBg)" stroke="#FFD21E" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect width="477" height="52" rx="10" fill="transparent" stroke="#FFD21E" stroke-opacity="0.45" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#FFD21E" filter="url(#neon)" />
     <g transform="translate(30, 26)">
       <g class="float d4" filter="url(#neon)">
@@ -418,7 +418,7 @@
   </g>
 
   <g transform="translate(507, 620)">
-    <rect width="477" height="52" rx="10" fill="url(#tileBg)" stroke="#FFD21E" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect width="477" height="52" rx="10" fill="transparent" stroke="#FFD21E" stroke-opacity="0.45" stroke-width="1.2" />
     <rect x="0" y="12" width="3.5" height="28" rx="1.75" fill="#FFD21E" filter="url(#neon)" />
     <g transform="translate(30, 26)">
       <g class="float d1" filter="url(#neon)">
