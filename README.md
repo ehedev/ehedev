@@ -25,7 +25,7 @@
   <a href="#-"><img src="./badges/stars.svg" alt="Total Stars" /></a>
 </div>
 
-<!-- =================== 01. CORE TECH STACK =================== -->
+<!-- ================== 01. CORE TECH STACK ================== -->
 <div align="center">
   <a href="#-">
     <img src="./assets/tech-stack.svg?v=2" width="100%" alt="Core Tech Stack Section" />
