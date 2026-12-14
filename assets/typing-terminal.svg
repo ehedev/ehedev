@@ -32,22 +32,22 @@
     </filter>
 
     <path id="line1">
-      <animate attributeName="d" dur="15s" repeatCount="indefinite" keyTimes="0; 0.13; 0.27; 0.33; 1" values="m148,28 h0 ; m148,28 h750 ; m148,28 h750 ; m148,28 h0 ; m148,28 h0" />
+      <animate attributeName="d" dur="15s" repeatCount="indefinite" keyTimes="0; 0.13; 0.27; 0.33; 1" values="m140,28 h0 ; m140,28 h750 ; m140,28 h750 ; m140,28 h0 ; m140,28 h0" />
     </path>
 
     <path id="line2">
-      <animate attributeName="d" dur="15s" repeatCount="indefinite" keyTimes="0; 0.33; 0.46; 0.60; 0.66; 1" values="m148,28 h0 ; m148,28 h0 ; m148,28 h750 ; m148,28 h750 ; m148,28 h0 ; m148,28 h0" />
+      <animate attributeName="d" dur="15s" repeatCount="indefinite" keyTimes="0; 0.33; 0.46; 0.60; 0.66; 1" values="m140,28 h0 ; m140,28 h0 ; m140,28 h750 ; m140,28 h750 ; m140,28 h0 ; m140,28 h0" />
     </path>
 
     <path id="line3">
-      <animate attributeName="d" dur="15s" repeatCount="indefinite" keyTimes="0; 0.66; 0.79; 0.93; 1" values="m148,28 h0 ; m148,28 h0 ; m148,28 h750 ; m148,28 h750 ; m148,28 h0" />
+      <animate attributeName="d" dur="15s" repeatCount="indefinite" keyTimes="0; 0.66; 0.79; 0.93; 1" values="m140,28 h0 ; m140,28 h0 ; m140,28 h750 ; m140,28 h750 ; m140,28 h0" />
     </path>
   </defs>
-  
+
+  <rect x="1" y="1" width="998" height="44" rx="" fill="url(#termBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5" />
   <rect x="1" y="1" width="998" height="44" rx="10" fill="url(#hexGrid)" />
 
-  <circle class="breath" cx="18" cy="24" r="3" fill="#02FFFF" filter="url(#neon)" />
-  <text x="30" y="28" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" filter="url(#neon)">ehedev@sys:~$</text>
+  <text x="18" y="28" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" filter="url(#neon)">ehedev@sys:~$</text>
 
   <text fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14.5" letter-spacing="0.6">
     <textPath href="#line1">React · TypeScript · Three.js · Redux</textPath>
