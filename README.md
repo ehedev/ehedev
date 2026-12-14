@@ -19,18 +19,10 @@
 
 <!-- LIVE TELEMETRY COUNTERS -->
 <div align="center">
-  <a href="#-">
-    <img src="./badges/views.svg?v=2" alt="Profile Views" />
-  </a>
-  <a href="#-">
-    <img src="./badges/repos.svg?v=2" alt="Repositories" />
-  </a>
-  <a href="#-">
-    <img src="./badges/followers.svg?v=2" alt="GitHub Followers" />
-  </a>
-  <a href="#-">
-    <img src="./badges/stars.svg?v=2" alt="Total Stars" />
-  </a>
+  <a href="#-"><img src="./badges/views.svg" alt="Profile Views" /></a>&nbsp;
+  <a href="#-"><img src="./badges/repos.svg" alt="Repositories" /></a>&nbsp;
+  <a href="#-"><img src="./badges/followers.svg" alt="Followers" /></a>&nbsp;
+  <a href="#-"><img src="./badges/stars.svg" alt="Total Stars" /></a>
 </div>
 
 <br/>
