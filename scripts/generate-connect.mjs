@@ -10,7 +10,7 @@ const SOCIALS = [
   {
     name: "Portfolio",
     handle: "Discover Who am I",
-    url: "https:/emadwelsayed.vercel.app",
+    url: "https://emadwelsayed.vercel.app",
     icon: "portfolio",
     color: "#02FFFF",
   },
@@ -98,6 +98,10 @@ const FOOTER_NAME = "EMAD WAGIH ELSAYED";
 const FOOTER_STATUS = "SIGNAL LOCKED";
 const OUT_DIR = path.resolve("assets/connect");
 
+const HEADER_H = 46;
+const ROW_H = 84;
+const FOOTER_H = 74;
+
 function escapeXml(str) {
   return String(str)
     .replace(/&/g, "&amp;")
@@ -181,7 +185,7 @@ function getIconMarkup(type, color) {
 }
 
 function buildHeaderSVG(count) {
-  return `<svg width="1000" height="58" viewBox="0 0 1000 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+  return `<svg width="1000" height="${HEADER_H}" viewBox="0 0 1000 ${HEADER_H}" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     @keyframes scanSweep {
       0% { transform: translateX(-260px); }
@@ -201,11 +205,10 @@ function buildHeaderSVG(count) {
   </style>
 
   <defs>
-    <linearGradient id="barBg" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#05070A"/>
-      <stop offset="50%" stop-color="#0E0F12"/>
-      <stop offset="100%" stop-color="#05070A"/>
-    </linearGradient>
+    <pattern id="hexGrid" width="30" height="51.96" patternUnits="userSpaceOnUse">
+      <path d="M15 0 L30 8.66 L30 25.98 L15 34.64 L0 25.98 L0 8.66 Z" fill="none" stroke="#02FFFF" stroke-opacity="0.05" stroke-width="0.75"/>
+      <path d="M15 34.64 L15 51.96" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="0.75"/>
+    </pattern>
     <linearGradient id="laserBeam" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#02FFFF" stop-opacity="0"/>
       <stop offset="50%" stop-color="#02FFFF" stop-opacity="0.14"/>
@@ -216,31 +219,26 @@ function buildHeaderSVG(count) {
       <stop offset="50%" stop-color="#02FFFF" stop-opacity="1"/>
       <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="frameClip"><rect x="1" y="1" width="998" height="56" rx="12"/></clipPath>
-    <clipPath id="railClip"><rect x="20" y="51" width="960" height="4"/></clipPath>
+    <clipPath id="headerClip"><rect x="2" y="2" width="996" height="36" rx="12"/></clipPath>
+    <clipPath id="railClip"><rect x="16" y="36" width="968" height="4"/></clipPath>
     <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="2.2" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
 
-  <rect x="1" y="1" width="998" height="56" rx="12" fill="url(#barBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5"/>
-  <g clip-path="url(#frameClip)">
-    <polygon class="sweep" points="0,0 220,0 180,58 -40,58" fill="url(#laserBeam)"/>
+  <rect x="0" y="0" width="1000" height="${HEADER_H}" fill="url(#hexGrid)"/>
+  <g clip-path="url(#headerClip)">
+    <polygon class="sweep" points="0,0 220,0 180,38 -40,38" fill="url(#laserBeam)"/>
   </g>
 
-  <path d="M16 32 V14 H34" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M966 14 H984 V32" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <circle class="breath" cx="20" cy="22" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
+  <text x="32" y="26" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">CONNECT CHANNELS</text>
+  <text x="984" y="26" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">SOCIAL<tspan fill="#02FFFF" fill-opacity="1" font-size="15" letter-spacing="0" dx="4" dy="1.2">&#8226;</tspan><tspan dx="6" dy="-1.2">${count} PLATFORMS</tspan></text>
 
-  <circle class="breath" cx="38" cy="29" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
-  <text x="52" y="34" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">ESTABLISH UPLINK</text>
-  <text x="966" y="34" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
-    COMMS <tspan fill="#02FFFF">&#8226;</tspan> ${count} CHANNELS
-  </text>
-
-  <line x1="20" y1="53" x2="980" y2="53" stroke="#02FFFF" stroke-opacity="0.18" stroke-width="1"/>
+  <line x1="16" y1="38" x2="984" y2="38" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
   <g clip-path="url(#railClip)">
-    <rect class="rail" x="0" y="52" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
+    <rect class="rail" x="0" y="37" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
   </g>
 </svg>
 `;
@@ -249,8 +247,14 @@ function buildHeaderSVG(count) {
 function buildButtonSVG(item, idx) {
   const color = item.color || "#02FFFF";
   const delay = -(idx * 0.45).toFixed(2);
+  const col = idx % 4;
+  const row = Math.floor(idx / 4);
+  // Aligns 4 equal 233px cards with 12px gaps and 16px outer margins inside 1000px
+  const cardX = [16, 11, 6, 1][col];
+  const offsetX = -(col * 250);
+  const offsetY = -(HEADER_H + row * ROW_H);
 
-  return `<svg width="236" height="74" viewBox="0 0 236 74" fill="none" xmlns="http://www.w3.org/2000/svg">
+  return `<svg width="250" height="${ROW_H}" viewBox="0 0 250 ${ROW_H}" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     @keyframes microFloat {
       0%, 100% { transform: translateY(2.2px); }
@@ -265,10 +269,10 @@ function buildButtonSVG(item, idx) {
   </style>
 
   <defs>
-    <linearGradient id="tileBg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0E0F12" stop-opacity="0.96"/>
-      <stop offset="100%" stop-color="#05070A" stop-opacity="0.94"/>
-    </linearGradient>
+    <pattern id="hexGrid" width="30" height="51.96" patternUnits="userSpaceOnUse" patternTransform="translate(${offsetX}, ${offsetY})">
+      <path d="M15 0 L30 8.66 L30 25.98 L15 34.64 L0 25.98 L0 8.66 Z" fill="none" stroke="#02FFFF" stroke-opacity="0.05" stroke-width="0.75"/>
+      <path d="M15 34.64 L15 51.96" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="0.75"/>
+    </pattern>
     <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="2.2" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -279,32 +283,38 @@ function buildButtonSVG(item, idx) {
     </filter>
   </defs>
 
-  <rect x="1" y="1" width="234" height="72" rx="12" fill="url(#tileBg)" stroke="${color}" stroke-opacity="0.45" stroke-width="1.2"/>
-  <rect x="1" y="16" width="3.5" height="42" rx="1.75" fill="${color}" filter="url(#neon)"/>
+  <rect x="0" y="0" width="250" height="${ROW_H}" fill="url(#hexGrid)"/>
 
-  <circle class="breath" cx="38" cy="37" r="21" fill="${color}" fill-opacity="0.1" stroke="${color}" stroke-opacity="0.42" stroke-width="1" stroke-dasharray="3.5 2.5"/>
-  <g transform="translate(38, 37)">
-    <g class="float" filter="url(#iconGlow)">
-      ${getIconMarkup(item.icon, color)}
+  <g transform="translate(${cardX}, 5)">
+    <rect x="0" y="0" width="233" height="74" rx="12" fill="transparent" stroke="${color}" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="0" y="16" width="3.5" height="42" rx="1.75" fill="${color}" filter="url(#neon)"/>
+
+    <circle class="breath" cx="37" cy="37" r="21" fill="${color}" fill-opacity="0.1" stroke="${color}" stroke-opacity="0.42" stroke-width="1" stroke-dasharray="3.5 2.5"/>
+    <g transform="translate(37, 37)">
+      <g class="float" filter="url(#iconGlow)">
+        ${getIconMarkup(item.icon, color)}
+      </g>
     </g>
-  </g>
 
-  <text x="70" y="33" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" letter-spacing="1.5">${escapeXml(item.name)}</text>
-  <text x="70" y="51" fill="${color}" fill-opacity="0.94" font-family="Inter, system-ui, sans-serif" font-size="13.2">${escapeXml(item.handle)}</text>
-  <text x="222" y="24" text-anchor="end" fill="${color}" fill-opacity="0.78" font-family="Inter, system-ui, sans-serif" font-size="15">&#8599;</text>
+    <text x="69" y="33" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" letter-spacing="1.5">${escapeXml(item.name)}</text>
+    <text x="69" y="51" fill="${color}" fill-opacity="0.94" font-family="Inter, system-ui, sans-serif" font-size="13.2">${escapeXml(item.handle)}</text>
+    <text x="220" y="24" text-anchor="end" fill="${color}" fill-opacity="0.78" font-family="Inter, system-ui, sans-serif" font-size="15">&#8599;</text>
+  </g>
 </svg>
 `;
 }
 
-function buildFooterSVG() {
-  return `<svg width="1000" height="58" viewBox="0 0 1000 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+function buildFooterSVG(totalRows) {
+  const offsetY = -(HEADER_H + totalRows * ROW_H);
+
+  return `<svg width="1000" height="${FOOTER_H}" viewBox="0 0 1000 ${FOOTER_H}" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     @keyframes railPulse {
       0% { transform: translateX(-160px); }
       100% { transform: translateX(1040px); }
     }
     @keyframes softBreath {
-      0%, 100% { opacity: 0.35; }
+      0%, 100% { opacity: 0.45; }
       50% { opacity: 1; }
     }
     .railReverse { animation: railPulse 4.8s linear infinite reverse; }
@@ -312,39 +322,63 @@ function buildFooterSVG() {
   </style>
 
   <defs>
-    <linearGradient id="footBg" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#05070A"/>
-      <stop offset="50%" stop-color="#0A0D12"/>
-      <stop offset="100%" stop-color="#05070A"/>
+    <pattern id="hexGrid" width="30" height="51.96" patternUnits="userSpaceOnUse" patternTransform="translate(0, ${offsetY})">
+      <path d="M15 0 L30 8.66 L30 25.98 L15 34.64 L0 25.98 L0 8.66 Z" fill="none" stroke="#02FFFF" stroke-opacity="0.05" stroke-width="0.75"/>
+      <path d="M15 34.64 L15 51.96" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="0.75"/>
+    </pattern>
+
+    <!-- Bottom-center neon ambient glow (mirrored hero glow) -->
+    <radialGradient id="bottomCenterGlow" cx="50%" cy="100%" r="44%" fx="50%" fy="100%">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0.34"/>
+      <stop offset="38%" stop-color="#02FFFF" stop-opacity="0.14"/>
+      <stop offset="72%" stop-color="#02FFFF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="bottomEdgeBeam" x1="220" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#02FFFF" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#8CFFFF" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#02FFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
     </linearGradient>
+
     <linearGradient id="pulseGrad" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#02FFFF" stop-opacity="0"/>
       <stop offset="50%" stop-color="#02FFFF" stop-opacity="1"/>
       <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="botRailClip"><rect x="20" y="8" width="960" height="4"/></clipPath>
+
+    <clipPath id="botRailClip"><rect x="16" y="10" width="968" height="4"/></clipPath>
+
     <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="wideGlow" x="-30%" y="-200%" width="160%" height="500%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
 
-  <rect x="1" y="1" width="998" height="56" rx="12" fill="url(#footBg)" stroke="#02FFFF" stroke-opacity="0.24" stroke-width="1.2"/>
+  <rect x="0" y="0" width="1000" height="${FOOTER_H}" fill="url(#hexGrid)"/>
+  <rect x="0" y="0" width="1000" height="${FOOTER_H}" fill="url(#bottomCenterGlow)"/>
 
-  <line x1="20" y1="10" x2="980" y2="10" stroke="#02FFFF" stroke-opacity="0.18" stroke-width="1"/>
+  <line x1="16" y1="12" x2="984" y2="12" stroke="#02FFFF" stroke-opacity="0.18" stroke-width="1"/>
   <g clip-path="url(#botRailClip)">
-    <rect class="railReverse" x="0" y="9" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
+    <rect class="railReverse" x="0" y="11" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
   </g>
 
-  <path d="M16 28 V44 H32" stroke="#02FFFF" stroke-width="1.6" stroke-opacity="0.8"/>
-  <path d="M968 44 H984 V28" stroke="#02FFFF" stroke-width="1.6" stroke-opacity="0.8"/>
-
-  <circle class="breath" cx="246" cy="34" r="3" fill="#02FFFF" filter="url(#neon)"/>
-  <text x="508" y="38" text-anchor="middle" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
+  <circle class="breath" cx="246" cy="40" r="3" fill="#02FFFF" filter="url(#neon)"/>
+  <text x="508" y="44" text-anchor="middle" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
     NODE: <tspan fill="#02FFFF" font-weight="700">${escapeXml(FOOTER_NODE)}</tspan>
-    &#160;&#160;&#8226;&#160;&#160;${escapeXml(FOOTER_NAME)}
-    &#160;&#160;&#8226;&#160;&#160;<tspan fill="#02FFFF" font-weight="700">${escapeXml(FOOTER_STATUS)}</tspan>
+    &#160;&#160;<tspan fill="#02FFFF">&#8226;</tspan>&#160;&#160;${escapeXml(FOOTER_NAME)}
+    &#160;&#160;<tspan fill="#02FFFF">&#8226;</tspan>&#160;&#160;<tspan fill="#02FFFF" font-weight="700">${escapeXml(FOOTER_STATUS)}</tspan>
   </text>
+
+  <!-- Centered Bottom Neon Core Line -->
+  <rect class="breath" x="220" y="${FOOTER_H - 3}" width="560" height="2.5" rx="1.25" fill="url(#bottomEdgeBeam)" filter="url(#wideGlow)"/>
 </svg>
 `;
 }
@@ -365,27 +399,23 @@ function updateReadme(items) {
     return;
   }
 
-  // Group into rows of 4 clickable SVG buttons
+  // Tightly stitched rows of 4 clickable SVG slices (no gaps or blue underline dashes)
   const rows = [];
   for (let i = 0; i < items.length; i += 4) {
     const chunk = items.slice(i, i + 4);
     const links = chunk
       .map((item, offset) => {
         const idx = i + offset;
-        return `  <a href="${escapeXml(item.url)}" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-${idx}.svg" width="23.8%" alt="${escapeXml(item.name)}" /></a>`;
+        return `<a href="${escapeXml(item.url)}" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-${idx}.svg" width="24.9%" alt="${escapeXml(item.name)}" /></a>`;
       })
-      .join("\n  &nbsp;\n");
-    rows.push(`<p align="center">\n${links}\n</p>`);
+      .join("");
+    rows.push(links);
   }
 
   const block = `<div align="center">
-  <img src="./assets/connect/header.svg" width="100%" alt="Establish Uplink Header" />
-</div>
-
-${rows.join("\n\n")}
-
-<div align="center">
-  <img src="./assets/connect/footer.svg" width="100%" alt="Closing Telemetry Bar" />
+  <a href="#-"><img src="./assets/connect/header.svg" width="100%" alt="Connect Channels Header" /></a><br/>
+  ${rows.join("<br/>\n  ")}<br/>
+  <a href="#-"><img src="./assets/connect/footer.svg" width="100%" alt="Closing Profile Bar" /></a>
 </div>`;
 
   const updated =
@@ -396,18 +426,20 @@ ${rows.join("\n\n")}
     content.slice(endIdx);
 
   fs.writeFileSync(readmePath, updated, "utf8");
-  console.log("Updated README.md with clickable Connect HUD.");
+  console.log("Updated README.md with unified clickable Connect HUD.");
 }
 
 // Clean & regenerate assets/connect/
 fs.rmSync(OUT_DIR, { recursive: true, force: true });
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
+const totalRows = Math.ceil(SOCIALS.length / 4);
+
 fs.writeFileSync(path.join(OUT_DIR, "header.svg"), buildHeaderSVG(SOCIALS.length), "utf8");
 SOCIALS.forEach((item, idx) => {
   fs.writeFileSync(path.join(OUT_DIR, `social-${idx}.svg`), buildButtonSVG(item, idx), "utf8");
 });
-fs.writeFileSync(path.join(OUT_DIR, "footer.svg"), buildFooterSVG(), "utf8");
+fs.writeFileSync(path.join(OUT_DIR, "footer.svg"), buildFooterSVG(totalRows), "utf8");
 
 updateReadme(SOCIALS);
-console.log(`Generated clickable Connect HUD (${SOCIALS.length} channels) in assets/connect/`);
+console.log(`Generated unified Connect HUD (${SOCIALS.length} channels) in assets/connect/`);
