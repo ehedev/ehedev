@@ -108,9 +108,9 @@
     <rect x="40.5" y="132" width="72" height="19" rx="9.5" fill="#02FFFF" fill-opacity="0.15" stroke="#02FFFF" stroke-opacity="0.52" stroke-width="1"/>
     <text x="76.5" y="145" text-anchor="middle" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1">RANK A</text>
 
-    <text x="76.5" y="172" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">279 Commits</text>
+    <text x="76.5" y="172" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">280 Commits</text>
     <rect x="21.5" y="188" width="110" height="5" rx="2.5" fill="#181C24"/>
-    <rect x="21.5" y="188" width="61" height="5" rx="2.5" fill="#02FFFF" filter="url(#neon)"/>
+    <rect x="21.5" y="188" width="62" height="5" rx="2.5" fill="#02FFFF" filter="url(#neon)"/>
   </g>
 
   <g transform="translate(179, 52)">
