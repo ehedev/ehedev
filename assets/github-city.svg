@@ -483,8 +483,8 @@
 
   <line x1="16" y1="440" x2="984" y2="440" stroke="#02FFFF" stroke-opacity="0.16" stroke-width="1"/>
   <text x="16" y="460" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">
-    TOTAL: <tspan fill="#02FFFF" font-weight="700">231</tspan>
-    &#160;&#160;|&#160;&#160;PEAK DAY: <tspan fill="#02FFFF" font-weight="700">93</tspan>
+    TOTAL: <tspan fill="#02FFFF" font-weight="700">232</tspan>
+    &#160;&#160;|&#160;&#160;PEAK DAY: <tspan fill="#02FFFF" font-weight="700">94</tspan>
     &#160;&#160;|&#160;&#160;ACTIVE DAYS: <tspan fill="#02FFFF" font-weight="700">10</tspan>
   </text>
 
