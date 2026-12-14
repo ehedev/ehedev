@@ -62,7 +62,7 @@
 
 <br/>
 
-<!-- ==================== 05. CONTRIBUTION SPACE SHOOTER ==================== -->
+<!-- =================== 05. CONTRIBUTION SPACE SHOOTER =================== -->
 <div align="center">
   <a href="#-">
     <img src="./assets/space-shooter.svg?v=2" width="100%" alt="Contribution Space Shooter" />
