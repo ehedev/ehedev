@@ -53,7 +53,7 @@
 
 <!-- CITY_INSPECTOR:START -->
 <details>
-<summary><a href="#-"><img src="./assets/city-inspector-label.svg" height="18" alt="Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]" /></a></summary>
+<summary><a href="#-"><img src="./assets/city-inspector-label.svg" height="22" align="middle" alt="Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]" /></a></summary>
 <div align="center">
   <a href="#-"><img src="./assets/city-inspector.svg" width="100%" alt="City Sector Telemetry Inspector" /></a>
 </div>
