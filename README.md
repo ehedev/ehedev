@@ -70,44 +70,10 @@
 <!-- =================== 06. CONNECT & FOOTER HUD =================== -->
 <!-- CONNECT_HUD:START -->
 <div align="center">
-  <a href="#-">
-    <img src="./assets/connect/header.svg" width="100%" alt="Establish Uplink Header" />
-  </a>
-</div>
-
-<p align="center">
-  <a href="https:/emadwelsayed.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-0.svg" width="23.8%" alt="Portfolio" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/emadwelsayed" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-1.svg" width="23.8%" alt="Linkedin" /></a>
-  &nbsp;
-  <a href="https://www.behance.net/ehecreator" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-2.svg" width="23.8%" alt="Behance" /></a>
-  &nbsp;
-  <a href="https://huggingface.co/eheprog" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-3.svg" width="23.8%" alt="HuggingFace" /></a>
-</p>
-
-<p align="center">
-  <a href="https://emadwelsayed.betteruptime.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-4.svg" width="23.8%" alt="BetterStack" /></a>
-  &nbsp;
-  <a href="https://cal.com/emadwelsayed/" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-5.svg" width="23.8%" alt="Cal.com" /></a>
-  &nbsp;
-  <a href="mailto:emadprog@icloud.com" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-6.svg" width="23.8%" alt="Email" /></a>
-  &nbsp;
-  <a href="https://discord.com/users/697356180816920637" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-7.svg" width="23.8%" alt="Discord" /></a>
-</p>
-
-<p align="center">
-  <a href="https://wa.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-8.svg" width="23.8%" alt="WhatsApp" /></a>
-  &nbsp;
-  <a href="https://t.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-9.svg" width="23.8%" alt="Telegram" /></a>
-  &nbsp;
-  <a href="https://www.facebook.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-10.svg" width="23.8%" alt="Facebook" /></a>
-  &nbsp;
-  <a href="https://www.instagram.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-11.svg" width="23.8%" alt="Instagram" /></a>
-</p>
-
-<div align="center">
-  <a href="#-">
-    <img src="./assets/connect/footer.svg" width="100%" alt="Closing Telemetry Bar" />
-  </a>
+  <a href="#-"><img src="./assets/connect/header.svg" width="100%" alt="Connect Channels Header" /></a><br/>
+  <a href="https://emadwelsayed.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-0.svg" width="24.9%" alt="Portfolio" /></a><a href="https://www.linkedin.com/in/emadwelsayed" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-1.svg" width="24.9%" alt="Linkedin" /></a><a href="https://www.behance.net/ehecreator" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-2.svg" width="24.9%" alt="Behance" /></a><a href="https://huggingface.co/eheprog" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-3.svg" width="24.9%" alt="HuggingFace" /></a><br/>
+  <a href="https://emadwelsayed.betteruptime.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-4.svg" width="24.9%" alt="BetterStack" /></a><a href="https://cal.com/emadwelsayed/" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-5.svg" width="24.9%" alt="Cal.com" /></a><a href="mailto:emadprog@icloud.com" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-6.svg" width="24.9%" alt="Email" /></a><a href="https://discord.com/users/697356180816920637" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-7.svg" width="24.9%" alt="Discord" /></a><br/>
+  <a href="https://wa.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-8.svg" width="24.9%" alt="WhatsApp" /></a><a href="https://t.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-9.svg" width="24.9%" alt="Telegram" /></a><a href="https://www.facebook.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-10.svg" width="24.9%" alt="Facebook" /></a><a href="https://www.instagram.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="./assets/connect/social-11.svg" width="24.9%" alt="Instagram" /></a><br/>
+  <a href="#-"><img src="./assets/connect/footer.svg" width="100%" alt="Closing Profile Bar" /></a>
 </div>
 <!-- CONNECT_HUD:END -->
