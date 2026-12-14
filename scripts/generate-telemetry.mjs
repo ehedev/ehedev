@@ -31,9 +31,37 @@ function makeStaticVisible(svg) {
     .ct-point, .stagger, .stat, .header, .lang-name { opacity: 1 !important; }
   </style>`;
 
-  return svg
+  let cleaned = svg
     .replace(/<animate[\s\S]*?(?:\/>|<\/animate>)/gi, "")
-    .replace(/<\/svg>\s*$/i, `${overrideStyle}\n</svg>`);
+    .replace(/(<rect\b[^>]*?)\bfill=["']#05070a["']/gi, '$1fill="transparent"')
+    .replace(/fill\s*:\s*#05070a\b/gi, "fill: transparent");
+
+  // Snap the rank grade (e.g. "C") to the exact center of the rank circle
+  const circleMatch = cleaned.match(
+    /<circle[^>]*class=["'][^"']*rank-circle(?:-rim)?[^"']*["'][^>]*>/i
+  );
+  if (circleMatch) {
+    const cxMatch = circleMatch[0].match(/\bcx=["']([^"']+)["']/i);
+    const cyMatch = circleMatch[0].match(/\bcy=["']([^"']+)["']/i);
+    const cx = cxMatch ? cxMatch[1] : "-10";
+    const cy = cyMatch ? cyMatch[1] : "8";
+
+    cleaned = cleaned.replace(
+      /(<g[^>]*class=["'][^"']*rank-text[^"']*["'][^>]*>[\s\S]*?<text\b)([^>]*)(>)/i,
+      (_, before, attrs, after) => {
+        const strippedAttrs = attrs
+          .replace(/\s*\bx=["'][^"']*["']/gi, "")
+          .replace(/\s*\by=["'][^"']*["']/gi, "")
+          .replace(/\s*\bdy=["'][^"']*["']/gi, "")
+          .replace(/\s*\btext-anchor=["'][^"']*["']/gi, "")
+          .replace(/\s*\bdominant-baseline=["'][^"']*["']/gi, "")
+          .replace(/\s*\balignment-baseline=["'][^"']*["']/gi, "");
+        return `${before}${strippedAttrs} x="${cx}" y="${cy}" dy="0.05em" text-anchor="middle" dominant-baseline="central" alignment-baseline="central"${after}`;
+      }
+    );
+  }
+
+  return cleaned.replace(/<\/svg>\s*$/i, `${overrideStyle}\n</svg>`);
 }
 
 function getSvgDimensions(svg, fallbackW, fallbackH) {
@@ -104,7 +132,7 @@ async function run() {
   <rect x="1" y="1" width="998" height="${totalHeight - 2}" rx="14" fill="url(#hexGrid)" />
 
   <text x="16" y="26" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">LIVE TELEMETRY</text>
-  <text x="984" y="26" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">METRICS <tspan fill="#02FFFF">&#8226;</tspan> ANALYTICS</text>
+  <text x="984" y="26" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">METRICS<tspan fill="#02FFFF" fill-opacity="1" font-size="15" letter-spacing="0" dx="4" dy="1.2">&#8226;</tspan><tspan dx="6" dy="-1.2">ANALYTICS</tspan></text>
   <line x1="16" y1="38" x2="984" y2="38" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1" />
 
   <image x="${PAD}" y="${ROW1_Y}" width="${statsW}" height="${row1H}" preserveAspectRatio="xMidYMid meet" href="${toDataUri(statsSvg)}" />
