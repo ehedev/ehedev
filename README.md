@@ -36,7 +36,7 @@
 
 <br/>
 
-<!-- ==================== 02. LIVE TELEMETRY & COUNTS ==================== -->
+<!-- =================== 02. LIVE TELEMETRY & COUNTS =================== -->
 <div align="center">
   <a href="#-">
     <img src="./assets/telemetry-header.svg?v=2" width="100%" alt="Live Telemetry HUD Header" />
