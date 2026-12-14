@@ -47,22 +47,21 @@
   </defs>
 
   <!-- Main HUD Container -->
-  <rect x="1" y="1" width="998" height="388" rx="14" fill="url(#panelBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5"/>
   <rect x="1" y="1" width="998" height="388" rx="14" fill="url(#hexGrid)"/>
 
   <!-- HUD Corner Brackets -->
   <path d="M18 38 V18 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
   <path d="M962 18 H982 V38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M18 352 V372 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M962 372 H982 V352" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <path d="M18 360 V380 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <path d="M962 380 H982 V360" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
 
   <!-- Top Telemetry Header -->
   <circle class="breath" cx="42" cy="35" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
   <text x="54" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">CITY SECTOR TELEMETRY</text>
   <text x="966" y="40" text-anchor="end" fill="#C7C6C6" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">
-    <tspan fill="#02FFFF" font-weight="700">197</tspan> TOTAL &#160;&#8226;&#160;
+    <tspan fill="#02FFFF" font-weight="700">199</tspan> TOTAL &#160;&#8226;&#160;
     <tspan fill="#02FFFF" font-weight="700">10</tspan> ACTIVE &#160;&#8226;&#160;
-    <tspan fill="#02FFFF" font-weight="700">19.7</tspan> AVG/DAY &#160;&#8226;&#160;
+    <tspan fill="#02FFFF" font-weight="700">19.9</tspan> AVG/DAY &#160;&#8226;&#160;
     SYNCED 2026-12-14
   </text>
 
@@ -93,21 +92,21 @@
         <text x="16" y="23" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">#01</text>
         <text x="64" y="23" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Dec 14, 2026</text>
         <text x="196" y="23" fill="#C7C6C6" font-family="Inter, system-ui, sans-serif" font-size="12">
-          <tspan fill="#02FFFF" font-weight="700">59</tspan> commits
+          <tspan fill="#02FFFF" font-weight="700">61</tspan> commits
         </text>
         <rect x="322" y="9" width="94" height="20" rx="10" fill="#02FFFF" fill-opacity="0.14" stroke="#02FFFF" stroke-opacity="0.48" stroke-width="1"/>
         <text x="369" y="22.5" text-anchor="middle" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">NEON SPIRE</text>
       </g>
       <g transform="translate(16, 108)">
-        <rect width="428" height="38" rx="8" fill="#080B10" stroke="#61DAFB" stroke-opacity="0.22" stroke-width="1"/>
-        <rect x="0" y="8" width="3" height="22" rx="1.5" fill="#61DAFB" />
+        <rect width="428" height="38" rx="8" fill="#080B10" stroke="#A259FF" stroke-opacity="0.22" stroke-width="1"/>
+        <rect x="0" y="8" width="3" height="22" rx="1.5" fill="#A259FF" />
         <text x="16" y="23" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">#02</text>
         <text x="64" y="23" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Dec 7, 2026</text>
         <text x="196" y="23" fill="#C7C6C6" font-family="Inter, system-ui, sans-serif" font-size="12">
-          <tspan fill="#61DAFB" font-weight="700">33</tspan> commits
+          <tspan fill="#A259FF" font-weight="700">33</tspan> commits
         </text>
-        <rect x="322" y="9" width="94" height="20" rx="10" fill="#61DAFB" fill-opacity="0.14" stroke="#61DAFB" stroke-opacity="0.48" stroke-width="1"/>
-        <text x="369" y="22.5" text-anchor="middle" fill="#61DAFB" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">HIGH-RISE</text>
+        <rect x="322" y="9" width="94" height="20" rx="10" fill="#A259FF" fill-opacity="0.14" stroke="#A259FF" stroke-opacity="0.48" stroke-width="1"/>
+        <text x="369" y="22.5" text-anchor="middle" fill="#A259FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">MID-RISE</text>
       </g>
       <g transform="translate(16, 152)">
         <rect width="428" height="38" rx="8" fill="#080B10" stroke="#A259FF" stroke-opacity="0.22" stroke-width="1"/>
@@ -162,7 +161,7 @@
       <g transform="translate(16, 64)">
         <rect width="428" height="31" rx="7" fill="#080B10" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1"/>
         <text x="14" y="19.5" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Dec 2026</text>
-        <text x="122" y="19.5" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">142</text>
+        <text x="122" y="19.5" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">144</text>
         <text x="184" y="19.5" fill="#C7C6C6" font-family="Inter, system-ui, sans-serif" font-size="11.5">6 days</text>
         <rect x="278" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="292" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="306" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="320" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="334" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="348" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="362" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="376" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="390" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="404" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/>
       </g>
