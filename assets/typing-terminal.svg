@@ -44,7 +44,6 @@
     </path>
   </defs>
 
-  <rect x="1" y="1" width="998" height="44" rx="" fill="url(#termBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5" />
   <rect x="1" y="1" width="998" height="44" rx="10" fill="url(#hexGrid)" />
 
   <text x="18" y="28" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" filter="url(#neon)">ehedev@sys:~$</text>
