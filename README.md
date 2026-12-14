@@ -32,7 +32,7 @@
   </a>
 </div>
 
-<!-- ================== 02. LIVE TELEMETRY & COUNTS ================== -->
+<!-- ================= 02. LIVE TELEMETRY & COUNTS ================= -->
 <div align="center">
   <a href="#-"><img src="./assets/telemetry.svg?v=2" width="100%" alt="Live Telemetry" /></a>
 </div>
