@@ -67,7 +67,7 @@
 
 <br/>
 
-<!-- ==================== 03. PROFILE TROPHIES ==================== -->
+<!-- ================== 03. PROFILE TROPHIES ================== -->
 <div align="center">
   <a href="#-">
     <img src="./assets/profile-trophies.svg?v=2" width="100%" alt="Profile Trophies HUD" />
