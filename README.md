@@ -6,9 +6,9 @@
 </div>
 
 <!-- FULL-WIDTH CENTERED HERO GIF -->
-<div align="center">
+<!-- <div align="center">
   <img src="https://i.pinimg.com/originals/62/12/48/6212485181ca055f760855d98d3ee4bc.gif" width="100%" alt="HUD Visual Banner" />
-</div>
+</div> -->
 
 <!-- LIVE TYPING TERMINAL -->
 <div align="center">
