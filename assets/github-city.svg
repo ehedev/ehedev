@@ -469,7 +469,7 @@
     <g><polygon points="807.1,419.5 819.0,423.8 819.0,426.3 807.1,422.0" fill="#090D13"/><polygon points="819.0,423.8 830.9,419.5 830.9,422.0 819.0,426.3" fill="#06080C"/><polygon points="819.0,415.2 830.9,419.5 819.0,423.8 807.1,419.5" fill="#10161F" stroke="#02FFFF" stroke-opacity="0.1" stroke-width="0.6"/></g>
     <g><polygon points="792.6,424.7 804.5,429.0 804.5,431.5 792.6,427.2" fill="#090D13"/><polygon points="804.5,429.0 816.4,424.7 816.4,427.2 804.5,431.5" fill="#06080C"/><polygon points="804.5,420.4 816.4,424.7 804.5,429.0 792.6,424.7" fill="#10161F" stroke="#02FFFF" stroke-opacity="0.1" stroke-width="0.6"/></g>
     <g><polygon points="894.1,398.7 906.0,403.0 906.0,405.5 894.1,401.2" fill="#090D13"/><polygon points="906.0,403.0 917.9,398.7 917.9,401.2 906.0,405.5" fill="#06080C"/><polygon points="906.0,394.4 917.9,398.7 906.0,403.0 894.1,398.7" fill="#10161F" stroke="#02FFFF" stroke-opacity="0.1" stroke-width="0.6"/></g>
-    <g><polygon points="879.6,368.4 891.5,372.7 891.5,410.7 879.6,406.4" fill="#027482"/><polygon points="891.5,372.7 903.4,368.4 903.4,406.4 891.5,410.7" fill="#014D57"/><polygon points="891.5,364.1 903.4,368.4 891.5,372.7 879.6,368.4" fill="#03A9B8" stroke="#02FFFF" stroke-opacity="0.45" stroke-width="0.6"/></g>
+    <g><polygon points="879.6,369.4 891.5,373.7 891.5,410.7 879.6,406.4" fill="#027482"/><polygon points="891.5,373.7 903.4,369.4 903.4,406.4 891.5,410.7" fill="#014D57"/><polygon points="891.5,365.1 903.4,369.4 891.5,373.7 879.6,369.4" fill="#03A9B8" stroke="#02FFFF" stroke-opacity="0.45" stroke-width="0.6"/></g>
     <g><polygon points="865.1,409.1 877.0,413.4 877.0,415.9 865.1,411.6" fill="#090D13"/><polygon points="877.0,413.4 888.9,409.1 888.9,411.6 877.0,415.9" fill="#06080C"/><polygon points="877.0,404.8 888.9,409.1 877.0,413.4 865.1,409.1" fill="#10161F" stroke="#02FFFF" stroke-opacity="0.1" stroke-width="0.6"/></g>
     <g><polygon points="850.6,398.8 862.5,403.1 862.5,421.1 850.6,416.8" fill="#064752"/><polygon points="862.5,403.1 874.4,398.8 874.4,416.8 862.5,421.1" fill="#042E36"/><polygon points="862.5,394.5 874.4,398.8 862.5,403.1 850.6,398.8" fill="#0B6E7D" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="0.6"/></g>
     <g><polygon points="836.1,419.5 848.0,423.8 848.0,426.3 836.1,422.0" fill="#090D13"/><polygon points="848.0,423.8 859.9,419.5 859.9,422.0 848.0,426.3" fill="#06080C"/><polygon points="848.0,415.2 859.9,419.5 848.0,423.8 836.1,419.5" fill="#10161F" stroke="#02FFFF" stroke-opacity="0.1" stroke-width="0.6"/></g>
@@ -483,8 +483,8 @@
 
   <line x1="16" y1="440" x2="984" y2="440" stroke="#02FFFF" stroke-opacity="0.16" stroke-width="1"/>
   <text x="16" y="460" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">
-    TOTAL: <tspan fill="#02FFFF" font-weight="700">222</tspan>
-    &#160;&#160;|&#160;&#160;PEAK DAY: <tspan fill="#02FFFF" font-weight="700">84</tspan>
+    TOTAL: <tspan fill="#02FFFF" font-weight="700">223</tspan>
+    &#160;&#160;|&#160;&#160;PEAK DAY: <tspan fill="#02FFFF" font-weight="700">85</tspan>
     &#160;&#160;|&#160;&#160;ACTIVE DAYS: <tspan fill="#02FFFF" font-weight="700">10</tspan>
   </text>
 
