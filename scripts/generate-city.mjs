@@ -411,8 +411,7 @@ function buildInspectorSVG(calendar) {
   <path d="M962 380 H982 V360" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
 
   <!-- Top Telemetry Header -->
-  <circle class="breath" cx="42" cy="35" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
-  <text x="54" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">CITY SECTOR TELEMETRY</text>
+  <text x="42" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">City Sectors</text>
   <text x="966" y="40" text-anchor="end" fill="#C7C6C6" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">
     <tspan fill="#02FFFF" font-weight="700">${calendar.totalContributions}</tspan> TOTAL &#160;&#8226;&#160;
     <tspan fill="#02FFFF" font-weight="700">${activeDays.length}</tspan> ACTIVE &#160;&#8226;&#160;
@@ -428,7 +427,7 @@ function buildInspectorSVG(calendar) {
 
   <!-- ==================== COLUMN 1: TALLEST TOWERS ==================== -->
   <g transform="translate(30, 72)">
-    <rect width="460" height="296" rx="12" fill="url(#tileBg)" stroke="#02FFFF" stroke-opacity="0.24" stroke-width="1.1"/>
+    <rect width="460" height="296" rx="12" fill="transparent" stroke="#02FFFF" stroke-opacity="0.24" stroke-width="1.1"/>
     <rect x="20" y="0" width="90" height="2.5" rx="1.25" fill="#02FFFF" filter="url(#neon)"/>
 
     <text x="20" y="27" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">&#8226;</text>
@@ -445,7 +444,7 @@ function buildInspectorSVG(calendar) {
 
   <!-- ==================== COLUMN 2: DISTRICT ACTIVITY ==================== -->
   <g transform="translate(510, 72)">
-    <rect width="460" height="296" rx="12" fill="url(#tileBg)" stroke="#02FFFF" stroke-opacity="0.24" stroke-width="1.1"/>
+    <rect width="460" height="296" rx="12" fill="transparent" stroke="#02FFFF" stroke-opacity="0.24" stroke-width="1.1"/>
     <rect x="20" y="0" width="90" height="2.5" rx="1.25" fill="#02FFFF" filter="url(#neon)"/>
 
     <text x="20" y="27" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">&#8226;</text>
