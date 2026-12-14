@@ -407,8 +407,8 @@ function buildInspectorSVG(calendar) {
   <!-- HUD Corner Brackets -->
   <path d="M18 38 V18 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
   <path d="M962 18 H982 V38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M18 360 V380 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M962 380 H982 V360" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <path d="M18 366 V386 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <path d="M962 386 H982 V366" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
 
   <!-- Top Telemetry Header -->
   <text x="42" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">CITY SECTORS</text>
@@ -464,7 +464,7 @@ function buildInspectorSVG(calendar) {
 
 function buildInspectorLabelSVG() {
   return `<svg width="450" height="20" viewBox="0 0 450 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="16" fill="#02FFFF" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="0.4">Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]</text>
+  <text x="0" y="20" fill="#02FFFF" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="0.4">Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]</text>
 </svg>
 `;
 }
