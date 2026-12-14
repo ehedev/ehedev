@@ -25,8 +25,6 @@
   <a href="#-"><img src="./badges/stars.svg" alt="Total Stars" /></a>
 </div>
 
-<br/>
-
 <!-- ==================== 01. CORE TECH STACK ==================== -->
 <div align="center">
   <a href="#-">
@@ -34,38 +32,10 @@
   </a>
 </div>
 
-<br/>
-
 <!-- ================== 02. LIVE TELEMETRY & COUNTS ================== -->
 <div align="center">
-  <a href="#-">
-    <img src="./assets/telemetry-header.svg?v=2" width="100%" alt="Live Telemetry HUD Header" />
-  </a>
+  <a href="#-"><img src="./assets/telemetry.svg?v=2" width="100%" alt="Live Telemetry" /></a>
 </div>
-
-<br/>
-
-<!-- STATS + CYBERPUNK TOP LANGUAGES (SIDE-BY-SIDE) -->
-<div align="center">
-  <a href="#-">
-    <img height="185" src="https://github-readme-stats-mauve-six-49.vercel.app/api?username=ehedev&show_icons=true&include_all_commits=true&count_private=true&bg_color=05070a&title_color=02ffff&icon_color=02ffff&text_color=c7c6c6&ring_color=02ffff&border_color=0a3d40&border_radius=12&custom_title=GITHUB+TELEMETRY" alt="GitHub Telemetry Stats" />
-  </a>
-  &nbsp;
-  <a href="#-">
-    <img height="185" src="https://github-readme-stats-mauve-six-49.vercel.app/api/top-langs/?username=ehedev&layout=compact&langs_count=8&bg_color=05070a&title_color=02ffff&text_color=c7c6c6&border_color=0a3d40&border_radius=12&custom_title=TOP+LANGUAGES" alt="Top Languages" />
-  </a>
-</div>
-
-<br/>
-
-<!-- GITHUB STREAK STATS -->
-<div align="center">
-  <a href="#-">
-    <img src="https://github-readme-activity-graph-pink.vercel.app/graph?username=ehedev&bg_color=05070a&color=c7c6c6&line=02ffff&point=ffffff&area=true&area_color=02ffff&border_color=0a3d40&title_color=02ffff&radius=12&custom_title=CONTRIBUTION+PULSE+%2F%2F+30D+WAVEFORM" width="68%" alt="GitHub Streak Stats" />
-  </a>
-</div>
-
-<br/>
 
 <!-- ================== 03. PROFILE TROPHIES ================== -->
 <div align="center">
