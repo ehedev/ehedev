@@ -69,7 +69,6 @@ async function fetchStats() {
           to: `${year}-12-31T23:59:59Z`,
         }
       );
-      const col = data.user.contributionsCollection;
       return data.user.contributionsCollection.totalCommitContributions;
     })
   );
@@ -134,23 +133,23 @@ function buildCard({ x, delay, color, title, rank, pillText, valueLabel, barWidt
       <text x="0" y="${rankY}" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="${rankFontSize}" font-weight="800">${rank}</text>`;
 
   return `
-  <g transform="translate(${x}, 72)">
-    <rect width="146" height="214" rx="12" fill="url(#tileBg)" stroke="${color}" stroke-opacity="0.48" stroke-width="1.2"/>
-    <rect x="38" y="0" width="70" height="3" rx="1.5" fill="${color}" filter="url(#neon)"/>
-    <text x="73" y="26" text-anchor="middle" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">${title}</text>
+  <g transform="translate(${x}, 52)">
+    <rect width="153" height="214" rx="12" fill="transparent" stroke="${color}" stroke-opacity="0.48" stroke-width="1.2"/>
+    <rect x="41.5" y="0" width="70" height="3" rx="1.5" fill="${color}" filter="url(#neon)"/>
+    <text x="76.5" y="26" text-anchor="middle" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">${title}</text>
 
-    <circle class="breath ${delay}" cx="73" cy="86" r="33" fill="${color}" fill-opacity="0.09" stroke="${color}" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="4 3"/>
-    <g transform="translate(73, 86)">
+    <circle class="breath ${delay}" cx="76.5" cy="86" r="33" fill="${color}" fill-opacity="0.09" stroke="${color}" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="4 3"/>
+    <g transform="translate(76.5, 86)">
       <g class="float ${delay}" filter="url(#neon)">${emblem}
       </g>
     </g>
 
-    <rect x="37" y="132" width="72" height="19" rx="9.5" fill="${color}" fill-opacity="0.15" stroke="${color}" stroke-opacity="0.52" stroke-width="1"/>
-    <text x="73" y="145" text-anchor="middle" fill="${pillFill}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1">${pillText}</text>
+    <rect x="40.5" y="132" width="72" height="19" rx="9.5" fill="${color}" fill-opacity="0.15" stroke="${color}" stroke-opacity="0.52" stroke-width="1"/>
+    <text x="76.5" y="145" text-anchor="middle" fill="${pillFill}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1">${pillText}</text>
 
-    <text x="73" y="172" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">${valueLabel}</text>
-    <rect x="18" y="188" width="110" height="5" rx="2.5" fill="#181C24"/>
-    <rect x="18" y="188" width="${barWidth}" height="5" rx="2.5" fill="${color}" filter="url(#neon)"/>
+    <text x="76.5" y="172" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">${valueLabel}</text>
+    <rect x="21.5" y="188" width="110" height="5" rx="2.5" fill="#181C24"/>
+    <rect x="21.5" y="188" width="${barWidth}" height="5" rx="2.5" fill="${color}" filter="url(#neon)"/>
   </g>`;
 }
 
@@ -195,7 +194,7 @@ function generateSVG(stats) {
 
   const cards = [
     buildCard({
-      x: 32,
+      x: 16,
       delay: "d1",
       color: "#02FFFF",
       title: "COMMITS",
@@ -205,7 +204,7 @@ function generateSVG(stats) {
       barWidth: commitsTier.barWidth,
     }),
     buildCard({
-      x: 190,
+      x: 179,
       delay: "d2",
       color: "#61DAFB",
       title: "REPOS",
@@ -215,7 +214,7 @@ function generateSVG(stats) {
       barWidth: reposTier.barWidth,
     }),
     buildCard({
-      x: 348,
+      x: 342,
       delay: "d3",
       color: "#FFD21E",
       title: "EXPERIENCE",
@@ -225,7 +224,7 @@ function generateSVG(stats) {
       barWidth: expTier.barWidth,
     }),
     buildCard({
-      x: 506,
+      x: 505,
       delay: "d4",
       color: "#A259FF",
       title: `JOINED ${stats.joinedYear}`,
@@ -236,7 +235,7 @@ function generateSVG(stats) {
       isSecret: true,
     }),
     buildCard({
-      x: 664,
+      x: 668,
       delay: "d5",
       color: "#00ADD8",
       title: "STARS",
@@ -246,7 +245,7 @@ function generateSVG(stats) {
       barWidth: starsTier.barWidth,
     }),
     buildCard({
-      x: 822,
+      x: 831,
       delay: "d6",
       color: "#20C6B7",
       title: "FOLLOWERS",
@@ -257,7 +256,7 @@ function generateSVG(stats) {
     }),
   ].join("\n");
 
-  return `<svg width="1000" height="310" viewBox="0 0 1000 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  return `<svg width="1000" height="282" viewBox="0 0 1000 282" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     @keyframes microFloat {
       0%, 100% { transform: translateY(2.5px); }
@@ -290,13 +289,14 @@ function generateSVG(stats) {
   </style>
 
   <defs>
-    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="310" gradientUnits="userSpaceOnUse">
+    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="282" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#05070A"/>
       <stop offset="100%" stop-color="#020203"/>
     </linearGradient>
 
     <pattern id="hexGrid" width="30" height="51.96" patternUnits="userSpaceOnUse">
-      <path d="M15 0 L30 8.66 L30 25.98 L15 34.64 L0 25.98 L0 8.66 Z" fill="none" stroke="#02FFFF" stroke-opacity="0.035" stroke-width="0.75"/>
+      <path d="M15 0 L30 8.66 L30 25.98 L15 34.64 L0 25.98 L0 8.66 Z" fill="none" stroke="#02FFFF" stroke-opacity="0.05" stroke-width="0.75"/>
+      <path d="M15 34.64 L15 51.96" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="0.75"/>
     </pattern>
 
     <linearGradient id="tileBg" x1="0" y1="0" x2="0" y2="1">
@@ -317,11 +317,11 @@ function generateSVG(stats) {
     </linearGradient>
 
     <clipPath id="headerClip">
-      <rect x="2" y="2" width="996" height="52" rx="12"/>
+      <rect x="2" y="2" width="996" height="36" rx="12"/>
     </clipPath>
 
     <clipPath id="railClip">
-      <rect x="34" y="50" width="932" height="4"/>
+      <rect x="16" y="36" width="968" height="4"/>
     </clipPath>
 
     <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
@@ -333,26 +333,19 @@ function generateSVG(stats) {
     </filter>
   </defs>
 
-  <rect x="1" y="1" width="998" height="308" rx="14" fill="url(#panelBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5"/>
-  <rect x="1" y="1" width="998" height="308" rx="14" fill="url(#hexGrid)"/>
+  <rect x="1" y="1" width="998" height="280" rx="14" fill="url(#hexGrid)"/>
 
   <g clip-path="url(#headerClip)">
-    <polygon class="sweep" points="0,0 220,0 180,56 -40,56" fill="url(#laserBeam)"/>
+    <polygon class="sweep" points="0,0 220,0 180,38 -40,38" fill="url(#laserBeam)"/>
   </g>
 
-  <path d="M18 38 V18 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M962 18 H982 V38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M18 272 V292 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M962 292 H982 V272" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <circle class="breath" cx="20" cy="22" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
+  <text x="32" y="26" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">PROFILE TROPHIES</text>
+  <text x="984" y="26" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">VAULT<tspan fill="#02FFFF" fill-opacity="1" font-size="15" letter-spacing="0" dx="4" dy="1.2">&#8226;</tspan><tspan dx="6" dy="-1.2">ACHIEVEMENTS</tspan></text>
 
-  <circle class="breath" cx="42" cy="35" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
-  <text x="54" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">PROFILE TROPHIES</text>
-  <text x="966" y="40" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">VAULT   ACHIEVEMENTS</text>
-  <text x="866" y="40" fill="#02FFFF" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700"> &#8226; </text>
-
-  <line x1="34" y1="52" x2="966" y2="52" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
+  <line x1="16" y1="38" x2="984" y2="38" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
   <g clip-path="url(#railClip)">
-    <rect class="rail" x="0" y="51" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
+    <rect class="rail" x="0" y="37" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
   </g>
 ${cards}
 </svg>
