@@ -73,7 +73,7 @@ function buildCitySVG(calendar) {
   const dx = tw * 0.82;
   const dy = th * 0.82;
   const originX = 166.5;
-  const originY = 148;
+  const originY = 136;
 
   const towers = [];
   const beacons = [];
@@ -118,7 +118,7 @@ function buildCitySVG(calendar) {
     }
   }
 
-  return `<svg width="1000" height="500" viewBox="0 0 1000 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  return `<svg width="1000" height="474" viewBox="0 0 1000 474" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     @keyframes scanSweep {
       0% { transform: translateX(-260px); }
@@ -152,13 +152,14 @@ function buildCitySVG(calendar) {
   </style>
 
   <defs>
-    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="500" gradientUnits="userSpaceOnUse">
+    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="474" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#05070A"/>
       <stop offset="100%" stop-color="#020203"/>
     </linearGradient>
 
     <pattern id="hexGrid" width="30" height="51.96" patternUnits="userSpaceOnUse">
-      <path d="M15 0 L30 8.66 L30 25.98 L15 34.64 L0 25.98 L0 8.66 Z" fill="none" stroke="#02FFFF" stroke-opacity="0.035" stroke-width="0.75"/>
+      <path d="M15 0 L30 8.66 L30 25.98 L15 34.64 L0 25.98 L0 8.66 Z" fill="none" stroke="#02FFFF" stroke-opacity="0.05" stroke-width="0.75"/>
+      <path d="M15 34.64 L15 51.96" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="0.75"/>
     </pattern>
 
     <radialGradient id="cityGlow" cx="50%" cy="56%" r="48%">
@@ -185,15 +186,15 @@ function buildCitySVG(calendar) {
     </linearGradient>
 
     <clipPath id="headerClip">
-      <rect x="2" y="2" width="996" height="52" rx="12"/>
+      <rect x="2" y="2" width="996" height="36" rx="12"/>
     </clipPath>
 
     <clipPath id="railClip">
-      <rect x="34" y="50" width="932" height="4"/>
+      <rect x="16" y="36" width="968" height="4"/>
     </clipPath>
 
     <clipPath id="cityClip">
-      <rect x="16" y="56" width="968" height="398" rx="8"/>
+      <rect x="16" y="40" width="968" height="398" rx="8"/>
     </clipPath>
 
     <filter id="neon" x="-50%" y="-50%" width="200%" height="200%">
@@ -213,43 +214,37 @@ function buildCitySVG(calendar) {
     </filter>
   </defs>
 
-  <rect x="1" y="1" width="998" height="498" rx="14" fill="url(#panelBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5"/>
-  <rect x="1" y="1" width="998" height="498" rx="14" fill="url(#hexGrid)"/>
-  <rect x="1" y="56" width="998" height="400" fill="url(#cityGlow)"/>
+  <rect x="1" y="1" width="998" height="472" rx="14" fill="url(#panelBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="1" y="1" width="998" height="472" rx="14" fill="url(#hexGrid)"/>
+  <rect x="1" y="40" width="998" height="400" fill="url(#cityGlow)"/>
 
   <g clip-path="url(#headerClip)">
-    <polygon class="sweep" points="0,0 220,0 180,56 -40,56" fill="url(#laserBeam)"/>
+    <polygon class="sweep" points="0,0 220,0 180,38 -40,38" fill="url(#laserBeam)"/>
   </g>
 
-  <path d="M18 38 V18 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M962 18 H982 V38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M18 462 V482 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M962 482 H982 V462" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <circle class="breath" cx="20" cy="22" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
+  <text x="32" y="26" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">3D GITHUB CITY</text>
+  <text x="984" y="26" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">SKYLINE<tspan fill="#02FFFF" fill-opacity="1" font-size="15" letter-spacing="0" dx="4" dy="1.2">&#8226;</tspan><tspan dx="6" dy="-1.2">365_DAYS</tspan></text>
 
-  <circle class="breath" cx="42" cy="35" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
-  <text x="54" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">3D GITHUB CITY</text>
-  <text x="966" y="40" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">SKYLINE   365_DAYS</text>
-  <text x="887" y="40" fill="#02FFFF" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700"> &#8226; </text>
-
-  <line x1="34" y1="52" x2="966" y2="52" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
+  <line x1="16" y1="38" x2="984" y2="38" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
   <g clip-path="url(#railClip)">
-    <rect class="rail" x="0" y="51" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
+    <rect class="rail" x="0" y="37" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
   </g>
 
   <g clip-path="url(#cityClip)">
     ${towers.join("\n    ")}
     ${beacons.join("\n    ")}
-    <rect class="cityScan" x="0" y="56" width="120" height="398" fill="url(#radarGrad)"/>
+    <rect class="cityScan" x="0" y="40" width="120" height="398" fill="url(#radarGrad)"/>
   </g>
 
-  <line x1="34" y1="454" x2="966" y2="454" stroke="#02FFFF" stroke-opacity="0.16" stroke-width="1"/>
-  <text x="34" y="476" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">
+  <line x1="16" y1="440" x2="984" y2="440" stroke="#02FFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="16" y="460" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">
     TOTAL: <tspan fill="#02FFFF" font-weight="700">${calendar.totalContributions}</tspan>
     &#160;&#160;|&#160;&#160;PEAK DAY: <tspan fill="#02FFFF" font-weight="700">${maxCount}</tspan>
     &#160;&#160;|&#160;&#160;ACTIVE DAYS: <tspan fill="#02FFFF" font-weight="700">${activeDays}</tspan>
   </text>
 
-  <g transform="translate(796, 466)">
+  <g transform="translate(832, 450)">
     <text x="0" y="10" fill="#C7C6C6" fill-opacity="0.65" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">LESS</text>
     <rect x="34" y="1" width="11" height="11" rx="2.5" fill="#10161F" stroke="#02FFFF" stroke-opacity="0.25" stroke-width="0.8"/>
     <rect x="50" y="1" width="11" height="11" rx="2.5" fill="#0B6E7D"/>
