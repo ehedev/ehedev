@@ -22,15 +22,12 @@
   <a href="#-">
     <img src="./badges/views.svg?v=2" alt="Profile Views" />
   </a>
-  &nbsp;
   <a href="#-">
     <img src="./badges/repos.svg?v=2" alt="Repositories" />
   </a>
-  &nbsp;
   <a href="#-">
     <img src="./badges/followers.svg?v=2" alt="GitHub Followers" />
   </a>
-  &nbsp;
   <a href="#-">
     <img src="./badges/stars.svg?v=2" alt="Total Stars" />
   </a>
