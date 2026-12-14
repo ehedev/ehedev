@@ -78,7 +78,7 @@
 
 <br/>
 
-<!-- ==================== 04. 3D GITHUB CITY SKYLINE ==================== -->
+<!-- =================== 04. 3D GITHUB CITY SKYLINE =================== -->
 <div align="center">
   <a href="#-">
     <img src="./assets/github-city.svg?v=2" width="100%" alt="3D GitHub City Skyline" />
