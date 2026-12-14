@@ -464,7 +464,7 @@ function buildInspectorSVG(calendar) {
 
 function buildInspectorLabelSVG() {
   return `<svg width="530" height="28" viewBox="0 0 530 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <text x="2" y="26" fill="#02FFFF" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="600" letter-spacing="0.4">Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]</text>
+  <text x="2" y="28" fill="#02FFFF" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="600" letter-spacing="0.4">Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]</text>
 </svg>
 `;
 }
@@ -486,7 +486,7 @@ function updateReadme() {
   }
 
   const inspectorMd = `<details>
-<summary><a href="#-"><img src="./assets/city-inspector-label.svg?v=12" height="28" alt="Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]" /></a></summary>
+<summary><a href="#-"><img src="./assets/city-inspector-label.svg?v=13" height="28" alt="Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]" /></a></summary>
 <div align="center">
   <a href="#-"><img src="./assets/city-inspector.svg" width="100%" alt="City Sector Telemetry Inspector" /></a>
 </div>
