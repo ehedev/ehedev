@@ -1,4 +1,4 @@
-<!-- ==================== 00. HUD HERO HEADER ==================== -->
+<!-- ================== 00. HUD HERO HEADER =================== -->
 <div align="center">
   <a href="#-">
     <img src="./assets/hero-header.svg?v=2" width="100%" alt="Emad Wagih Elsayed Header" />
