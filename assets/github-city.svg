@@ -481,17 +481,19 @@
     <g><polygon points="836.1,431.5 848.0,435.8 848.0,438.3 836.1,434.0" fill="#090D13"/><polygon points="848.0,435.8 859.9,431.5 859.9,434.0 848.0,438.3" fill="#06080C"/><polygon points="848.0,427.2 859.9,431.5 848.0,435.8 836.1,431.5" fill="#10161F" stroke="#02FFFF" stroke-opacity="0.1" stroke-width="0.6"/></g>
     <g><polygon points="821.6,429.2 833.5,433.5 833.5,443.5 821.6,439.2" fill="#064752"/><polygon points="833.5,433.5 845.4,429.2 845.4,439.2 833.5,443.5" fill="#042E36"/><polygon points="833.5,424.9 845.4,429.2 833.5,433.5 821.6,429.2" fill="#0B6E7D" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="0.6"/></g>
     <g><polygon points="807.1,385.4 819.0,389.7 819.0,448.7 807.1,444.4" fill="#009CA8"/><polygon points="819.0,389.7 830.9,385.4 830.9,444.4 819.0,448.7" fill="#006973"/><polygon points="819.0,381.1 830.9,385.4 819.0,389.7 807.1,385.4" fill="#02E2ED" stroke="#7DF9FF" stroke-opacity="0.65" stroke-width="0.6" filter="url(#towerGlow)"/></g>
-    <g><polygon points="908.6,387.4 920.5,391.7 920.5,422.7 908.6,418.4" fill="#027482"/><polygon points="920.5,391.7 932.4,387.4 932.4,418.4 920.5,422.7" fill="#014D57"/><polygon points="920.5,383.1 932.4,387.4 920.5,391.7 908.6,387.4" fill="#03A9B8" stroke="#02FFFF" stroke-opacity="0.45" stroke-width="0.6"/></g>
+    <g><polygon points="908.6,382.4 920.5,386.7 920.5,422.7 908.6,418.4" fill="#027482"/><polygon points="920.5,386.7 932.4,382.4 932.4,418.4 920.5,422.7" fill="#014D57"/><polygon points="920.5,378.1 932.4,382.4 920.5,386.7 908.6,382.4" fill="#03A9B8" stroke="#02FFFF" stroke-opacity="0.45" stroke-width="0.6"/></g>
+    <g><polygon points="894.1,354.6 906.0,358.9 906.0,427.9 894.1,423.6" fill="#02D4E0"/><polygon points="906.0,358.9 917.9,354.6 917.9,423.6 906.0,427.9" fill="#008B99"/><polygon points="906.0,350.3 917.9,354.6 906.0,358.9 894.1,354.6" fill="#8CFFFF" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="0.6" filter="url(#towerGlow)"/></g>
     <g class="beacon d4"><line x1="891.5" y1="344.4" x2="891.5" y2="326.4" stroke="#02FFFF" stroke-width="1" stroke-opacity="0.75"/><circle cx="891.5" cy="326.4" r="2" fill="#FFFFFF" filter="url(#neon)"/></g>
     <g class="beacon d4"><line x1="819.0" y1="385.4" x2="819.0" y2="367.4" stroke="#02FFFF" stroke-width="1" stroke-opacity="0.75"/><circle cx="819.0" cy="367.4" r="2" fill="#FFFFFF" filter="url(#neon)"/></g>
+    <g class="beacon d1"><line x1="906.0" y1="354.6" x2="906.0" y2="336.6" stroke="#02FFFF" stroke-width="1" stroke-opacity="0.75"/><circle cx="906.0" cy="336.6" r="2" fill="#FFFFFF" filter="url(#neon)"/></g>
     <rect class="cityScan" x="0" y="56" width="120" height="398" fill="url(#radarGrad)"/>
   </g>
 
   <line x1="34" y1="454" x2="966" y2="454" stroke="#02FFFF" stroke-opacity="0.16" stroke-width="1"/>
   <text x="34" y="476" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">
-    TOTAL: <tspan fill="#02FFFF" font-weight="700">136</tspan>
+    TOTAL: <tspan fill="#02FFFF" font-weight="700">168</tspan>
     &#160;&#160;|&#160;&#160;PEAK DAY: <tspan fill="#02FFFF" font-weight="700">33</tspan>
-    &#160;&#160;|&#160;&#160;ACTIVE DAYS: <tspan fill="#02FFFF" font-weight="700">9</tspan>
+    &#160;&#160;|&#160;&#160;ACTIVE DAYS: <tspan fill="#02FFFF" font-weight="700">10</tspan>
   </text>
 
   <g transform="translate(796, 466)">

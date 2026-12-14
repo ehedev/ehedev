@@ -90,9 +90,7 @@
 <summary><code>⚡ INSPECT CITY SECTORS &amp; PEAK TOWERS (CLICK TO EXPAND)</code></summary>
 <br/>
 <div align="center">
-  <a href="#-">
-    <img src="./assets/city-inspector.svg" width="100%" alt="City Sector Telemetry Inspector" />
-  </a>
+  <img src="./assets/city-inspector.svg" width="100%" alt="City Sector Telemetry Inspector" />
 </div>
 </details>
 <!-- CITY_INSPECTOR:END -->
