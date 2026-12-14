@@ -402,14 +402,13 @@ function buildInspectorSVG(calendar) {
   </defs>
 
   <!-- Main HUD Container -->
-  <rect x="1" y="1" width="998" height="388" rx="14" fill="url(#panelBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5"/>
   <rect x="1" y="1" width="998" height="388" rx="14" fill="url(#hexGrid)"/>
 
   <!-- HUD Corner Brackets -->
   <path d="M18 38 V18 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
   <path d="M962 18 H982 V38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M18 352 V372 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M962 372 H982 V352" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <path d="M18 360 V380 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <path d="M962 380 H982 V360" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
 
   <!-- Top Telemetry Header -->
   <circle class="breath" cx="42" cy="35" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
