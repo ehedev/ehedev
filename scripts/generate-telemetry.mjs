@@ -7,7 +7,7 @@ const URLS = {
   langs:
     "https://github-readme-stats-mauve-six-49.vercel.app/api/top-langs/?username=ehedev&layout=compact&langs_count=8&disable_animations=true&bg_color=05070a&title_color=02ffff&text_color=c7c6c6&border_color=0a3d40&border_radius=12&custom_title=Top+Languages",
   graph:
-    "https://github-readme-activity-graph-pink.vercel.app/graph?username=ehedev&bg_color=05070a&color=c7c6c6&line=02ffff&point=ffffff&area=true&area_color=02ffff&border_color=0a3d40&title_color=02ffff&radius=12&custom_title=30+Days+Contribution+Waveform",
+    "https://github-readme-activity-graph-pink.vercel.app/graph?username=ehedev&bg_color=05070a&color=c7c6c6&line=02ffff&point=ffffff&area=true&area_color=02ffff&border_color=0a3d40&title_color=02ffff&radius=12&custom_title=30+Days+Contributions+Waveform",
 };
 
 async function fetchSvg(name, url) {
