@@ -411,7 +411,7 @@ function buildInspectorSVG(calendar) {
   <path d="M962 380 H982 V360" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
 
   <!-- Top Telemetry Header -->
-  <text x="42" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">City Sectors</text>
+  <text x="42" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">CITY SECTORS</text>
   <text x="966" y="40" text-anchor="end" fill="#C7C6C6" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">
     <tspan fill="#02FFFF" font-weight="700">${calendar.totalContributions}</tspan> TOTAL &#160;&#8226;&#160;
     <tspan fill="#02FFFF" font-weight="700">${activeDays.length}</tspan> ACTIVE &#160;&#8226;&#160;
@@ -464,7 +464,7 @@ function buildInspectorSVG(calendar) {
 
 function buildInspectorLabelSVG() {
   return `<svg width="450" height="20" viewBox="0 0 450 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="14.5" fill="#02FFFF" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="0.4">&#9889; INSPECT CITY SECTORS &amp; PEAK TOWERS (CLICK TO EXPAND)</text>
+  <text x="0" y="16" fill="#02FFFF" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="0.4">Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]</text>
 </svg>
 `;
 }
@@ -486,7 +486,7 @@ function updateReadme() {
   }
 
   const inspectorMd = `<details>
-<summary><img src="./assets/city-inspector-label.svg" height="18" alt="⚡ Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]" /></summary>
+<summary><img src="./assets/city-inspector-label.svg" height="18" alt="Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]" /></summary>
 <div align="center">
   <a href="#-"><img src="./assets/city-inspector.svg" width="100%" alt="City Sector Telemetry Inspector" /></a>
 </div>
