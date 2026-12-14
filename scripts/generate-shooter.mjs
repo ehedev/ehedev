@@ -60,14 +60,14 @@ function buildShooterSVG(calendar) {
   const maxCount = Math.max(...allDays.map((d) => d.contributionCount), 1);
   const activeCount = allDays.filter((d) => d.contributionCount > 0).length;
 
-  // Grid geometry inside 1000x340 canvas
-  const startX = 32;
-  const startY = 74;
-  const cellW = 15;
+  // Grid geometry inside 1000x312 canvas (16px margins -> 968px inner width)
+  const startX = 16;
+  const startY = 54;
+  const cellW = 15.3;
   const cellH = 13;
-  const stepX = 18;
+  const stepX = 18.68;
   const stepY = 16;
-  const shipY = 266;
+  const shipY = 246;
 
   // Collect all grid cells and active targets (bottom-up per column so shots never pass through lower blocks)
   const cells = [];
@@ -196,20 +196,21 @@ function buildShooterSVG(calendar) {
   // Render contribution grid blocks
   const gridSVG = cells
     .map((c) => {
+      const rx = c.x.toFixed(1);
       if (!c.style) {
-        return `<rect x="${c.x}" y="${c.y}" width="${cellW}" height="${cellH}" rx="2.5" fill="#0C1118" stroke="#02FFFF" stroke-opacity="0.08" stroke-width="0.6"/>`;
+        return `<rect x="${rx}" y="${c.y}" width="${cellW}" height="${cellH}" rx="2.5" fill="#0C1118" stroke="#02FFFF" stroke-opacity="0.08" stroke-width="0.6"/>`;
       }
       const targetIdx = targetMap.get(c.key);
       const cls = targetIdx !== undefined ? ` class="c_${targetIdx}"` : "";
       const flt = c.style.glow ? ` filter="url(#blockGlow)"` : "";
-      return `<rect${cls} x="${c.x}" y="${c.y}" width="${cellW}" height="${cellH}" rx="2.5" fill="${c.style.fill}" stroke="${c.style.stroke}" stroke-opacity="0.5" stroke-width="0.7"${flt}/>`;
+      return `<rect${cls} x="${rx}" y="${c.y}" width="${cellW}" height="${cellH}" rx="2.5" fill="${c.style.fill}" stroke="${c.style.stroke}" stroke-opacity="0.5" stroke-width="0.7"${flt}/>`;
     })
     .join("\n    ");
 
   // Ambient twinkling starfield in lower combat zone
   const stars = [
-    [78, 210], [164, 232], [248, 206], [336, 240], [428, 214],
-    [518, 236], [612, 208], [704, 238], [798, 212], [892, 234], [944, 204],
+    [78, 190], [164, 212], [248, 186], [336, 220], [428, 194],
+    [518, 216], [612, 188], [704, 218], [798, 192], [892, 214], [944, 184],
   ]
     .map(
       ([sx, sy], idx) =>
@@ -217,7 +218,7 @@ function buildShooterSVG(calendar) {
     )
     .join("\n    ");
 
-  return `<svg width="1000" height="340" viewBox="0 0 1000 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  return `<svg width="1000" height="312" viewBox="0 0 1000 312" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     @keyframes scanSweep {
       0% { transform: translateX(-260px); }
@@ -254,13 +255,9 @@ function buildShooterSVG(calendar) {
   </style>
 
   <defs>
-    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="340" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#05070A"/>
-      <stop offset="100%" stop-color="#020203"/>
-    </linearGradient>
-
     <pattern id="hexGrid" width="30" height="51.96" patternUnits="userSpaceOnUse">
-      <path d="M15 0 L30 8.66 L30 25.98 L15 34.64 L0 25.98 L0 8.66 Z" fill="none" stroke="#02FFFF" stroke-opacity="0.035" stroke-width="0.75"/>
+      <path d="M15 0 L30 8.66 L30 25.98 L15 34.64 L0 25.98 L0 8.66 Z" fill="none" stroke="#02FFFF" stroke-opacity="0.05" stroke-width="0.75"/>
+      <path d="M15 34.64 L15 51.96" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="0.75"/>
     </pattern>
 
     <linearGradient id="laserBeam" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
@@ -276,11 +273,11 @@ function buildShooterSVG(calendar) {
     </linearGradient>
 
     <clipPath id="headerClip">
-      <rect x="2" y="2" width="996" height="52" rx="12"/>
+      <rect x="2" y="2" width="996" height="36" rx="12"/>
     </clipPath>
 
     <clipPath id="railClip">
-      <rect x="34" y="50" width="932" height="4"/>
+      <rect x="16" y="36" width="968" height="4"/>
     </clipPath>
 
     <filter id="neon" x="-50%" y="-50%" width="200%" height="200%">
@@ -300,67 +297,47 @@ function buildShooterSVG(calendar) {
     </filter>
   </defs>
 
-  <!-- Main HUD Container -->
-  <rect x="1" y="1" width="998" height="338" rx="14" fill="url(#panelBg)" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1.5"/>
-  <rect x="1" y="1" width="998" height="338" rx="14" fill="url(#hexGrid)"/>
+  <rect x="1" y="1" width="998" height="310" rx="14" fill="url(#hexGrid)"/>
 
-  <!-- Animated Glass Laser Sweep Across Header -->
   <g clip-path="url(#headerClip)">
-    <polygon class="sweep" points="0,0 220,0 180,56 -40,56" fill="url(#laserBeam)"/>
+    <polygon class="sweep" points="0,0 220,0 180,38 -40,38" fill="url(#laserBeam)"/>
   </g>
 
-  <!-- HUD Corner Brackets -->
-  <path d="M18 38 V18 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M962 18 H982 V38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M18 302 V322 H38" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
-  <path d="M962 322 H982 V302" stroke="#02FFFF" stroke-width="1.8" stroke-opacity="0.85"/>
+  <circle class="breath" cx="20" cy="22" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
+  <text x="32" y="26" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">CONTRIBUTION SPACE SHOOTER</text>
+  <text x="984" y="26" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">ARCADE<tspan fill="#02FFFF" fill-opacity="1" font-size="15" letter-spacing="0" dx="4" dy="1.2">&#8226;</tspan><tspan dx="6" dy="-1.2">LIVE GRID</tspan></text>
 
-  <!-- Section Header -->
-  <circle class="breath" cx="42" cy="35" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
-  <text x="54" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">CONTRIBUTION SPACE SHOOTER</text>
-  <text x="966" y="40" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">ARCADE   LIVE_GRID</text>
-  <text x="881" y="40" fill="#02FFFF" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700"> &#8226; </text>
-
-  <!-- Animated Cyan Energy Rail -->
-  <line x1="34" y1="52" x2="966" y2="52" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
+  <line x1="16" y1="38" x2="984" y2="38" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
   <g clip-path="url(#railClip)">
-    <rect class="rail" x="0" y="51" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
+    <rect class="rail" x="0" y="37" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
   </g>
 
-  <!-- Ambient Stars -->
   ${stars}
 
-  <!-- Contribution Invader Grid -->
   <g>
     ${gridSVG}
   </g>
 
-  <!-- Laser Bolts & Impact Shockwaves -->
   <g>
     ${lasersSVG.join("\n    ")}
     ${boomsSVG.join("\n    ")}
   </g>
 
-  <!-- Cyberpunk Starfighter -->
   <g transform="translate(0, ${shipY})">
     <g class="ship">
-      <!-- Engine Thruster -->
       <polygon class="thruster" points="-3,10 3,10 0,20" fill="#02FFFF" filter="url(#neon)"/>
-      <!-- Wings & Hull -->
       <polygon points="0,-16 5,-4 15,6 15,10 6,7 4,11 -4,11 -6,7 -15,10 -15,6 -5,-4" fill="#0A131C" stroke="#02FFFF" stroke-width="1.5" stroke-linejoin="round" filter="url(#neon)"/>
-      <!-- Cockpit Canopy -->
       <polygon points="0,-8 3,0 0,3 -3,0" fill="#8CFFFF"/>
     </g>
   </g>
 
-  <!-- Bottom Telemetry Status Bar -->
-  <line x1="34" y1="296" x2="966" y2="296" stroke="#02FFFF" stroke-opacity="0.16" stroke-width="1"/>
-  <text x="34" y="317" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">
+  <line x1="16" y1="276" x2="984" y2="276" stroke="#02FFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="16" y="296" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">
     TARGETS LOCKED: <tspan fill="#02FFFF" font-weight="700">${N}</tspan>
     &#160;&#160;|&#160;&#160;ACTIVE CELLS: <tspan fill="#02FFFF" font-weight="700">${activeCount}</tspan>
     &#160;&#160;|&#160;&#160;COMMITS: <tspan fill="#02FFFF" font-weight="700">${calendar.totalContributions}</tspan>
   </text>
-  <text x="966" y="317" text-anchor="end" fill="#02FFFF" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8">AUTO-PILOT ENGAGED</text>
+  <text x="984" y="296" text-anchor="end" fill="#02FFFF" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8">AUTO-PILOT ENGAGED</text>
 </svg>
 `;
 }
