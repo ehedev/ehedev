@@ -51,11 +51,24 @@ function makeBadgeSVG(label, value) {
 
   return `<svg xmlns="${SVG_NS}" width="${totalWidth}" height="32" viewBox="0 0 ${totalWidth} 32">
   <defs>
+    <linearGradient id="badgeBg" x1="0" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05070A"/>
+      <stop offset="100%" stop-color="#020203"/>
+    </linearGradient>
+
+    <pattern id="hexGrid" width="30" height="51.96" patternUnits="userSpaceOnUse" patternTransform="scale(0.5)">
+      <path d="M15 0 L30 8.66 L30 25.98 L15 34.64 L0 25.98 L0 8.66 Z" fill="none" stroke="#02FFFF" stroke-opacity="0.08" stroke-width="0.75"/>
+      <path d="M15 34.64 L15 51.96" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="0.75"/>
+    </pattern>
+
     <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
       <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#02ffff" flood-opacity="0.65"/>
     </filter>
   </defs>
-  <rect x="2" y="2" width="${totalWidth - 4}" height="28" rx="4" fill="transparent" stroke="#02ffff" stroke-width="0.3" filter="url(#glow)"/>
+
+  <rect x="2" y="2" width="${totalWidth - 4}" height="28" rx="4" fill="transparent" stroke="#02ffff" stroke-width="0.6" filter="url(#glow)"/>
+  <rect x="2" y="2" width="${totalWidth - 4}" height="28" rx="4" fill="url(#hexGrid)"/>
+
   <text x="${labelWidth / 2}" y="20" fill="#dedfe0" stroke="none" font-family="Verdana, sans-serif" font-size="11" font-weight="400" letter-spacing="1" text-anchor="middle">${label}</text>
   <line x1="${labelWidth}" y1="6" x2="${labelWidth}" y2="26" stroke="#02ffff" stroke-opacity="0.8" stroke-width="0.8"/>
   <text x="${labelWidth + valueWidth / 2}" y="20" fill="#dedfe0" stroke="none" font-family="Verdana, sans-serif" font-size="11" font-weight="500" letter-spacing="1" text-anchor="middle">${value}</text>
