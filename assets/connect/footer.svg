@@ -34,8 +34,8 @@
       <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="pulseGrad" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0"/>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="1"/>
       <stop offset="50%" stop-color="#02FFFF" stop-opacity="1"/>
       <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
     </linearGradient>
