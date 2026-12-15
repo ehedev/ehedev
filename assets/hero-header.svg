@@ -1,4 +1,12 @@
 <svg width="1000" height="230" viewBox="0 40 1000 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes softBreath {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .breath { animation: softBreath 2.8s ease-in-out infinite; }
+  </style>
+  
   <defs>
     
     <linearGradient id="voidBg" x1="0" y1="0" x2="0" y2="230" gradientUnits="userSpaceOnUse">
@@ -7,11 +15,20 @@
     </linearGradient>
 
     
-    <radialGradient id="volumetricRay" cx="50%" cy="0%" fx="50%" fy="0%">
-      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0.18" />
-      <stop offset="45%" stop-color="#02FFFF" stop-opacity="0.05" />
-      <stop offset="100%" stop-color="#020203" stop-opacity="0" />
+    <radialGradient id="topCenterGlow" cx="50%" cy="0%" r="44%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0.34" />
+      <stop offset="38%" stop-color="#02FFFF" stop-opacity="0.14" />
+      <stop offset="72%" stop-color="#02FFFF" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#02FFFF" stop-opacity="0" />
     </radialGradient>
+
+    <linearGradient id="topEdgeBeam" x1="220" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0" />
+      <stop offset="30%" stop-color="#02FFFF" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#8CFFFF" stop-opacity="1" />
+      <stop offset="70%" stop-color="#02FFFF" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#02FFFF" stop-opacity="0" />
+    </linearGradient>
 
     
     <pattern id="hexGrid" width="30" height="51.96" patternUnits="userSpaceOnUse">
@@ -38,11 +55,20 @@
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
+
+    <filter id="wideGlow" x="-30%" y="-200%" width="160%" height="500%">
+      <feGaussianBlur stdDeviation="4.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
   </defs>
 
   
   <rect x="1" y="1" width="998" height="228" rx="14" fill="url(#hexGrid)" />
-  <rect x="1" y="1" width="998" height="228" rx="14" fill="url(#volumetricRay)" />
+  <rect x="1" y="1" width="998" height="74" rx="14" fill="url(#topCenterGlow)" />
+  <rect class="breath" x="220" y="1" width="560" height="2.5" rx="1.25" fill="url(#topEdgeBeam)" filter="url(#wideGlow)" />
 
   
   <circle cx="10" cy="30" r="4" fill="#02FFFF" filter="url(#cyanGlow)">
