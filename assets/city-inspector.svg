@@ -1,14 +1,9 @@
 <svg width="1000" height="390" viewBox="0 0 1000 390" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
-    @keyframes railPulse {
-      0% { transform: translateX(-160px); }
-      100% { transform: translateX(1040px); }
-    }
     @keyframes softBreath {
       0%, 100% { opacity: 0.35; }
       50% { opacity: 1; }
     }
-    .rail { animation: railPulse 4.2s linear infinite; }
     .breath { animation: softBreath 3s ease-in-out infinite; }
   </style>
 
@@ -27,15 +22,11 @@
       <stop offset="100%" stop-color="#05070A" stop-opacity="0.9"/>
     </linearGradient>
 
-    <linearGradient id="pulseGrad" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0"/>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="1"/>
       <stop offset="50%" stop-color="#02FFFF" stop-opacity="1"/>
       <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
     </linearGradient>
-
-    <clipPath id="railClip">
-      <rect x="34" y="50" width="932" height="4"/>
-    </clipPath>
 
     <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="1.8" result="blur"/>
@@ -58,17 +49,15 @@
   <!-- Top Telemetry Header -->
   <text x="42" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">CITY SECTORS</text>
   <text x="966" y="40" text-anchor="end" fill="#C7C6C6" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">
-    <tspan fill="#02FFFF" font-weight="700">244</tspan> TOTAL &#160;&#8226;&#160;
+    <tspan fill="#02FFFF" font-weight="700">247</tspan> TOTAL &#160;&#8226;&#160;
     <tspan fill="#02FFFF" font-weight="700">11</tspan> ACTIVE &#160;&#8226;&#160;
-    <tspan fill="#02FFFF" font-weight="700">22.2</tspan> AVG/DAY &#160;&#8226;&#160;
+    <tspan fill="#02FFFF" font-weight="700">22.5</tspan> AVG/DAY &#160;&#8226;&#160;
     SYNCED 2026-12-15
   </text>
 
   <!-- Animated Cyan Energy Rail -->
   <line x1="34" y1="52" x2="966" y2="52" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
-  <g clip-path="url(#railClip)">
-    <rect class="rail" x="0" y="51" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
-  </g>
+  <rect x="16" y="51" width="185" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
 
   <!-- ==================== COLUMN 1: TALLEST TOWERS ==================== -->
   <g transform="translate(30, 72)">
@@ -160,7 +149,7 @@
       <g transform="translate(16, 64)">
         <rect width="428" height="31" rx="7" fill="#080B10" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1"/>
         <text x="14" y="19.5" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Dec 2026</text>
-        <text x="122" y="19.5" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">189</text>
+        <text x="122" y="19.5" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">192</text>
         <text x="184" y="19.5" fill="#C7C6C6" font-family="Inter, system-ui, sans-serif" font-size="11.5">7 days</text>
         <rect x="278" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="292" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="306" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="320" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="334" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="348" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="362" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="376" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="390" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="404" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/>
       </g>
