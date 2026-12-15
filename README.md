@@ -1,8 +1,6 @@
 <!-- ================== 00. HUD HERO HEADER =================== -->
 <div align="center">
-  <a href="#-">
-    <img src="./assets/hero-header.svg?v=3" width="100%" alt="Emad Wagih Elsayed Header" />
-  </a>
+  <a href="#-"><img src="./assets/hero-header.svg" width="100%" alt="Emad Wagih Elsayed Header" /></a>
 </div>
 
 <!-- FULL-WIDTH CENTERED HERO GIF -->
@@ -12,9 +10,7 @@
 
 <!-- LIVE TYPING TERMINAL -->
 <div align="center">
-  <a href="#-">
-    <img src="./assets/typing-terminal.svg?v=2" width="100%" alt="Typing Terminal" />
-  </a>
+  <a href="#-"><img src="./assets/typing-terminal.svg" width="100%" alt="Typing Terminal" /></a>
 </div>
 
 <!-- LIVE TELEMETRY COUNTERS -->
@@ -27,33 +23,27 @@
 
 <!-- ================== 01. CORE TECH STACK ================== -->
 <div align="center">
-  <a href="#-">
-    <img src="./assets/tech-stack.svg?v=2" width="100%" alt="Core Tech Stack Section" />
-  </a>
+  <a href="#-"><img src="./assets/tech-stack.svg" width="100%" alt="Core Tech Stack Section" /></a>
 </div>
 
 <!-- ================= 02. LIVE TELEMETRY & COUNTS ================= -->
 <div align="center">
-  <a href="#-"><img src="./assets/telemetry.svg?v=2" width="100%" alt="Live Telemetry" /></a>
+  <a href="#-"><img src="./assets/telemetry.svg" width="100%" alt="Live Telemetry" /></a>
 </div>
 
 <!-- ================== 03. PROFILE TROPHIES ================== -->
 <div align="center">
-  <a href="#-">
-    <img src="./assets/profile-trophies.svg?v=2" width="100%" alt="Profile Trophies HUD" />
-  </a>
+  <a href="#-"><img src="./assets/profile-trophies.svg" width="100%" alt="Profile Trophies HUD" /></a>
 </div>
 
 <!-- ================== 04. 3D GITHUB CITY SKYLINE ================== -->
 <div align="center">
-  <a href="#-">
-    <img src="./assets/github-city.svg?v=2" width="100%" alt="3D GitHub City Skyline" />
-  </a>
+  <a href="#-"><img src="./assets/github-city.svg" width="100%" alt="3D GitHub City Skyline" /></a>
 </div>
 
 <!-- CITY_INSPECTOR:START -->
 <details>
-<summary><a href="#-"><img src="./assets/city-inspector-label.svg?v=18" height="30" align="middle" alt="Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]" /></a></summary>
+<summary><a href="#-"><img src="./assets/city-inspector-label.svg" height="30" align="middle" alt="Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]" /></a></summary>
 <div align="center">
   <a href="#-"><img src="./assets/city-inspector.svg" width="100%" alt="City Sector Telemetry Inspector" /></a>
 </div>
@@ -62,9 +52,7 @@
 
 <!-- =================== 05. CONTRIBUTION SPACE GALAXY =================== -->
 <div align="center">
-  <a href="#-">
-    <img src="./assets/space-shooter.svg?v=2" width="100%" alt="Contribution Space Galaxy" />
-  </a>
+  <a href="#-"><img src="./assets/space-shooter.svg" width="100%" alt="Contribution Space Galaxy" /></a>
 </div>
 
 <!-- =================== 06. CONNECT & FOOTER HUD =================== -->
