@@ -372,10 +372,11 @@ function buildFooterSVG(totalRows) {
 
   <circle class="breath" cx="246" cy="40" r="3" fill="#02FFFF" filter="url(#neon)"/>
   <text x="508" y="44" text-anchor="middle" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
-    NODE: <tspan fill="#02FFFF" font-weight="700">${escapeXml(FOOTER_NODE)}</tspan>
+    <tspan fill="#02FFFF" font-weight="700">${escapeXml(FOOTER_NODE)}</tspan>
     &#160;&#160;<tspan fill="#02FFFF">&#8226;</tspan>&#160;&#160;${escapeXml(FOOTER_NAME)}
     &#160;&#160;<tspan fill="#02FFFF">&#8226;</tspan>&#160;&#160;<tspan fill="#02FFFF" font-weight="700">${escapeXml(FOOTER_STATUS)}</tspan>
   </text>
+  <circle class="breath" cx="770" cy="40" r="3" fill="#02FFFF" filter="url(#neon)"/>
 
   <!-- Centered Bottom Neon Core Line -->
   <rect class="breath" x="220" y="${FOOTER_H - 3}" width="560" height="2.5" rx="1.25" fill="url(#bottomEdgeBeam)" filter="url(#wideGlow)"/>
