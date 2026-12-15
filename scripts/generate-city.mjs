@@ -344,15 +344,10 @@ function buildInspectorSVG(calendar) {
 
   return `<svg width="1000" height="390" viewBox="0 0 1000 390" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
-    @keyframes railPulse {
-      0% { transform: translateX(-160px); }
-      100% { transform: translateX(1040px); }
-    }
     @keyframes softBreath {
       0%, 100% { opacity: 0.35; }
       50% { opacity: 1; }
     }
-    .rail { animation: railPulse 4.2s linear infinite; }
     .breath { animation: softBreath 3s ease-in-out infinite; }
   </style>
 
@@ -371,15 +366,11 @@ function buildInspectorSVG(calendar) {
       <stop offset="100%" stop-color="#05070A" stop-opacity="0.9"/>
     </linearGradient>
 
-    <linearGradient id="pulseGrad" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0"/>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="1"/>
       <stop offset="50%" stop-color="#02FFFF" stop-opacity="1"/>
       <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
     </linearGradient>
-
-    <clipPath id="railClip">
-      <rect x="34" y="50" width="932" height="4"/>
-    </clipPath>
 
     <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="1.8" result="blur"/>
@@ -410,9 +401,7 @@ function buildInspectorSVG(calendar) {
 
   <!-- Animated Cyan Energy Rail -->
   <line x1="34" y1="52" x2="966" y2="52" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
-  <g clip-path="url(#railClip)">
-    <rect class="rail" x="0" y="51" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
-  </g>
+  <rect x="16" y="51" width="185" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
 
   <!-- ==================== COLUMN 1: TALLEST TOWERS ==================== -->
   <g transform="translate(30, 72)">
