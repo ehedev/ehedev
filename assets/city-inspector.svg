@@ -58,10 +58,10 @@
   <!-- Top Telemetry Header -->
   <text x="42" y="40" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">CITY SECTORS</text>
   <text x="966" y="40" text-anchor="end" fill="#C7C6C6" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">
-    <tspan fill="#02FFFF" font-weight="700">234</tspan> TOTAL &#160;&#8226;&#160;
-    <tspan fill="#02FFFF" font-weight="700">10</tspan> ACTIVE &#160;&#8226;&#160;
-    <tspan fill="#02FFFF" font-weight="700">23.4</tspan> AVG/DAY &#160;&#8226;&#160;
-    SYNCED 2026-12-14
+    <tspan fill="#02FFFF" font-weight="700">244</tspan> TOTAL &#160;&#8226;&#160;
+    <tspan fill="#02FFFF" font-weight="700">11</tspan> ACTIVE &#160;&#8226;&#160;
+    <tspan fill="#02FFFF" font-weight="700">22.2</tspan> AVG/DAY &#160;&#8226;&#160;
+    SYNCED 2026-12-15
   </text>
 
   <!-- Animated Cyan Energy Rail -->
@@ -160,8 +160,8 @@
       <g transform="translate(16, 64)">
         <rect width="428" height="31" rx="7" fill="#080B10" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="1"/>
         <text x="14" y="19.5" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Dec 2026</text>
-        <text x="122" y="19.5" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">179</text>
-        <text x="184" y="19.5" fill="#C7C6C6" font-family="Inter, system-ui, sans-serif" font-size="11.5">6 days</text>
+        <text x="122" y="19.5" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">189</text>
+        <text x="184" y="19.5" fill="#C7C6C6" font-family="Inter, system-ui, sans-serif" font-size="11.5">7 days</text>
         <rect x="278" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="292" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="306" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="320" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="334" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="348" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="362" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="376" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="390" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/><rect x="404" y="11" width="11" height="9" rx="2" fill="#02FFFF" filter="url(#neon)"/>
       </g>
       <g transform="translate(16, 101)">
