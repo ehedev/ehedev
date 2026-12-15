@@ -466,14 +466,14 @@
     <g><polygon points="807.1,405.4 819.0,409.7 819.0,436.7 807.1,432.4" fill="#064752"/><polygon points="819.0,409.7 830.9,405.4 830.9,432.4 819.0,436.7" fill="#042E36"/><polygon points="819.0,401.1 830.9,405.4 819.0,409.7 807.1,405.4" fill="#0B6E7D" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="0.6"/></g>
     <g><polygon points="908.6,389.4 920.5,393.7 920.5,410.7 908.6,406.4" fill="#064752"/><polygon points="920.5,393.7 932.4,389.4 932.4,406.4 920.5,410.7" fill="#042E36"/><polygon points="920.5,385.1 932.4,389.4 920.5,393.7 908.6,389.4" fill="#0B6E7D" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="0.6"/></g>
     <g><polygon points="894.1,337.6 906.0,341.9 906.0,415.9 894.1,411.6" fill="#02D4E0"/><polygon points="906.0,341.9 917.9,337.6 917.9,411.6 906.0,415.9" fill="#008B99"/><polygon points="906.0,333.3 917.9,337.6 906.0,341.9 894.1,337.6" fill="#8CFFFF" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="0.6" filter="url(#towerGlow)"/></g>
-    <g><polygon points="879.6,398.8 891.5,403.1 891.5,421.1 879.6,416.8" fill="#064752"/><polygon points="891.5,403.1 903.4,398.8 903.4,416.8 891.5,421.1" fill="#042E36"/><polygon points="891.5,394.5 903.4,398.8 891.5,403.1 879.6,398.8" fill="#0B6E7D" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="0.6"/></g>
+    <g><polygon points="879.6,394.8 891.5,399.1 891.5,421.1 879.6,416.8" fill="#064752"/><polygon points="891.5,399.1 903.4,394.8 903.4,416.8 891.5,421.1" fill="#042E36"/><polygon points="891.5,390.5 903.4,394.8 891.5,399.1 879.6,394.8" fill="#0B6E7D" stroke="#02FFFF" stroke-opacity="0.28" stroke-width="0.6"/></g>
     <g class="beacon d1"><line x1="906.0" y1="337.6" x2="906.0" y2="319.6" stroke="#02FFFF" stroke-width="1" stroke-opacity="0.75"/><circle cx="906.0" cy="319.6" r="2" fill="#FFFFFF" filter="url(#neon)"/></g>
     <rect class="cityScan" x="0" y="40" width="120" height="398" fill="url(#radarGrad)"/>
   </g>
 
   <line x1="16" y1="440" x2="984" y2="440" stroke="#02FFFF" stroke-opacity="0.16" stroke-width="1"/>
   <text x="16" y="460" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">
-    TOTAL: <tspan fill="#02FFFF" font-weight="700">247</tspan>
+    TOTAL: <tspan fill="#02FFFF" font-weight="700">252</tspan>
     &#160;&#160;|&#160;&#160;PEAK DAY: <tspan fill="#02FFFF" font-weight="700">96</tspan>
     &#160;&#160;|&#160;&#160;ACTIVE DAYS: <tspan fill="#02FFFF" font-weight="700">11</tspan>
   </text>
