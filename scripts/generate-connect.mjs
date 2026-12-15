@@ -301,10 +301,6 @@ function buildFooterSVG(totalRows) {
 
   return `<svg width="1000" height="${FOOTER_H}" viewBox="0 0 1000 ${FOOTER_H}" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
-    @keyframes railPulse {
-      0% { transform: translateX(-160px); }
-      100% { transform: translateX(1040px); }
-    }
     @keyframes softBreath {
       0%, 100% { opacity: 0.45; }
       50% { opacity: 1; }
@@ -356,11 +352,6 @@ function buildFooterSVG(totalRows) {
 
   <rect x="0" y="0" width="1000" height="${FOOTER_H}" fill="url(#hexGrid)"/>
   <rect x="0" y="0" width="1000" height="${FOOTER_H}" fill="url(#bottomCenterGlow)"/>
-
-  <line x1="16" y1="12" x2="984" y2="12" stroke="#02FFFF" stroke-opacity="0.18" stroke-width="1"/>
-  <g clip-path="url(#botRailClip)">
-    <rect class="railReverse" x="0" y="11" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
-  </g>
 
   <circle class="breath" cx="246" cy="40" r="3" fill="#02FFFF" filter="url(#neon)"/>
   <text x="508" y="44" text-anchor="middle" fill="#C7C6C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">
