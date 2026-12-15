@@ -270,15 +270,10 @@ function generateSVG(stats) {
       0%, 100% { opacity: 0.35; }
       50% { opacity: 0.9; }
     }
-    @keyframes railPulse {
-      0% { transform: translateX(-160px); }
-      100% { transform: translateX(1040px); }
-    }
 
     .float { animation: microFloat 3.4s ease-in-out infinite; }
     .sweep { animation: scanSweep 5.2s ease-in-out infinite; }
     .breath { animation: softBreath 3.2s ease-in-out infinite; }
-    .rail { animation: railPulse 4.2s linear infinite; }
 
     .d1 { animation-delay: 0s; }
     .d2 { animation-delay: -0.6s; }
@@ -310,18 +305,14 @@ function generateSVG(stats) {
       <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="pulseGrad" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0"/>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="1"/>
       <stop offset="50%" stop-color="#02FFFF" stop-opacity="1"/>
       <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
     </linearGradient>
 
     <clipPath id="headerClip">
       <rect x="2" y="2" width="996" height="36" rx="12"/>
-    </clipPath>
-
-    <clipPath id="railClip">
-      <rect x="16" y="36" width="968" height="4"/>
     </clipPath>
 
     <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
@@ -344,9 +335,7 @@ function generateSVG(stats) {
   <text x="984" y="26" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">VAULT<tspan fill="#02FFFF" fill-opacity="1" font-size="15" letter-spacing="0" dx="4" dy="1.2">&#8226;</tspan><tspan dx="6" dy="-1.2">ACHIEVEMENTS</tspan></text>
 
   <line x1="16" y1="38" x2="984" y2="38" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
-  <g clip-path="url(#railClip)">
-    <rect class="rail" x="0" y="37" width="140" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
-  </g>
+  <rect x="16" y="37" width="185" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
 ${cards}
 </svg>
 `;
