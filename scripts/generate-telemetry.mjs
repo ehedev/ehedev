@@ -116,6 +116,20 @@ async function run() {
   const totalHeight = row2Y + row2H + PAD;
 
   const unifiedSvg = `<svg width="1000" height="${totalHeight}" viewBox="0 0 1000 ${totalHeight}" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes scanSweep {
+      0% { transform: translateX(-260px); }
+      100% { transform: translateX(1060px); }
+    }
+    @keyframes softBreath {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.9; }
+    }
+
+    .sweep { animation: scanSweep 5.2s ease-in-out infinite; }
+    .breath { animation: softBreath 3.2s ease-in-out infinite; }
+  </style>
+  
   <defs>
     <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="${totalHeight}" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#05070A" />
@@ -126,13 +140,44 @@ async function run() {
       <path d="M15 0 L30 8.66 L30 25.98 L15 34.64 L0 25.98 L0 8.66 Z" fill="none" stroke="#02FFFF" stroke-opacity="0.05" stroke-width="0.75" />
       <path d="M15 34.64 L15 51.96" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="0.75" />
     </pattern>
+
+    <linearGradient id="laserBeam" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#02FFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#02FFFF" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#02FFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#02FFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="headerClip">
+      <rect x="2" y="2" width="996" height="36" rx="12"/>
+    </clipPath>
+
+    <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
   
   <rect x="1" y="1" width="998" height="${totalHeight - 2}" rx="14" fill="url(#hexGrid)" />
 
-  <text x="16" y="26" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">LIVE TELEMETRY</text>
+  <g clip-path="url(#headerClip)">
+    <polygon class="sweep" points="0,0 220,0 180,38 -40,38" fill="url(#laserBeam)"/>
+  </g>
+
+  <circle class="breath" cx="20" cy="22" r="3.2" fill="#02FFFF" filter="url(#neon)"/>
+  <text x="32" y="26" fill="#02FFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.5">TELEMETRY ANALYTICS</text>
   <text x="984" y="26" text-anchor="end" fill="#C7C6C6" fill-opacity="0.7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">METRICS<tspan fill="#02FFFF" fill-opacity="1" font-size="15" letter-spacing="0" dx="4" dy="1.2">&#8226;</tspan><tspan dx="6" dy="-1.2">ANALYTICS</tspan></text>
-  <line x1="16" y1="38" x2="984" y2="38" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1" />
+
+  <line x1="16" y1="38" x2="984" y2="38" stroke="#02FFFF" stroke-opacity="0.2" stroke-width="1"/>
+  <rect x="16" y="37" width="175" height="2" rx="1" fill="url(#pulseGrad)" filter="url(#neon)"/>
 
   <image x="${PAD}" y="${ROW1_Y}" width="${statsW}" height="${row1H}" preserveAspectRatio="xMidYMid meet" href="${toDataUri(statsSvg)}" />
   <image x="${langsX}" y="${ROW1_Y}" width="${langsW}" height="${row1H}" preserveAspectRatio="xMidYMid meet" href="${toDataUri(langsSvg)}" />
