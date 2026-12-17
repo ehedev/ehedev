@@ -1,58 +1,58 @@
 <!-- Hero Header -->
 <div align="center">
-  <a href="#-"><img src="https://ehedev-private.app/hero-header.svg" width="100%" alt="Emad Wagih Elsayed Header" /></a>
+  <a href="#-"><img src="https://ehedev-private.vercel.app/hero-header.svg" width="100%" alt="Emad Wagih Elsayed Header" /></a>
 </div>
 
 <!-- Live Typing Terminal -->
 <div align="center">
-  <a href="#-"><img src="https://ehedev-private.app/typing-terminal.svg" width="100%" alt="Typing Terminal" /></a>
+  <a href="#-"><img src="https://ehedev-private.vercel.app/typing-terminal.svg" width="100%" alt="Typing Terminal" /></a>
 </div>
 
 <!-- Live Telemetry Counters -->
 <div align="center">
-  <a href="#-"><img src="https://ehedev-private.app/badges/views.svg" alt="Profile Views" /></a>&nbsp;
-  <a href="#-"><img src="https://ehedev-private.app/badges/repos.svg" alt="Repositories" /></a>&nbsp;
-  <a href="#-"><img src="https://ehedev-private.app/badges/followers.svg" alt="Followers" /></a>&nbsp;
-  <a href="#-"><img src="https://ehedev-private.app/badges/stars.svg" alt="Total Stars" /></a>
+  <a href="#-"><img src="https://ehedev-private.vercel.app/badges/views.svg" alt="Profile Views" /></a>&nbsp;
+  <a href="#-"><img src="https://ehedev-private.vercel.app/badges/repos.svg" alt="Repositories" /></a>&nbsp;
+  <a href="#-"><img src="https://ehedev-private.vercel.app/badges/followers.svg" alt="Followers" /></a>&nbsp;
+  <a href="#-"><img src="https://ehedev-private.vercel.app/badges/stars.svg" alt="Total Stars" /></a>
 </div>
 
 <!-- Tech Stacks -->
 <div align="center">
-  <a href="#-"><img src="https://ehedev-private.app/tech-stack.svg" width="100%" alt="Core Tech Stack Section" /></a>
+  <a href="#-"><img src="https://ehedev-private.vercel.app/tech-stack.svg" width="100%" alt="Core Tech Stack Section" /></a>
 </div>
 
 <!-- Live Github Stats -->
 <div align="center">
-  <a href="#-"><img src="https://ehedev-private.app/telemetry.svg" width="100%" alt="Github Stats" /></a>
+  <a href="#-"><img src="https://ehedev-private.vercel.app/telemetry.svg" width="100%" alt="Github Stats" /></a>
 </div>
 
 <!-- Profile Trophies -->
 <div align="center">
-  <a href="#-"><img src="https://ehedev-private.app/profile-trophies.svg" width="100%" alt="Profile Trophies HUD" /></a>
+  <a href="#-"><img src="https://ehedev-private.vercel.app/profile-trophies.svg" width="100%" alt="Profile Trophies HUD" /></a>
 </div>
 
 <!-- 3D Github City -->
 <div align="center">
-  <a href="#-"><img src="https://ehedev-private.app/github-city.svg" width="100%" alt="3D GitHub City Skyline" /></a>
+  <a href="#-"><img src="https://ehedev-private.vercel.app/github-city.svg" width="100%" alt="3D GitHub City Skyline" /></a>
 </div>
 
 <details>
-<summary><a href="#-"><img src="https://ehedev-private.app/city-inspector-label.svg" height="30" align="middle" alt="Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]" /></a></summary>
+<summary><a href="#-"><img src="https://ehedev-private.vercel.app/city-inspector-label.svg" height="30" align="middle" alt="Inspect City Sectors &amp; Peak Towers [ CLICK TO EXPAND ]" /></a></summary>
 <div align="center">
-  <a href="#-"><img src="https://ehedev-private.app/city-inspector.svg" width="100%" alt="City Sector Telemetry Inspector" /></a>
+  <a href="#-"><img src="https://ehedev-private.vercel.app/city-inspector.svg" width="100%" alt="City Sector Telemetry Inspector" /></a>
 </div>
 </details>
 
 <!-- Contribution Space Galaxy -->
 <div align="center">
-  <a href="#-"><img src="https://ehedev-private.app/space-shooter.svg" width="100%" alt="Contribution Space Galaxy" /></a>
+  <a href="#-"><img src="https://ehedev-private.vercel.app/space-shooter.svg" width="100%" alt="Contribution Space Galaxy" /></a>
 </div>
 
 <!-- Connect Channels & Footer -->
 <div align="center">
-  <a href="#-"><img src="https://ehedev-private.app/connect/header.svg" width="100%" alt="Connect Channels Header" /></a><br/>
-  <a href="https://emadwelsayed.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.app/connect/social-0.svg" width="24.9%" alt="Portfolio" /></a><a href="https://www.linkedin.com/in/emadwelsayed" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.app/connect/social-1.svg" width="24.9%" alt="Linkedin" /></a><a href="https://www.behance.net/ehecreator" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.app/connect/social-2.svg" width="24.9%" alt="Behance" /></a><a href="https://huggingface.co/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.app/connect/social-3.svg" width="24.9%" alt="HuggingFace" /></a><br/>
-  <a href="https://emadwelsayed.betteruptime.com/" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.app/connect/social-4.svg" width="24.9%" alt="BetterStack" /></a><a href="https://cal.com/emadwelsayed/" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.app/connect/social-5.svg" width="24.9%" alt="Cal.com" /></a><a href="mailto:emadprog@icloud.com" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.app/connect/social-6.svg" width="24.9%" alt="Email" /></a><a href="https://discord.com/users/697356180816920637" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.app/connect/social-7.svg" width="24.9%" alt="Discord" /></a><br/>
-  <a href="https://wa.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.app/connect/social-8.svg" width="24.9%" alt="WhatsApp" /></a><a href="https://t.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.app/connect/social-9.svg" width="24.9%" alt="Telegram" /></a><a href="https://www.facebook.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.app/connect/social-10.svg" width="24.9%" alt="Facebook" /></a><a href="https://www.instagram.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.app/connect/social-11.svg" width="24.9%" alt="Instagram" /></a><br/>
-  <a href="#-"><img src="https://ehedev-private.app/connect/footer.svg" width="100%" alt="Profile Footer" /></a>
+  <a href="#-"><img src="https://ehedev-private.vercel.app/connect/header.svg" width="100%" alt="Connect Channels Header" /></a><br/>
+  <a href="https://emadwelsayed.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-0.svg" width="24.9%" alt="Portfolio" /></a><a href="https://www.linkedin.com/in/emadwelsayed" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-1.svg" width="24.9%" alt="Linkedin" /></a><a href="https://www.behance.net/ehecreator" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-2.svg" width="24.9%" alt="Behance" /></a><a href="https://huggingface.co/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-3.svg" width="24.9%" alt="HuggingFace" /></a><br/>
+  <a href="https://emadwelsayed.betteruptime.com/" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-4.svg" width="24.9%" alt="BetterStack" /></a><a href="https://cal.com/emadwelsayed/" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-5.svg" width="24.9%" alt="Cal.com" /></a><a href="mailto:emadprog@icloud.com" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-6.svg" width="24.9%" alt="Email" /></a><a href="https://discord.com/users/697356180816920637" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-7.svg" width="24.9%" alt="Discord" /></a><br/>
+  <a href="https://wa.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-8.svg" width="24.9%" alt="WhatsApp" /></a><a href="https://t.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-9.svg" width="24.9%" alt="Telegram" /></a><a href="https://www.facebook.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-10.svg" width="24.9%" alt="Facebook" /></a><a href="https://www.instagram.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-11.svg" width="24.9%" alt="Instagram" /></a><br/>
+  <a href="#-"><img src="https://ehedev-private.vercel.app/connect/footer.svg" width="100%" alt="Profile Footer" /></a>
 </div>
