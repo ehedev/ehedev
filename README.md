@@ -64,7 +64,7 @@
   --><a href="https://www.facebook.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-10.svg?v=4" width="25%" align="top" alt="Facebook" /></a><!--
   --><a href="https://www.instagram.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-11.svg?v=4" width="25%" align="top" alt="Instagram" /></a>
 </div>
-
+<br />
 <!-- Profile Footer -->
 <div align="center">
   <a href="#-"><img src="https://ehedev-private.vercel.app/connect/footer.svg?v=4" width="100%" alt="Profile Footer" /></a>
