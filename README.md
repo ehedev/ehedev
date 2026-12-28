@@ -48,20 +48,23 @@
   <a href="#-"><img src="https://ehedev-private.vercel.app/space-shooter.svg" width="100%" alt="Contribution Space Galaxy" /></a>
 </div>
 
-<!-- Connect Channels & Footer -->
-<div align="center"><sub>
-  <a href="#-"><img src="https://ehedev-private.vercel.app/connect/header.svg" width="100%" alt="Connect Channels Header" /></a><!--
-  --><a href="https://emadwelsayed.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-0.svg" width="25%" alt="Portfolio" /></a><!--
-  --><a href="https://www.linkedin.com/in/emadwelsayed" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-1.svg" width="25%" alt="Linkedin" /></a><!--
-  --><a href="https://www.behance.net/ehecreator" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-2.svg" width="25%" alt="Behance" /></a><!--
-  --><a href="https://huggingface.co/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-3.svg" width="25%" alt="HuggingFace" /></a><!--
-  --><a href="https://emadwelsayed.betteruptime.com/" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-4.svg" width="25%" alt="BetterStack" /></a><!--
-  --><a href="https://cal.com/emadwelsayed/" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-5.svg" width="25%" alt="Cal.com" /></a><!--
-  --><a href="mailto:emadprog@icloud.com" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-6.svg" width="25%" alt="Email" /></a><!--
-  --><a href="https://discord.com/users/697356180816920637" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-7.svg" width="25%" alt="Discord" /></a><!--
-  --><a href="https://wa.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-8.svg" width="25%" alt="WhatsApp" /></a><!--
-  --><a href="https://t.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-9.svg" width="25%" alt="Telegram" /></a><!--
-  --><a href="https://www.facebook.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-10.svg" width="25%" alt="Facebook" /></a><!--
-  --><a href="https://www.instagram.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-11.svg" width="25%" alt="Instagram" /></a><!--
-  --><a href="#-"><img src="https://ehedev-private.vercel.app/connect/footer.svg" width="100%" alt="Profile Footer" /></a>
-</sub></div>
+<!-- Connect Channels -->
+<div align="center">
+  <a href="#-"><img src="https://ehedev-private.vercel.app/connect/header.svg?v=3" width="100%" align="top" alt="Connect Channels Header" /></a><!--
+  --><a href="https://emadwelsayed.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-0.svg?v=3" width="25%" align="top" alt="Portfolio" /></a><!--
+  --><a href="https://www.linkedin.com/in/emadwelsayed" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-1.svg?v=3" width="25%" align="top" alt="Linkedin" /></a><!--
+  --><a href="https://www.behance.net/ehecreator" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-2.svg?v=3" width="25%" align="top" alt="Behance" /></a><!--
+  --><a href="https://huggingface.co/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-3.svg?v=3" width="25%" align="top" alt="HuggingFace" /></a><!--
+  --><a href="https://emadwelsayed.betteruptime.com/" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-4.svg?v=3" width="25%" align="top" alt="BetterStack" /></a><!--
+  --><a href="https://cal.com/emadwelsayed/" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-5.svg?v=3" width="25%" align="top" alt="Cal.com" /></a><!--
+  --><a href="mailto:emadprog@icloud.com" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-6.svg?v=3" width="25%" align="top" alt="Email" /></a><!--
+  --><a href="https://discord.com/users/697356180816920637" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-7.svg?v=3" width="25%" align="top" alt="Discord" /></a><!--
+  --><a href="https://wa.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-8.svg?v=3" width="25%" align="top" alt="WhatsApp" /></a><!--
+  --><a href="https://t.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-9.svg?v=3" width="25%" align="top" alt="Telegram" /></a><!--
+  --><a href="https://www.facebook.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-10.svg?v=3" width="25%" align="top" alt="Facebook" /></a><!--
+  --><a href="https://www.instagram.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-11.svg?v=3" width="25%" align="top" alt="Instagram" /></a>
+</div>
+
+<!-- Profile Footer -->
+<div align="center">
+  <a href="#-"><img src="https://ehedev-private.vercel.app/connect/footer.svg?v=3" width="100%" alt="Profile Footer" /></a>
