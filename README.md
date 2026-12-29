@@ -59,10 +59,10 @@
   --><a href="https://cal.com/emadwelsayed/" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-5.svg?v=4" width="25%" align="top" alt="Cal.com" /></a><!--
   --><a href="mailto:emadprog@icloud.com" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-6.svg?v=4" width="25%" align="top" alt="Email" /></a><!--
   --><a href="https://discord.com/users/697356180816920637" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-7.svg?v=4" width="25%" align="top" alt="Discord" /></a><!--
-  --><a href="https://wa.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-8.svg?v=4" width="25%" align="top" alt="WhatsApp" /></a><!--
-  --><a href="https://t.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-9.svg?v=4" width="25%" align="top" alt="Telegram" /></a><!--
-  --><a href="https://www.facebook.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-10.svg?v=4" width="25%" align="top" alt="Facebook" /></a><!--
-  --><a href="https://www.instagram.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-11.svg?v=4" width="25%" align="top" alt="Instagram" /></a>
+  --><a href="https://wa.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-8.svg?v=4" width="25%" alt="WhatsApp" /></a><!--
+  --><a href="https://t.me/emadwelsayed?text=Hi%20Emad%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-9.svg?v=4" width="25%" alt="Telegram" /></a><!--
+  --><a href="https://www.facebook.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-10.svg?v=4" width="25%" alt="Facebook" /></a><!--
+  --><a href="https://www.instagram.com/eheprog" target="_blank" rel="noopener noreferrer"><img src="https://ehedev-private.vercel.app/connect/social-11.svg?v=4" width="25%" alt="Instagram" /></a>
 </div>
 
 <!-- Profile Footer -->
